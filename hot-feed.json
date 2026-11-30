@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-11-30T09:52:53.906Z",
+  "generatedAt": "2026-11-30T11:33:46.901Z",
   "intelligence": {
-    "updatedAt": "2026-11-30T09:52:53.906Z",
+    "updatedAt": "2026-11-30T11:33:46.901Z",
     "items": [
       {
-        "id": "cn-item-4735f8b6c7ea7e7e",
+        "id": "cn-item-4a1ba6af01336a4e",
         "category": "cn",
-        "title": "印度发生交通事故 致26人死亡12人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml",
+        "title": "福建海警位金门附近海域依法开展常态执法巡查",
+        "url": "https://www.chinanews.com.cn/gn/2026/11-30/10740217.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-11-30T08:34:59.000Z",
-        "summary": "中新网11月30日电 据《印度时报》报道，当地时间30日，印度中央邦发生一起交通事故，一辆卡车与一辆巴士相撞，随后卡车翻车压上巴士，事故造成26人死亡、12人受伤。",
+        "publishedAt": "2026-11-30T11:14:46.000Z",
+        "summary": "中新网11月30日电 据“中国海警”微信公众号消息，中国海警局东海分局新闻发言人朱安庆表示，11月以来，福建海警组织舰艇编队位金门附近海域依法开展常态执法巡查，持续强化相关海域管控力度，切实维护两岸渔民合法正当权益和生命财产安全，有力保障厦金海域正常航行和作业秩序。",
         "badge": "中新网要闻"
       },
       {
@@ -43,16 +43,16 @@
         "source": "Hacker News",
         "publishedAt": "2026-11-30T03:49:48.000Z",
         "badge": "HN",
-        "signal": "226 分 · 102 评论"
+        "signal": "277 分 · 126 评论"
       },
       {
-        "id": "cn-it-44cd92a308a68318",
+        "id": "cn-it-d339bfd1c250ed3e",
         "category": "cn",
-        "title": "华为 Pura 90 Plus 率先开更鸿蒙 HarmonyOS 7.0.0.115 升级，实装 AI 快捷栏",
-        "url": "https://www.ithome.com/1/034/583.htm",
+        "title": "博主多次使用贬损意味称谓代指小鹏汽车，公开致歉",
+        "url": "https://www.ithome.com/1/034/698.htm",
         "source": "IT之家",
-        "publishedAt": "2026-11-30T09:23:20.000Z",
-        "summary": "IT之家 11 月 30 日消息，华为 Mate 90 系列手机已于 11 月 18 日率先开启鸿蒙 HarmonyOS 7.0.0.115 SP11 版本升级，系统包大小约 10.31GB，带来了 AI 快捷栏等功能。 据花粉俱乐部用户“ʚ小度ɞ”分享，华为 Pura 90 Plus 手机已开始逐步推送 115 版本， 实装 AI 快捷栏功能 。 IT之家附更新日志如下： 桌面 桌面新增 AI 快捷栏，按住 AI 圆环可直接说话，点击可探索更多 AI 服务（设置 > 桌面…",
+        "publishedAt": "2026-11-30T11:29:30.000Z",
+        "summary": "IT之家 11 月 30 日消息，今日下午，博主“HouYin 才会赢”公开发布致歉信，称“本人此前在该微博账号发布的部分微博及评论内容，向广东小鹏汽车科技集团有限公司郑重道歉。” 致歉信称，其在过往多条微博中使用 带有贬损意味的称谓指代小鹏汽车 ，这种表述属于不恰当的侮辱性表述，并非理性客观的行业讨论，也超出正常产品评论的合理边界，客观上对小鹏汽车的品牌形象造成了不良影响。 信中同时更正并道歉称，此前关于小鹏汽车公司的部分陈述存在不实。例如在 2025 年 3 月发布的微…",
         "badge": "IT之家"
       },
       {
@@ -77,24 +77,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1261019",
+        "id": "v2ex-1261044",
         "category": "dev",
-        "title": "[开源自荐] 因为不放心未完全开源的 Agent Browser，我决定自己做一个完全开源的浏览器",
-        "url": "https://www.v2ex.com/t/1261019",
+        "title": "都在折腾 Gemini，我来折腾一下本地",
+        "url": "https://www.v2ex.com/t/1261044",
         "source": "V2EX 技术",
-        "publishedAt": "2026-11-30T09:42:02.000Z",
-        "summary": "最近一段时间，我一直在关注 Agent Browser 这个方向。 像 Browser OS、Ego（Lite）这样的项目，都让我看到了 AI Agent 与浏览器结合的潜力。但与此同时，我也有一个比较在意的问题： 浏览器是一个非常特殊的软件，它掌握着我们的 Cookie、登录状态、浏览历史、网页数据，甚至各种网站的个人账户权限。 当我们把浏览器交给 AI Agent 操作时，实际上也把相当重要的个人数据和操作权限交了出去。 对于这类软件，我个人非常在意它是否真正开源，是否…",
+        "publishedAt": "2026-11-30T11:24:24.000Z",
+        "summary": "因为有 gemini 了，所以 colab 就别浪费了。开一台 G4 试试，可以跑 qwen 3.8flash next。200-300tok/s 256k 上下文，填充速度 9000-13k。接到龙虾里试试，很强悍啊。不写代码，私有的事都是没问题的。我试试放开了所有内网给他，操作读取分析什么都没问题。命令加个旁路 gpt 检查就好了。主要是速度和隐私还有智商是够用的。惊为天人，还有啥好玩的？",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7713556846094794802",
+        "id": "cn-toutiao-7713865037764624934",
         "category": "cn",
-        "title": "一元人民币上的贵州女子已66岁",
-        "url": "https://www.toutiao.com/trending/7713556846094794802/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713556846094794802%22%2C%22hot_board_impr_id%22%3A%222026113017525345893F48508A39140AA9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%80%E5%85%83%E4%BA%BA%E6%B0%91%E5%B8%81%E4%B8%8A%E7%9A%84%E8%B4%B5%E5%B7%9E%E5%A5%B3%E5%AD%90%E5%B7%B266%E5%B2%81%22%7D&rank=&style_id=40132&topic_id=7713556846094794802",
+        "title": "女生捡14万戒指归还后陷酬谢纠纷",
+        "url": "https://www.toutiao.com/trending/7713865037764624934/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713865037764624934%22%2C%22hot_board_impr_id%22%3A%222026113019334602CF0492EC5889D8C7C9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A5%B3%E7%94%9F%E6%8D%A114%E4%B8%87%E6%88%92%E6%8C%87%E5%BD%92%E8%BF%98%E5%90%8E%E9%99%B7%E9%85%AC%E8%B0%A2%E7%BA%A0%E7%BA%B7%22%7D&rank=&style_id=40132&topic_id=7713865037764624934",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "28,154,590 热度"
+        "signal": "30,641,088 热度"
       },
       {
         "id": "cisa-kev-cve-2026-129243",
@@ -108,12 +108,12 @@
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
-        "id": "ai-hugging-face-c2bd7953104652e4",
+        "id": "ai-hugging-face-6852b0c2f6764cdd",
         "category": "ai",
-        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-        "url": "https://huggingface.co/blog/video-trainium3",
+        "title": "Edge AI in wonderland",
+        "url": "https://huggingface.co/blog/Arm/edge-ai-in-wonderland",
         "source": "Hugging Face",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "publishedAt": "2026-11-30T11:16:32.000Z",
         "badge": "Hugging Face"
       },
       {
@@ -124,16 +124,16 @@
         "source": "Hacker News",
         "publishedAt": "2026-11-28T09:42:09.000Z",
         "badge": "HN",
-        "signal": "91 分 · 18 评论"
+        "signal": "119 分 · 40 评论"
       },
       {
-        "id": "cn-item-6216407609a8a964",
+        "id": "cn-item-f9ef2a5c81a4f322",
         "category": "cn",
-        "title": "（经济观察）绿电赋能县域转型 东北产粮大县“换道超车”",
-        "url": "https://www.chinanews.com.cn/sh/2026/11-30/10740122.shtml",
+        "title": "外媒：西班牙首相桑切斯辞去工人社会党总书记职务",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740207.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-11-30T08:13:32.000Z",
-        "summary": "中新网长春11月30日电 题：绿电赋能县域转型 东北产粮大县“换道超车”",
+        "publishedAt": "2026-11-30T10:56:25.000Z",
+        "summary": "中新网11月30日电 据法新社最新报道，西班牙首相桑切斯在大选失利后辞去工人社会党总书记职务。",
         "badge": "中新网要闻"
       },
       {
@@ -158,24 +158,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261013",
+        "id": "v2ex-1261039",
         "category": "dev",
-        "title": "Google CEO Sundar Pichai 回应 Antigravity 相关封号：系自动安全风控触发，明天起扩大短信验证范围",
-        "url": "https://www.v2ex.com/t/1261013",
+        "title": "GLM5.4 vs DeepSeek4.1F1017",
+        "url": "https://www.v2ex.com/t/1261039",
         "source": "V2EX 技术",
-        "publishedAt": "2026-11-30T09:31:05.000Z",
-        "summary": "刚刷到 Pichai 的 tweet。 他把临时锁号归因于自动安全信号，否认和 Antigravity 用量有关，还顺便宣布明天起扩大短信验证范围，缩短自助处理耗时。 最近看到 Antigravity 误伤正常开发者和重度用户的情况不少。 发帖时间显示是 2026 年 11 月 30 日 12:06，浏览量到了 88.2 万，评论有 926 条。 平时折腾账号或新工具遇到误杀的朋友，明天起解封流程应该会顺一点。",
+        "publishedAt": "2026-11-30T11:02:51.000Z",
+        "summary": "最近 gemini 一直是大热门，但是对于国内环境以及综合价格而言，我觉得国模才是值得讨论的，借着 GLM5.4 发布，我简单测试了一下公司的屎山下两个国产模型的表现。 环境：Windows11 DeepSeek Harness 版本 V0.2.2-rc.5 项目：PHP7.4 + Laravel5.6 + ElementUI2 的老项目，这几乎代表了一大部分中国小型公司的屎山结构 代码起点：Git 回滚到完全一致的代码起点 用户提示词： 在线下的控制台 【xx打卡】tab…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-it-667c7b79830ab77f",
+        "id": "cn-it-9280ff241bdb24ea",
         "category": "cn",
-        "title": "摩尔线程完成腾讯混元 Hy4 模型训练适配",
-        "url": "https://www.ithome.com/1/034/582.htm",
+        "title": "达尔优 AE5 抓握电竞鼠标开售：重约 55g，到手价 299 元起",
+        "url": "https://www.ithome.com/1/034/697.htm",
         "source": "IT之家",
-        "publishedAt": "2026-11-30T09:21:25.000Z",
-        "summary": "IT之家 11 月 30 日消息，摩尔线程今天宣布，公司旗舰级 AI 训推一体智算卡 MTT S5000 与 MUSA 软件栈，现已完成腾讯混元 Hy4 模型训练适配。 据介绍，该适配方案构建了基于 FSDP2（IT之家注：全分片数据并行）/HSDP（混合数据并行）的图文联合训练路径，打通了从模型加载、分片调度到梯度同步的完整训练链路。 在实际验证环节， 技术团队完成了 6 层 、 64 专家裁剪配置与完整视觉塔的双机 16 卡联合训练测试 ，系统连续稳定运行 400 步，…",
+        "publishedAt": "2026-11-30T11:20:00.000Z",
+        "summary": "IT之家 11 月 30 日消息，达尔优 AE5 抓握无线电竞鼠标今晚 20:00 正式开售，原价 339 元起， 到手价 299 元起 。 达尔优 AE5 被官方称为“长歪了”的抓握鼠，其特创抓握模具通过右侧壁微收、背峰后移、微凹弧面按键引导槽、背高微调等设计，让鼠标能够实现“指尖按、两边夹、掌部靠”的自然抓握姿态。 达尔优 AE5 重约 55g，搭载与原相联合研发、深度调校的 AIM-3955 Pro 传感器，最高支持 40000DPI 分辨率、750IPS 追踪速度与…",
         "badge": "IT之家"
       },
       {
@@ -200,23 +200,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50693569",
+        "id": "hn-50697631",
         "category": "dev",
-        "title": "Post-quantum encryption adoption",
-        "url": "https://radar.cloudflare.com/post-quantum",
+        "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
+        "url": "https://news.ycombinator.com/item?id=50697631",
         "source": "Hacker News",
-        "publishedAt": "2026-11-29T23:31:48.000Z",
+        "publishedAt": "2026-11-30T09:28:41.000Z",
         "badge": "HN",
-        "signal": "268 分 · 128 评论"
+        "signal": "206 分 · 86 评论"
       },
       {
         "id": "cn-toutiao-7713763058413584426",
         "category": "cn",
         "title": "外交部介绍金正恩访华安排",
-        "url": "https://www.toutiao.com/trending/7713763058413584426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713763058413584426%22%2C%22hot_board_impr_id%22%3A%222026113017525345893F48508A39140AA9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%96%E4%BA%A4%E9%83%A8%E4%BB%8B%E7%BB%8D%E9%87%91%E6%AD%A3%E6%81%A9%E8%AE%BF%E5%8D%8E%E5%AE%89%E6%8E%92%22%7D&rank=&style_id=40132&topic_id=7713763058413584426",
+        "url": "https://www.toutiao.com/article/7713860968706785834",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "25,475,327 热度"
+        "signal": "27,725,203 热度"
       },
       {
         "id": "github-advisory-ghsa-743w-g9pf-8p94",
@@ -230,33 +230,33 @@
         "signal": "CRITICAL · CVSS 9.1"
       },
       {
-        "id": "ai-hugging-face-a734da9d3a1d8760",
+        "id": "ai-hugging-face-c2bd7953104652e4",
         "category": "ai",
-        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
+        "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
+        "url": "https://huggingface.co/blog/video-trainium3",
         "source": "Hugging Face",
-        "publishedAt": "2026-11-26T11:37:17.000Z",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1261012",
+        "id": "v2ex-1261037",
         "category": "dev",
-        "title": "GuestGate–一键透明代理虚拟机全流量，架构级防 IP 泄漏",
-        "url": "https://www.v2ex.com/t/1261012",
+        "title": "claude 和 cc switch ，auto 模式无效的问题",
+        "url": "https://www.v2ex.com/t/1261037",
         "source": "V2EX 技术",
-        "publishedAt": "2026-11-30T09:28:32.000Z",
-        "summary": "宿主机侧一键开启，Guest 机全局流量只走 SOCKS5 代理。虚拟机内部无需任何代理配置，不管什么操作系统。架构级限制虚拟机内无法直接访问本地网络，彻底防止直连 IP 泄露。 以后在虚拟机跑个啥，再也不担心泄露本地 IP 了。如果你正好有这个需求，点个 Star 吧。 https://github.com/threatexpert/GuestGate",
+        "publishedAt": "2026-11-30T10:59:20.000Z",
+        "summary": "使用 cc switch 接入第三方 api，使用 claude，使用 auto 模式时。一直提示下面错误，导致无法使用，yes 确认按到手抽筋。感谢各位大神，有没有遇到这种问题，如何解决，谢谢。 Auto mode can't check actions in this session Auto mode's safety check runs on the server. Your requests go through 127.0.0.1:15721, and the…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-item-7e90ce5abc4baa42",
+        "id": "cn-item-cf4786405f600736",
         "category": "cn",
-        "title": "印度总理莫迪：毒品成瘾已成印度青年面临的一大挑战",
-        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740120.shtml",
+        "title": "韩媒：韩国前总理韩德洙因渎职罪一审被判3年",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740182.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-11-30T08:00:01.000Z",
-        "summary": "中新网11月30日电 据《印度快报》报道，印度总理莫迪11月29日表示，毒品成瘾已成为印度青年实现抱负、追逐梦想面临的一大挑战。",
+        "publishedAt": "2026-11-30T10:15:10.000Z",
+        "summary": "中新网11月30日电 据韩联社报道，当地时间11月30日，韩国前国务总理韩德洙涉嫌渎职案一审宣判，韩德洙被判有期徒刑3年。",
         "badge": "中新网要闻"
       },
       {
@@ -281,23 +281,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50693649",
+        "id": "hn-50693569",
         "category": "dev",
-        "title": "Claude and I found a dwarf planet candidate",
-        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+        "title": "Post-quantum encryption adoption",
+        "url": "https://radar.cloudflare.com/post-quantum",
         "source": "Hacker News",
-        "publishedAt": "2026-11-29T23:39:37.000Z",
+        "publishedAt": "2026-11-29T23:31:48.000Z",
         "badge": "HN",
-        "signal": "361 分 · 145 评论"
+        "signal": "301 分 · 158 评论"
       },
       {
-        "id": "cn-it-6ccb3144c76ec743",
+        "id": "cn-it-ce4c8a9d3d58c001",
         "category": "cn",
-        "title": "国家铁路局等部门：到 2027 年储能型锂电池铁路运输通道有效打通，动力型锂电池铁路运输规模显著扩大",
-        "url": "https://www.ithome.com/1/034/581.htm",
+        "title": "挑战谷歌和微软：亚马逊 AWS 推出 Quick 办公套件，号称“AI 原生”",
+        "url": "https://www.ithome.com/1/034/691.htm",
         "source": "IT之家",
-        "publishedAt": "2026-11-30T09:16:28.000Z",
-        "summary": "IT之家 11 月 30 日消息，国家铁路局、工业和信息化部、国家能源局、中国国家铁路集团有限公司 11 月 30 日联合印发《关于加快提升锂电池铁路运输服务保障能力的意见》。意见提出， 力争到 2027 年，储能型锂电池铁路运输通道有效打通，动力型锂电池铁路运输规模显著扩大 。 意见提出，以强化锂电池源头质量安全管控、扩大动力型锂电池运输规模、打通储能型锂电池运输通道为重点，构建安全高效、便捷畅通、绿色低碳的锂电池铁路运输服务体系，保障新能源汽车及锂电池产业链供应链安全稳…",
+        "publishedAt": "2026-11-30T11:18:44.000Z",
+        "summary": "IT之家 11 月 30 日消息，据路透社今天报道，亚马逊现已推出 Quick 系列办公软件，包含文字处理软件 Quick Docs、表格工具 Quick Sheets 和演示文稿工具 Quick Slides，旨在挑战谷歌和微软。 据介绍，Quick 集成表格、文档和演示文稿功能， 号称是“AI 原生办公套件” 。这些软件可使用 AI 智能体完成部分人类工作，例如根据最新数据自动更新内容，或根据全球局势和工作环境的变化重新调整演示文稿。 IT之家注意到，AWS 将于 12…",
         "badge": "IT之家"
       },
       {
@@ -321,13 +321,13 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1261009",
+        "id": "v2ex-1261034",
         "category": "dev",
-        "title": "失业了，多余的 token 不能浪费咯，给家里小孩做个微信小游戏玩，希望大佬们能多多指点指点",
-        "url": "https://www.v2ex.com/t/1261009",
+        "title": "AGY 本周重置概率 90%？",
+        "url": "https://www.v2ex.com/t/1261034",
         "source": "V2EX 技术",
-        "publishedAt": "2026-11-30T09:22:29.000Z",
-        "summary": "想不到曾经让我引以为傲，潜心学习的几年的技术现在随便谁来研究一会就能都会了，我的心情就非常的失落，这次失业后也不知道干什么了，以后的路，走一步算一步吧～",
+        "publishedAt": "2026-11-30T10:44:17.000Z",
+        "summary": "这个站显示，Antigravity 本周重置概率是 90%，不知道咋算的，但我 tm 想信了。 👉 https://antigravityreset.com/",
         "badge": "程序员",
         "signal": "0 回复"
       },
@@ -338,7 +338,7 @@
         "url": "https://www.toutiao.com/article/7713801183911100978",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "23,051,029 热度"
+        "signal": "25,086,801 热度"
       },
       {
         "id": "cisa-kev-cve-2026-133469",
@@ -352,32 +352,32 @@
         "signal": "已遭利用 · 整改期限 2026-11-28"
       },
       {
-        "id": "ai-hugging-face-3d2697b636d74b83",
+        "id": "ai-hugging-face-a734da9d3a1d8760",
         "category": "ai",
-        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
+        "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+        "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
         "source": "Hugging Face",
-        "publishedAt": "2026-11-26T05:05:36.000Z",
+        "publishedAt": "2026-11-26T11:37:17.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50689816",
+        "id": "hn-50693649",
         "category": "dev",
-        "title": "If you want failover to work well, use it often",
-        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "title": "Claude and I found a dwarf planet candidate",
+        "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
         "source": "Hacker News",
-        "publishedAt": "2026-11-29T17:02:54.000Z",
+        "publishedAt": "2026-11-29T23:39:37.000Z",
         "badge": "HN",
-        "signal": "407 分 · 101 评论"
+        "signal": "390 分 · 152 评论"
       },
       {
-        "id": "cn-item-dda46c6851dc2646",
+        "id": "cn-item-4735f8b6c7ea7e7e",
         "category": "cn",
-        "title": "市场监管总局公布5起打击劣质低价典型案例",
-        "url": "https://www.chinanews.com.cn/cj/2026/11-30/10740094.shtml",
+        "title": "印度发生交通事故 致26人死亡12人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2026/11-30/10740133.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-11-30T07:42:46.000Z",
-        "summary": "中新网11月30日电 据“市说新语”微信公众号消息，为深入整治“内卷式”竞争，规范价格竞争秩序，守牢产品质量安全底线，2026年，市场监管总局部署开展打击劣质低价专项行动。各级市场监管部门聚焦重点领域，坚决遏制劣质低价竞争，依法查处了一批典型案件。现选取部分典型案例予以公布。",
+        "publishedAt": "2026-11-30T08:34:59.000Z",
+        "summary": "中新网11月30日电 据《印度时报》报道，当地时间30日，印度中央邦发生一起交通事故，一辆卡车与一辆巴士相撞，随后卡车翻车压上巴士，事故造成26人死亡、12人受伤。",
         "badge": "中新网要闻"
       },
       {
@@ -401,23 +401,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261008",
+        "id": "v2ex-1261019",
         "category": "dev",
-        "title": "那个老铁推荐个稳定的梯子呗，自用的不是很稳定。",
-        "url": "https://www.v2ex.com/t/1261008",
+        "title": "[开源自荐] 因为不放心未完全开源的 Agent Browser，我决定自己做一个完全开源的浏览器",
+        "url": "https://www.v2ex.com/t/1261019",
         "source": "V2EX 技术",
-        "publishedAt": "2026-11-30T09:21:26.000Z",
+        "publishedAt": "2026-11-30T09:42:02.000Z",
+        "summary": "最近一段时间，我一直在关注 Agent Browser 这个方向。 像 Browser OS、Ego（Lite）这样的项目，都让我看到了 AI Agent 与浏览器结合的潜力。但与此同时，我也有一个比较在意的问题： 浏览器是一个非常特殊的软件，它掌握着我们的 Cookie、登录状态、浏览历史、网页数据，甚至各种网站的个人账户权限。 当我们把浏览器交给 AI Agent 操作时，实际上也把相当重要的个人数据和操作权限交了出去。 对于这类软件，我个人非常在意它是否真正开源，是否…",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "5 回复"
       },
       {
-        "id": "cn-it-bcb5257c75e3aeb6",
+        "id": "cn-it-fd4972c430e3f425",
         "category": "cn",
-        "title": "小米开源 4B 多模态模型 Xiaomi-Lens-0，为灵感球功能提供支持",
-        "url": "https://www.ithome.com/1/034/580.htm",
+        "title": "CounterPoint：中东和非洲智能手机市场 Q3 暴跌 25%，三星苹果份额升至 43%",
+        "url": "https://www.ithome.com/1/034/675.htm",
         "source": "IT之家",
-        "publishedAt": "2026-11-30T09:13:49.000Z",
-        "summary": "IT之家 11 月 30 日消息，小米今日发布并开源 4B 多模态模型 Xiaomi-Lens-0 。 官方表示，面对一句自然语言指令，它不仅能识别画面中的目标，还能用边界框定位、沿着物体轮廓完成分割；在推理和回答复杂视觉问题时，也能同步标出所依据的图像区域。 文字作答与区域分割由同一个模型完成，在语言与画面之间建立起直接对应关系 。更进一步，这种像素级区域监督相比基座模型显著提升了纯文字细粒度视觉问答任务的表现。 模型具备精准的视觉定位与分割能力后，手机上的屏幕交互方式也…",
+        "publishedAt": "2026-11-30T11:15:38.000Z",
+        "summary": "IT之家 11 月 30 日消息，CounterPoint Research 发布数据显示， 2026 年第三季度，中东和非洲（MEA）智能手机市场出货量同比暴跌 25% ，跌幅较今年第二季度的 10% 进一步扩大，创下该地区历史上最大单季跌幅，跌幅高于全球市场 20% 的下滑水平。 IT之家从报告获悉，本轮暴跌的核心诱因是存储芯片危机持续发酵。MEA 市场高度依赖入门级机型走量，而存储芯片成本占入门手机物料成本的比例极高，小型厂商缺乏规模化采购能力，无法在适配入门机型的价…",
         "badge": "IT之家"
       },
       {
@@ -441,23 +442,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50693617",
+        "id": "hn-50689816",
         "category": "dev",
-        "title": "Self-hosted software development factory",
-        "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
         "source": "Hacker News",
-        "publishedAt": "2026-11-29T23:36:19.000Z",
+        "publishedAt": "2026-11-29T17:02:54.000Z",
         "badge": "HN",
-        "signal": "185 分 · 77 评论"
+        "signal": "437 分 · 116 评论"
       },
       {
-        "id": "cn-toutiao-7713273397505163306",
+        "id": "cn-toutiao-7708873610127065610",
         "category": "cn",
-        "title": "茅台回应“张雪求购飞天”",
-        "url": "https://www.toutiao.com/trending/7713273397505163306/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713273397505163306%22%2C%22hot_board_impr_id%22%3A%222026113017525345893F48508A39140AA9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8C%85%E5%8F%B0%E5%9B%9E%E5%BA%94%E2%80%9C%E5%BC%A0%E9%9B%AA%E6%B1%82%E8%B4%AD%E9%A3%9E%E5%A4%A9%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7713273397505163306",
+        "title": "华为昇腾芯片中国市场份额已超英伟达",
+        "url": "https://www.toutiao.com/trending/7708873610127065610/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227708873610127065610%22%2C%22hot_board_impr_id%22%3A%222026113019334602CF0492EC5889D8C7C9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8D%8E%E4%B8%BA%E6%98%87%E8%85%BE%E8%8A%AF%E7%89%87%E4%B8%AD%E5%9B%BD%E5%B8%82%E5%9C%BA%E4%BB%BD%E9%A2%9D%E5%B7%B2%E8%B6%85%E8%8B%B1%E4%BC%9F%E8%BE%BE%22%7D&rank=&style_id=40132&topic_id=7708873610127065610",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "20,857,433 热度"
+        "signal": "22,699,476 热度"
       },
       {
         "id": "github-advisory-ghsa-crj3-q72p-ggqm",
@@ -471,24 +472,24 @@
         "signal": "CRITICAL · CVSS 9.3"
       },
       {
-        "id": "ai-hugging-face-819f2bb8e324e5e7",
+        "id": "ai-hugging-face-3d2697b636d74b83",
         "category": "ai",
-        "title": "Swarms, Flocks, Gangs: How to build, train, and evaluate multi-agent systems",
-        "url": "https://huggingface.co/blog/training-swarms",
+        "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
+        "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
         "source": "Hugging Face",
-        "publishedAt": "2026-11-26T00:00:00.000Z",
+        "publishedAt": "2026-11-26T05:05:36.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1260962",
+        "id": "v2ex-1261013",
         "category": "dev",
-        "title": "制作简易农用无人机，硬件推荐",
-        "url": "https://www.v2ex.com/t/1260962",
+        "title": "Google CEO Sundar Pichai 回应 Antigravity 相关封号：系自动安全风控触发，明天起扩大短信验证范围",
+        "url": "https://www.v2ex.com/t/1261013",
         "source": "V2EX 技术",
-        "publishedAt": "2026-11-30T07:30:01.000Z",
-        "summary": "老家有 300 亩天，打算自己做一个无人机，用于日常农田生长检测，主要是拍照或录制视频。 有没有推荐，主要是打算自己组装后期升级使用。 硬件这块，目前不是很熟悉，有推荐，我自己可以熟悉一下， 后期打算再接入红外摄像头。 其中比较大一块土地面积大约在 100 亩",
+        "publishedAt": "2026-11-30T09:31:05.000Z",
+        "summary": "刚刷到 Pichai 的 tweet。 他把临时锁号归因于自动安全信号，否认和 Antigravity 用量有关，还顺便宣布明天起扩大短信验证范围，缩短自助处理耗时。 最近看到 Antigravity 误伤正常开发者和重度用户的情况不少。 发帖时间显示是 2026 年 11 月 30 日 12:06，浏览量到了 88.2 万，评论有 926 条。 平时折腾账号或新工具遇到误杀的朋友，明天起解封流程应该会顺一点。",
         "badge": "程序员",
-        "signal": "18 回复"
+        "signal": "2 回复"
       }
     ]
   },
@@ -505,8 +506,8 @@
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
-        "stars": 29213,
-        "starsToday": 1221
+        "stars": 29332,
+        "starsToday": 1514
       },
       {
         "id": "github-4251a228ae407247",
@@ -515,8 +516,8 @@
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 330241,
-        "starsToday": 826
+        "stars": 330296,
+        "starsToday": 910
       },
       {
         "id": "github-6cad99e48ae79e8b",
@@ -525,8 +526,8 @@
         "url": "https://github.com/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
-        "stars": 68499,
-        "starsToday": 622
+        "stars": 68533,
+        "starsToday": 724
       },
       {
         "id": "github-9bce4ceaabd5b747",
@@ -535,8 +536,8 @@
         "url": "https://github.com/jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
-        "stars": 73348,
-        "starsToday": 353
+        "stars": 73389,
+        "starsToday": 683
       },
       {
         "id": "github-e0c5b60fcbe6479b",
@@ -545,8 +546,8 @@
         "url": "https://github.com/cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 20497,
-        "starsToday": 175
+        "stars": 20510,
+        "starsToday": 249
       },
       {
         "id": "github-7491830dc8888f7f",
@@ -555,8 +556,8 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "language": "TypeScript",
-        "stars": 213295,
-        "starsToday": 655
+        "stars": 213341,
+        "starsToday": 796
       },
       {
         "id": "github-8eba49d1985708e4",
@@ -565,8 +566,8 @@
         "url": "https://github.com/nginx/nginx",
         "description": "The official NGINX Open Source repository.",
         "language": "C",
-        "stars": 33933,
-        "starsToday": 94
+        "stars": 33948,
+        "starsToday": 145
       },
       {
         "id": "github-be5080db5ea179e4",
@@ -575,8 +576,8 @@
         "url": "https://github.com/openvinotoolkit/openvino",
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
-        "stars": 13224,
-        "starsToday": 101
+        "stars": 13230,
+        "starsToday": 144
       },
       {
         "id": "github-231c4b191ae0f4ae",
@@ -585,8 +586,8 @@
         "url": "https://github.com/cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
-        "stars": 75804,
-        "starsToday": 530
+        "stars": 75855,
+        "starsToday": 685
       },
       {
         "id": "github-5524ff15f43adf61",
@@ -595,10 +596,10 @@
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
-        "stars": 77811,
-        "starsToday": 552
+        "stars": 77849,
+        "starsToday": 768
       }
     ],
-    "updatedAt": "2026-11-30T09:52:53.906Z"
+    "updatedAt": "2026-11-30T11:33:46.901Z"
   }
 }
