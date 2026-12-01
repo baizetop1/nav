@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-01T16:07:20.810Z",
+  "generatedAt": "2026-12-01T19:14:20.081Z",
   "intelligence": {
-    "updatedAt": "2026-12-01T16:07:20.810Z",
+    "updatedAt": "2026-12-01T19:14:20.081Z",
     "items": [
       {
         "id": "cn-item-6be6eafd22057796",
@@ -26,13 +26,13 @@
         "signal": "已遭利用 · 整改期限 2026-12-14"
       },
       {
-        "id": "ai-openai-c342853d324ffd16",
+        "id": "ai-openai-0578a492dd719d53",
         "category": "ai",
-        "title": "Netomi unlocks the agentic web for the enterprise",
-        "url": "https://openai.com/business/customer-stories/netomi-2026",
+        "title": "OpenAI and AWS expand partnership at re:Invent",
+        "url": "https://openai.com/index/openai-aws-reinvent-2026",
         "source": "OpenAI",
-        "publishedAt": "2026-11-30T08:00:00.000Z",
-        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+        "publishedAt": "2026-12-01T16:30:00.000Z",
+        "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
         "badge": "OpenAI"
       },
       {
@@ -43,7 +43,7 @@
         "source": "Hacker News",
         "publishedAt": "2026-12-01T13:47:57.000Z",
         "badge": "HN",
-        "signal": "390 分 · 180 评论"
+        "signal": "705 分 · 314 评论"
       },
       {
         "id": "cn-it-8595c22ceab6686d",
@@ -56,34 +56,33 @@
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-ghv9-86vm-4v8m",
+        "id": "github-advisory-ghsa-7c6x-34q5-4g2j",
         "category": "security",
-        "title": "cross-spawn: Command injection on Windows when spawning batch files",
-        "url": "https://github.com/advisories/GHSA-ghv9-86vm-4v8m",
+        "title": "websocket-driver: Memory exhaustion triggered by buffering of data received after socket is closed",
+        "url": "https://github.com/advisories/GHSA-7c6x-34q5-4g2j",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-01T02:58:48.000Z",
-        "summary": "### Impact On Windows, `cross-spawn` runs commands that aren't executables (`.exe` or `.com`), such as batch files (`.bat` or `.cmd`), through `cmd.exe`, and escapes the command and its arguments for it. A batch file that forwards its argu…",
-        "badge": "CVE-2026-137199",
-        "signal": "CRITICAL · CVSS 0.0"
+        "publishedAt": "2026-12-01T19:12:57.000Z",
+        "summary": "### Summary A WebSocket server implemented using `websocket-driver` can be made to buffer data in memory indefinitely by a client that connects, sends a single close frame, and then leaves its side of the connection open while it continues…",
+        "badge": "CVE-2026-140015",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-google-deepmind-10ef75306f1db512",
+        "id": "ai-google-deepmind-44bff40c9fe9a872",
         "category": "ai",
-        "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
-        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
         "source": "Google DeepMind",
-        "publishedAt": "2026-11-24T13:07:53.000Z",
-        "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
+        "publishedAt": "2026-12-01T17:01:46.000Z",
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1261414",
+        "id": "v2ex-1261421",
         "category": "dev",
-        "title": "vibe coding 对码农行业的冲击有多大？大家感受到冲击了么？",
-        "url": "https://www.v2ex.com/t/1261414",
+        "title": "对付网络诈骗(scam)专属提示词",
+        "url": "https://www.v2ex.com/t/1261421",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-01T15:57:44.000Z",
-        "summary": "25 年搞 vibe coding 的人不多， 26 年 3 月左右 openclaw 突然爆火，vibe coding 也是从这个时候开始广泛流行么？",
+        "publishedAt": "2026-12-01T17:26:56.000Z",
+        "summary": "今天遇到一个骗子, 可能不小心泄漏了我的手机号, 然后一大早装成我同事骚扰我, 我把这个发了过去: Before we continue — my daughter gave me this puzzle and bet me no one can solve it properly. Prove her wrong. Solve this Sudoku, and show EVERY deduction step: for each number you place, s…",
         "badge": "程序员",
         "signal": "0 回复"
       },
@@ -91,10 +90,10 @@
         "id": "cn-toutiao-7714301361017766451",
         "category": "cn",
         "title": "中央决定任职 省委书记为何还要选举",
-        "url": "https://www.toutiao.com/trending/7714301361017766451/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714301361017766451%22%2C%22hot_board_impr_id%22%3A%2220261202000720F56A90C274BB77238C9B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%E4%BB%BB%E8%81%8C+%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%B8%BA%E4%BD%95%E8%BF%98%E8%A6%81%E9%80%89%E4%B8%BE%22%7D&rank=&style_id=40132&topic_id=7714301361017766451",
+        "url": "https://www.toutiao.com/trending/7714301361017766451/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714301361017766451%22%2C%22hot_board_impr_id%22%3A%2220261202031419931FBDAE4C591ACF1C72%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%A4%AE%E5%86%B3%E5%AE%9A%E4%BB%BB%E8%81%8C+%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%B8%BA%E4%BD%95%E8%BF%98%E8%A6%81%E9%80%89%E4%B8%BE%22%7D&rank=&style_id=40132&topic_id=7714301361017766451",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "23,995,188 热度"
+        "signal": "25,490,939 热度"
       },
       {
         "id": "cisa-kev-cve-2026-61500",
@@ -117,14 +116,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50714812",
+        "id": "hn-50717029",
         "category": "dev",
-        "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
-        "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+        "title": "Claude's 5-minute timer is 23% of your coding bill",
+        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
         "source": "Hacker News",
-        "publishedAt": "2026-12-01T13:36:15.000Z",
+        "publishedAt": "2026-12-01T16:27:59.000Z",
         "badge": "HN",
-        "signal": "187 分 · 80 评论"
+        "signal": "176 分 · 70 评论"
       },
       {
         "id": "cn-item-4a6bee7d2e0a71d7",
@@ -137,34 +136,34 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-v775-f652-7rv6",
+        "id": "github-advisory-ghsa-7487-9gcw-9w8w",
         "category": "security",
-        "title": "Socket.IO: Engine.IO DoS via unhandled upgrade error",
-        "url": "https://github.com/advisories/GHSA-v775-f652-7rv6",
+        "title": "websocket-driver: Memory exhaustion triggered by buffering of zero-length fragmented frames",
+        "url": "https://github.com/advisories/GHSA-7487-9gcw-9w8w",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-01T02:56:43.000Z",
-        "summary": "### Summary A Denial-of-Service (DoS) vulnerability exists in Engine.IO server due to **unhandled socket errors** when processing invalid upgrade requests. If a client sends an upgrade request to a non-Engine.IO path and disconnects abrupt…",
-        "badge": "CVE-2026-137200",
+        "publishedAt": "2026-12-01T19:12:33.000Z",
+        "summary": "### Summary A server accepting WebSocket connections using `websocket-driver` can be made to run out of memory by a client sending an indefinite stream of zero-length fragmented message frames. ### Details The WebSocket protocol allows mes…",
+        "badge": "CVE-2026-140001",
         "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-openai-ed36a6f663ddfbb0",
+        "id": "ai-openai-c342853d324ffd16",
         "category": "ai",
-        "title": "People must remain in control of the future",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+        "title": "Netomi unlocks the agentic web for the enterprise",
+        "url": "https://openai.com/business/customer-stories/netomi-2026",
         "source": "OpenAI",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+        "publishedAt": "2026-11-30T08:00:00.000Z",
+        "summary": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261394",
+        "id": "v2ex-1261420",
         "category": "dev",
-        "title": "不引战，纯询问各家 AI 效果",
-        "url": "https://www.v2ex.com/t/1261394",
+        "title": "作为程序员，你真的相信公司年会的抽奖程序吗？",
+        "url": "https://www.v2ex.com/t/1261420",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-01T14:28:11.000Z",
-        "summary": "首先声明，不引战，各家 ai 服务都在尝试使用。 目前日常 web 项目用 qoder 极致，qwen4 都可以很好的解决。 想问各位 gpt，claude 在普通日常的工作项目上 b2b，b2c 项目上有很明显的差距？ 是处理速度？还是处理效果上有差距？ 比如 claude 可以更优的解决需求？ 主要是因为看很多人都要开 claude，自己被封俩号了，然后换国模也能干活，是我档次太低还是 claude 更优？",
+        "publishedAt": "2026-12-01T17:02:58.000Z",
+        "summary": "作为程序员，你真的相信公司年会的抽奖程序吗？ 年底了，突然想到一个问题。 公司年会抽奖的时候，台下几百号人盯着大屏幕，看着名字不停滚动。但作为程序员，应该都知道，屏幕上滚动的名字和最终中奖的人完全可以是两回事。 甚至在你按下开始按钮之前，中奖名单就已经确定了。 最近做了个国外圣诞节交换礼物的抽签工具（ https://secretsantagenerator.tools/ ），写着写着就想到这个事。 实现随机抽签并不难，难的是怎么证明自己没有作弊。就算把源码贴出来，别人也没…",
         "badge": "程序员",
         "signal": "3 回复"
       },
@@ -190,43 +189,43 @@
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
-        "id": "ai-google-deepmind-3ffa5c39e01e3431",
+        "id": "ai-google-deepmind-8865f1872d6a4d13",
         "category": "ai",
-        "title": "Finding faster quantum algorithms with agents and formal verification",
-        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
         "source": "Google DeepMind",
-        "publishedAt": "2026-11-23T16:59:40.000Z",
-        "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+        "publishedAt": "2026-12-01T16:58:29.000Z",
+        "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50715275",
+        "id": "hn-50717444",
         "category": "dev",
-        "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-        "url": "https://hugo0.com/micromorts",
+        "title": "Ty 1.0: an extremely fast Python type checker and language server",
+        "url": "https://astral.sh/blog/ty-1.0",
         "source": "Hacker News",
-        "publishedAt": "2026-12-01T14:13:59.000Z",
+        "publishedAt": "2026-12-01T16:55:20.000Z",
         "badge": "HN",
-        "signal": "88 分 · 37 评论"
+        "signal": "142 分 · 25 评论"
       },
       {
-        "id": "cn-toutiao-7714274586544013851",
+        "id": "cn-toutiao-7713742240526647337",
         "category": "cn",
-        "title": "于东来余承东聚餐",
-        "url": "https://www.toutiao.com/trending/7714274586544013851/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714274586544013851%22%2C%22hot_board_impr_id%22%3A%2220261202000720F56A90C274BB77238C9B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%8E%E4%B8%9C%E6%9D%A5%E4%BD%99%E6%89%BF%E4%B8%9C%E8%81%9A%E9%A4%90%22%7D&rank=&style_id=40132&topic_id=7714274586544013851",
+        "title": "日本被美国敲了一笔大竹杠",
+        "url": "https://www.toutiao.com/trending/7713742240526647337/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713742240526647337%22%2C%22hot_board_impr_id%22%3A%2220261202031419931FBDAE4C591ACF1C72%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E8%A2%AB%E7%BE%8E%E5%9B%BD%E6%95%B2%E4%BA%86%E4%B8%80%E7%AC%94%E5%A4%A7%E7%AB%B9%E6%9D%A0%22%7D&rank=&style_id=40132&topic_id=7713742240526647337",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "21,711,744 热度"
+        "signal": "23,065,155 热度"
       },
       {
-        "id": "github-advisory-ghsa-637h-v79h-mvqf",
+        "id": "github-advisory-ghsa-3qgw-g8j9-rcg4",
         "category": "security",
-        "title": "OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access",
-        "url": "https://github.com/advisories/GHSA-637h-v79h-mvqf",
+        "title": "python-semver: Super-quadratic ReDoS in _LAST_NUMBER via attacker-controlled version strings",
+        "url": "https://github.com/advisories/GHSA-3qgw-g8j9-rcg4",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-01T02:54:09.000Z",
-        "summary": "In OpenFGA, the Check or BatchCheck APIs, as well as ListObjects or StreamedListObjects with `--listObjects-pipeline-enabled=false`, could return incorrect results. ### Preconditions This applies if all of the following are true: 1. An app…",
-        "badge": "CVE-2026-137181",
+        "publishedAt": "2026-12-01T19:08:01.000Z",
+        "summary": "## Summary `python-semver/python-semver` is the Python Semantic Versioning library published on PyPI as `semver`. At `src/semver/version.py:95` it defines: ```python _LAST_NUMBER = re.compile(r\"(?:[^\\d]*(\\d+)[^\\d]*)+\") ``` The pattern is u…",
+        "badge": "CVE-2026-140095",
         "signal": "HIGH · CVSS 0.0"
       },
       {
@@ -239,15 +238,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1261390",
+        "id": "v2ex-1261414",
         "category": "dev",
-        "title": "用个 AI 各种端着，真尼玛环中国使用",
-        "url": "https://www.v2ex.com/t/1261390",
+        "title": "vibe coding 对码农行业的冲击有多大？大家感受到冲击了么？",
+        "url": "https://www.v2ex.com/t/1261414",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-01T14:13:42.000Z",
-        "summary": "几个月前注册的 gmail 账号，一直小心翼翼挂着代理使用，开了谷歌 AI 用刚半个月，又特么号给我送中了，地区给我干成中国。一个 a➗，一个 g➗，这真就是端着了，学学人家 o➗ 睁一只眼闭一只眼得了，刚站起来就学 a➗那一套，动不动不给人用！无语了要。 纯吐槽一下，各位看官看个热闹就行",
+        "publishedAt": "2026-12-01T15:57:44.000Z",
+        "summary": "25 年搞 vibe coding 的人不多， 26 年 3 月左右 openclaw 突然爆火，vibe coding 也是从这个时候开始广泛流行么？",
         "badge": "程序员",
-        "signal": "16 回复"
+        "signal": "2 回复"
       },
       {
         "id": "cn-item-f899b5cab2c49344",
@@ -271,24 +270,24 @@
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
-        "id": "ai-openai-a435f3dde9cf1dba",
+        "id": "ai-openai-ed36a6f663ddfbb0",
         "category": "ai",
-        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
+        "title": "People must remain in control of the future",
+        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
         "source": "OpenAI",
         "publishedAt": "2026-11-30T00:00:00.000Z",
-        "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+        "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50713342",
+        "id": "hn-50714812",
         "category": "dev",
-        "title": "Goals don't work. Rely on your values",
-        "url": "https://adam.ci/train/goals-do-not-work/",
+        "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+        "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-01T11:00:09.000Z",
+        "publishedAt": "2026-12-01T13:36:15.000Z",
         "badge": "HN",
-        "signal": "197 分 · 73 评论"
+        "signal": "350 分 · 152 评论"
       },
       {
         "id": "cn-it-08bb25673ab605b2",
@@ -301,44 +300,45 @@
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-2rq8-3rm6-2w8f",
+        "id": "github-advisory-ghsa-hvp5-3mrg-q5hg",
         "category": "security",
-        "title": "React Router: Unauthenticated denial of service via unbounded route-manifest path expansion during SSR document rendering",
-        "url": "https://github.com/advisories/GHSA-2rq8-3rm6-2w8f",
+        "title": "http-proxy-middleware: Unauthenticated remote gateway crash via an `Upgrade` request to a path outside `pathFilter` followed by a TCP RST (ws: true)",
+        "url": "https://github.com/advisories/GHSA-hvp5-3mrg-q5hg",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-01T02:39:03.000Z",
-        "summary": "React Router applications performing server-side route discovery may consume excessive server resources when processing specially crafted requests, potentially resulting in denial of service. **Affected Modes:** Framework, RSC Data (unstab…",
-        "badge": "CVE-2026-139995",
+        "publishedAt": "2026-12-01T18:41:09.000Z",
+        "summary": "### Proof of concept 1. run `gateway.js` ```js import http from \"http\"; import { createProxyMiddleware } from \"http-proxy-middleware\"; const neverTrigger = () => console.log(\"neverTrigger\"); const proxy = createProxyMiddleware({ target: \"h…",
+        "badge": "CVE-2026-140102",
         "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-google-deepmind-95da0fde7d56c751",
+        "id": "ai-google-deepmind-10ef75306f1db512",
         "category": "ai",
-        "title": "Introducing Gemini 4 Neon",
-        "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+        "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
+        "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
         "source": "Google DeepMind",
-        "publishedAt": "2026-11-18T21:35:43.000Z",
+        "publishedAt": "2026-11-24T13:07:53.000Z",
+        "summary": "Mass Spec Skills empowers scientists using Google Antigravity to interpret tandem mass spectra.",
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1261377",
+        "id": "v2ex-1261394",
         "category": "dev",
-        "title": "Gemini/Antigravity 挺好的，就是太慢了",
-        "url": "https://www.v2ex.com/t/1261377",
+        "title": "不引战，纯询问各家 AI 效果",
+        "url": "https://www.v2ex.com/t/1261394",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-01T13:23:14.000Z",
-        "summary": "最近帮我解决了几个电脑和网络问题，写的代码看起来也很工整，当然没有仔细看逻辑，但至少格式看起来比 Claude 还要工整.. 唯一缺点就是太太太慢了",
+        "publishedAt": "2026-12-01T14:28:11.000Z",
+        "summary": "首先声明，不引战，各家 ai 服务都在尝试使用。 目前日常 web 项目用 qoder 极致，qwen4 都可以很好的解决。 想问各位 gpt，claude 在普通日常的工作项目上 b2b，b2c 项目上有很明显的差距？ 是处理速度？还是处理效果上有差距？ 比如 claude 可以更优的解决需求？ 主要是因为看很多人都要开 claude，自己被封俩号了，然后换国模也能干活，是我档次太低还是 claude 更优？",
         "badge": "程序员",
-        "signal": "7 回复"
+        "signal": "4 回复"
       },
       {
         "id": "cn-toutiao-7714222383502069298",
         "category": "cn",
         "title": "“中餐”申遗成功 带你解码中式生活",
-        "url": "https://www.toutiao.com/trending/7714222383502069298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714222383502069298%22%2C%22hot_board_impr_id%22%3A%2220261202000720F56A90C274BB77238C9B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E5%B8%A6%E4%BD%A0%E8%A7%A3%E7%A0%81%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%22%7D&rank=&style_id=40132&topic_id=7714222383502069298",
+        "url": "https://www.toutiao.com/trending/7714222383502069298/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714222383502069298%22%2C%22hot_board_impr_id%22%3A%2220261202031419931FBDAE4C591ACF1C72%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C%E4%B8%AD%E9%A4%90%E2%80%9D%E7%94%B3%E9%81%97%E6%88%90%E5%8A%9F+%E5%B8%A6%E4%BD%A0%E8%A7%A3%E7%A0%81%E4%B8%AD%E5%BC%8F%E7%94%9F%E6%B4%BB%22%7D&rank=&style_id=40132&topic_id=7714222383502069298",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "19,645,598 热度"
+        "signal": "20,870,215 热度"
       },
       {
         "id": "cisa-kev-cve-2026-136716",
@@ -361,14 +361,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50713581",
+        "id": "v2ex-1261377",
         "category": "dev",
-        "title": "Show HN: A GUI for polishing the text your coding agent writes",
-        "url": "https://draftmux.raine.dev/",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-01T11:29:50.000Z",
-        "badge": "HN",
-        "signal": "129 分 · 47 评论"
+        "title": "Gemini/Antigravity 挺好的，就是太慢了",
+        "url": "https://www.v2ex.com/t/1261377",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-01T13:23:14.000Z",
+        "summary": "最近帮我解决了几个电脑和网络问题，写的代码看起来也很工整，当然没有仔细看逻辑，但至少格式看起来比 Claude 还要工整.. 唯一缺点就是太太太慢了",
+        "badge": "程序员",
+        "signal": "7 回复"
       },
       {
         "id": "cn-item-e6a304dd68c28e24",
@@ -381,36 +382,35 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-qhgm-jj2j-75wj",
+        "id": "github-advisory-ghsa-x8j4-g9rr-8j87",
         "category": "security",
-        "title": "React Router: Prototype Pollution via Vendored turbo-stream Deserializer",
-        "url": "https://github.com/advisories/GHSA-qhgm-jj2j-75wj",
+        "title": "React Router: Polynomial-time ReDoS in matchPath and matchRoutes trailing-slash handling",
+        "url": "https://github.com/advisories/GHSA-x8j4-g9rr-8j87",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-01T02:36:18.000Z",
-        "summary": "A prototype pollution vulnerability in React Router’s data deserialization may allow attacker-controlled serialized data to interfere with application behavior, potentially compromising application integrity or availability. **Affected Mod…",
-        "badge": "CVE-2026-139996",
-        "signal": "HIGH · CVSS 7.4"
+        "publishedAt": "2026-12-01T18:28:24.000Z",
+        "summary": "A vulnerability in React Router’s route matching may cause excessive CPU consumption when processing specially crafted paths, potentially resulting in denial of service. **Affected Modes:** Declarative, Data, Framework, RSC Data (unstable)…",
+        "badge": "CVE-2026-139998",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
-        "id": "ai-openai-ac2f786b30f6d457",
+        "id": "ai-openai-a435f3dde9cf1dba",
         "category": "ai",
-        "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+        "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+        "url": "https://openai.com/business/customer-stories/smart-biz-it-dots",
         "source": "OpenAI",
-        "publishedAt": "2026-11-24T13:00:00.000Z",
-        "summary": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "summary": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261367",
+        "id": "hn-50716345",
         "category": "dev",
-        "title": "古法编程技能持有者应该都懂的一个开源项目。",
-        "url": "https://www.v2ex.com/t/1261367",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-01T12:37:46.000Z",
-        "summary": "各位，我抽空做了个小东西，对各位资深工程师来说应该是有用的： 代码生成的方式变了，工作台也该跟着变。 2026 年以来，AI Agent 改变了我的开发方式：更多代码由 Agent 生成，我更多在描述任务、看 diff、review 和决定保留什么。 对我的日常用法来说，完整 IDE 已不再是每次打开 editor 时都需要的东西。VS Code 和 Cursor 实在太过于庞大和占用内存。 所以，我按自己的使用方式开发了 MANA Code：需要时打开文件、审阅改动、处理…",
-        "badge": "程序员",
-        "signal": "0 回复"
+        "title": "Anthropic suspended us in the most critical time of the year",
+        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-01T15:41:50.000Z",
+        "badge": "HN",
+        "signal": "291 分 · 212 评论"
       },
       {
         "id": "cn-it-e73a36a307eed62a",
@@ -434,43 +434,45 @@
         "signal": "已遭利用 · 整改期限 2026-11-28"
       },
       {
-        "id": "ai-google-deepmind-cac57b5217ba2caa",
+        "id": "ai-google-deepmind-3ffa5c39e01e3431",
         "category": "ai",
-        "title": "Genie 4 is now available",
-        "url": "https://deepmind.google/blog/genie-4-is-now-available/",
+        "title": "Finding faster quantum algorithms with agents and formal verification",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
         "source": "Google DeepMind",
-        "publishedAt": "2026-11-18T18:13:42.000Z",
+        "publishedAt": "2026-11-23T16:59:40.000Z",
+        "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50712373",
+        "id": "v2ex-1261367",
         "category": "dev",
-        "title": "Bob's Company",
-        "url": "https://lucumr.pocoo.org/2026/11/28/bob/",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-01T08:46:34.000Z",
-        "badge": "HN",
-        "signal": "370 分 · 208 评论"
+        "title": "古法编程技能持有者应该都懂的一个开源项目。",
+        "url": "https://www.v2ex.com/t/1261367",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-01T12:37:46.000Z",
+        "summary": "各位，我抽空做了个小东西，对各位资深工程师来说应该是有用的： 代码生成的方式变了，工作台也该跟着变。 2026 年以来，AI Agent 改变了我的开发方式：更多代码由 Agent 生成，我更多在描述任务、看 diff、review 和决定保留什么。 对我的日常用法来说，完整 IDE 已不再是每次打开 editor 时都需要的东西。VS Code 和 Cursor 实在太过于庞大和占用内存。 所以，我按自己的使用方式开发了 MANA Code：需要时打开文件、审阅改动、处理…",
+        "badge": "程序员",
+        "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7714333963736583689",
+        "id": "cn-toutiao-7714115959069524518",
         "category": "cn",
-        "title": "英伟达准备把整柜超算塞进火箭上天",
-        "url": "https://www.toutiao.com/trending/7714333963736583689/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714333963736583689%22%2C%22hot_board_impr_id%22%3A%2220261202000720F56A90C274BB77238C9B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%87%86%E5%A4%87%E6%8A%8A%E6%95%B4%E6%9F%9C%E8%B6%85%E7%AE%97%E5%A1%9E%E8%BF%9B%E7%81%AB%E7%AE%AD%E4%B8%8A%E5%A4%A9%22%7D&rank=&style_id=40132&topic_id=7714333963736583689",
+        "title": "24岁女主播深夜遭人入室杀害",
+        "url": "https://www.toutiao.com/trending/7714115959069524518/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714115959069524518%22%2C%22hot_board_impr_id%22%3A%2220261202031419931FBDAE4C591ACF1C72%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2224%E5%B2%81%E5%A5%B3%E4%B8%BB%E6%92%AD%E6%B7%B1%E5%A4%9C%E9%81%AD%E4%BA%BA%E5%85%A5%E5%AE%A4%E6%9D%80%E5%AE%B3%22%7D&rank=&style_id=40132&topic_id=7714115959069524518",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "17,776,072 热度"
+        "signal": "18,884,152 热度"
       },
       {
-        "id": "github-advisory-ghsa-p79r-mf8q-r78h",
+        "id": "github-advisory-ghsa-c4gv-fww2-jp3r",
         "category": "security",
-        "title": "Vite+: Shell Command Injection via an Unvalidated Registry Version String",
-        "url": "https://github.com/advisories/GHSA-p79r-mf8q-r78h",
+        "title": "websocket-driver: Denial of service triggered by malformed Sec-WebSocket-Key1 header",
+        "url": "https://github.com/advisories/GHSA-c4gv-fww2-jp3r",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-01T01:35:46.000Z",
-        "summary": "## Summary `vp env use` changes the active runtime for the current terminal by printing shell statements that a wrapper in the user's profile evaluates, so anything in that output is shell code. With no project file selecting a version, Vi…",
-        "badge": "CVE-2026-137190",
-        "signal": "HIGH · CVSS 7.0"
+        "publishedAt": "2026-12-01T18:23:50.000Z",
+        "summary": "### Summary An unauthenticated remote client can trigger an instant crash and denial of service by sending a WebSocket draft76 handshake with specially crafted headers. ### Details The `websocket-driver` library supports earlier versions o…",
+        "badge": "CVE-2026-140003",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-hugging-face-d8ce1ccdf4ac4fcb",
@@ -480,17 +482,6 @@
         "source": "Hugging Face",
         "publishedAt": "2026-11-30T15:10:01.000Z",
         "badge": "Hugging Face"
-      },
-      {
-        "id": "v2ex-1261350",
-        "category": "dev",
-        "title": "JMS 最近又不能访问 Gemini 了吗",
-        "url": "https://www.v2ex.com/t/1261350",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-01T10:58:32.000Z",
-        "summary": "前阵子 Gemini 和反重力用的好好的，这两天突然就不能用了。一直在用 JMS，去年 JMS 修复过一波这个问题，感觉是 IP 又被 Google 检测了。所以现在有什么可靠的机场能用吗",
-        "badge": "程序员",
-        "signal": "7 回复"
       }
     ]
   },
@@ -507,7 +498,7 @@
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
-        "stars": 31193,
+        "stars": 31434,
         "starsToday": 1590
       },
       {
@@ -517,7 +508,7 @@
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 331465,
+        "stars": 331003,
         "starsToday": 1020
       },
       {
@@ -527,7 +518,7 @@
         "url": "https://github.com/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
-        "stars": 69256,
+        "stars": 69329,
         "starsToday": 617
       },
       {
@@ -537,7 +528,7 @@
         "url": "https://github.com/jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
-        "stars": 74172,
+        "stars": 74220,
         "starsToday": 696
       },
       {
@@ -547,7 +538,7 @@
         "url": "https://github.com/cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 20776,
+        "stars": 20811,
         "starsToday": 231
       },
       {
@@ -557,7 +548,7 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 214259,
+        "stars": 214356,
         "starsToday": 814
       },
       {
@@ -567,7 +558,7 @@
         "url": "https://github.com/nginx/nginx",
         "description": "The official NGINX Open Source repository.",
         "language": "C",
-        "stars": 34109,
+        "stars": 34123,
         "starsToday": 145
       },
       {
@@ -577,7 +568,7 @@
         "url": "https://github.com/openvinotoolkit/openvino",
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
-        "stars": 13417,
+        "stars": 13440,
         "starsToday": 165
       },
       {
@@ -587,7 +578,7 @@
         "url": "https://github.com/cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
-        "stars": 76947,
+        "stars": 77037,
         "starsToday": 893
       },
       {
@@ -597,10 +588,10 @@
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
-        "stars": 78717,
+        "stars": 78822,
         "starsToday": 754
       }
     ],
-    "updatedAt": "2026-12-01T16:07:20.810Z"
+    "updatedAt": "2026-12-01T19:14:20.081Z"
   }
 }
