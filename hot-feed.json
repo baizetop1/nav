@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-03T00:26:14.593Z",
+  "generatedAt": "2026-12-03T16:35:04.934Z",
   "intelligence": {
-    "updatedAt": "2026-12-03T00:26:14.593Z",
+    "updatedAt": "2026-12-03T16:35:04.934Z",
     "items": [
       {
-        "id": "cn-item-197f34c7b4d8994d",
+        "id": "cn-item-d7ea59de238b9568",
         "category": "cn",
-        "title": "4日起中东部将有大范围雨雪天气 苏皖川渝等地有大雾",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10741755.shtml",
+        "title": "奶茶大战，又要来了？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742212.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-03T00:01:35.000Z",
-        "summary": "中新网12月3日电 据中央气象台网站3日消息，昨日，新疆、吉林等地出现降雪；今晨，江苏、安徽、湖南、江西等地出现大雾。预计4日起，中东部地区将有大范围雨雪过程，局地有冻雨，关注对交通出行、能源保供、城市运行等的影响。今明新疆北部仍有明显降雪，防范可能引发的次生灾害。另外，今天湖南、江西及重庆等地仍有大雾，部分地区有浓雾或强浓雾，关注对交通的影响。",
+        "publishedAt": "2026-12-03T11:45:27.000Z",
+        "summary": "中新网北京12月3日电(左雨晴) 奶茶又打“价格战”？",
         "badge": "中新网要闻"
       },
       {
@@ -26,44 +26,44 @@
         "signal": "已遭利用 · 整改期限 2026-12-14"
       },
       {
-        "id": "ai-openai-b29cd02dde08de01",
+        "id": "ai-openai-4cb875fa8c036c79",
         "category": "ai",
-        "title": "The demand for frontier intelligence",
-        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
         "source": "OpenAI",
-        "publishedAt": "2026-12-02T20:00:00.000Z",
-        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+        "publishedAt": "2026-12-03T14:00:00.000Z",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50736464",
+        "id": "hn-50746447",
         "category": "dev",
-        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+        "url": "https://www.grilled.media/feed-a-bee/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-02T21:26:00.000Z",
+        "publishedAt": "2026-12-03T14:43:06.000Z",
         "badge": "HN",
-        "signal": "366 分 · 85 评论"
+        "signal": "220 分 · 65 评论"
       },
       {
-        "id": "cn-it-21b66ebc45042282",
+        "id": "cn-it-82b8bb1319a1de72",
         "category": "cn",
-        "title": "马斯克称 SpaceX 星舰箭体堆叠将实现全自动化，耗时缩短至 5 分钟内",
-        "url": "https://www.ithome.com/1/036/074.htm",
+        "title": "Epic 喜加一：《Strange Antiquities》游戏免费领，探索神秘文物揭开谜团",
+        "url": "https://www.ithome.com/1/036/671.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-02T23:54:01.000Z",
-        "summary": "IT之家 12 月 3 日消息，埃隆 · 马斯克（Elon Musk）表示，SpaceX 星舰基地（Starbase）的星舰箭体堆叠作业将会实现全自动化，整套流程用时控制在五分钟以内。 IT之家注意到，该表态是马斯克在一条延时视频下做出的，视频记录了 42 号飞船被吊装到 22 号助推器上方的全过程。目前这套主吊装流程大约需要半小时，还要额外花费时间完成这枚全球最大轨道火箭的精准对位与锁固。 该目标延续了星舰项目一贯的自动化发展思路。箭载飞行计算机负责控制上升段制导、发动机…",
+        "publishedAt": "2026-12-03T16:00:12.000Z",
+        "summary": "IT之家 12 月 4 日消息，Epic 游戏商城本周免费赠送的游戏为《Strange Antiquities》，玩家现可前往 Epic 游戏商城领取。 IT之家附领取链接： 《Strange Antiquities》 《Strange Antiquities》是一款以 Undermere 为背景的神秘题材游戏。玩家将扮演一名神秘学术士学徒，探索各种神秘文物，辨别具有魔法力量的物品，并帮助当地居民解决问题，逐步揭开小镇隐藏的黑暗谜团。 作为《Strange Horticul…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-8h64-cpq2-9h2g",
+        "id": "github-advisory-ghsa-j7r2-xppq-m353",
         "category": "security",
-        "title": "Laravel: Denial of service via crafted JSON request body",
-        "url": "https://github.com/advisories/GHSA-8h64-cpq2-9h2g",
+        "title": "websocket-driver: Memory exhaustion triggered by small fragment frames holding long-lived references to TCP reads",
+        "url": "https://github.com/advisories/GHSA-j7r2-xppq-m353",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-03T00:09:18.000Z",
-        "summary": "A specially crafted JSON request of ordinary size can make a Laravel application use far too much CPU and memory while it handles the request. An unauthenticated attacker can send a small number of these requests at once to use up every PH…",
-        "badge": "CVE-2026-142612",
+        "publishedAt": "2026-12-03T02:45:03.000Z",
+        "summary": "### Summary With the default configuration options, an unauthenticated remote client is able to force the server to retain large `Buffer` objects in memory far longer than necessary, by sending it a series of small fragment frames embedded…",
+        "badge": "CVE-2026-140000",
         "signal": "HIGH · CVSS 7.5"
       },
       {
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1261747",
+        "id": "v2ex-1262014",
         "category": "dev",
-        "title": "做了个微信小程序，出门也能用语音喊电脑上的 Claude Code 改代码、跑测试",
-        "url": "https://www.v2ex.com/t/1261747",
+        "title": "看到很多人反应 Agy pro 消耗快，大概是 Claude code pro 的一半，比 codex 多一些",
+        "url": "https://www.v2ex.com/t/1262014",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-02T19:07:39.000Z",
-        "summary": "有时候让 Claude Code 跑测试，人已经窝到沙发上了，才想起来问一句：到底哪条没过？为了看两行结果，还得在手机上打开远程桌面，捏着屏幕放大终端。 所以我做了个 VS Code 扩展，配了个微信小程序。电脑上打开项目、绑好工作区，手机就能接着刚才那段对话，不用把报错再贴一遍。 录了段 30 秒的分屏视频，左手边拿着手机也能接着问，电脑上的任务照常跑： 如果 YouTube 打不开， 可以在官网看同一段演示 。 比如出门前，我在电脑上打一句：「跑一下测试，先别改代码。」…",
+        "publishedAt": "2026-12-03T14:43:28.000Z",
+        "summary": "想听听大家的体感，有使用其中两款 pro 或三款 pro 订阅的朋友说一下。 我个人感觉 codex pro 也就 claude code 的 1/3。",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "5 回复"
       },
       {
-        "id": "cn-toutiao-7714645420509528603",
+        "id": "cn-toutiao-7715065021989916196",
         "category": "cn",
-        "title": "男子中千万大奖瞒妻12年 法院判了",
-        "url": "https://www.toutiao.com/trending/7714645420509528603/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714645420509528603%22%2C%22hot_board_impr_id%22%3A%2220261203082614C9B832FEC9FC67352E1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%94%B7%E5%AD%90%E4%B8%AD%E5%8D%83%E4%B8%87%E5%A4%A7%E5%A5%96%E7%9E%92%E5%A6%BB12%E5%B9%B4+%E6%B3%95%E9%99%A2%E5%88%A4%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7714645420509528603",
+        "title": "日本右翼在中使馆外闹事高喊辱华口号",
+        "url": "https://www.toutiao.com/trending/7715065021989916196/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715065021989916196%22%2C%22hot_board_impr_id%22%3A%2220261204003504BF037E64FFED1E03C8EB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC%E5%8F%B3%E7%BF%BC%E5%9C%A8%E4%B8%AD%E4%BD%BF%E9%A6%86%E5%A4%96%E9%97%B9%E4%BA%8B%E9%AB%98%E5%96%8A%E8%BE%B1%E5%8D%8E%E5%8F%A3%E5%8F%B7%22%7D&rank=&style_id=40132&topic_id=7715065021989916196",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "36,952,353 热度"
+        "signal": "21,534,888 热度"
       },
       {
         "id": "cisa-kev-cve-2026-61500",
@@ -107,74 +107,74 @@
         "signal": "已遭利用 · 整改期限 2026-12-03"
       },
       {
-        "id": "ai-hugging-face-b63be8ae138dbd99",
+        "id": "ai-hugging-face-c86dc9c84cf7f490",
         "category": "ai",
-        "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-        "url": "https://huggingface.co/blog/allenai/molmoweb2",
+        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+        "url": "https://huggingface.co/blog/allenai/molmo3",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-02T15:59:23.000Z",
+        "publishedAt": "2026-12-03T15:55:32.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50730738",
+        "id": "hn-50744609",
         "category": "dev",
-        "title": "NSA advises immediate transition to post-quantum cryptography",
-        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "title": "Cloudflare will be fully post-quantum in 2027",
+        "url": "https://blog.cloudflare.com/project-quantum-leap/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-02T15:52:27.000Z",
+        "publishedAt": "2026-12-03T12:26:38.000Z",
         "badge": "HN",
-        "signal": "1517 分 · 845 评论"
+        "signal": "429 分 · 211 评论"
       },
       {
-        "id": "cn-item-3808c5946c51cbc5",
+        "id": "cn-item-87d4f53ab2440ac8",
         "category": "cn",
-        "title": "美国新泽西州发生枪击致多人死亡 枪手已被击毙",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741740.shtml",
+        "title": "市场监管总局通报2026年第三季度全国食品安全监督抽检情况",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-03/10742156.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-02T22:41:24.000Z",
-        "summary": "中新网12月3日电 据美媒2日报道，美国新泽西州发生枪击事件，造成1名警员和2名儿童死亡，枪手已被警方击毙。",
+        "publishedAt": "2026-12-03T10:31:27.000Z",
+        "summary": "中新网12月3日电 据国家市场监督管理总局网站消息，国家市场监督管理总局发布《2026年第三季度市场监管部门食品安全监督抽检情况通报》。通报指出，2026年第三季度，全国市场监管部门落实“四个最严”要求，坚持问题导向，强化全链条抽检，完成食品安全监督抽检2184294批次，总体不合格率为2.46%，食品安全状况总体平稳。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-7w94-hxwm-gg99",
+        "id": "github-advisory-ghsa-m6fh-58r7-x697",
         "category": "security",
-        "title": "Waline: UserList stored XSS via unescaped commenter fields",
-        "url": "https://github.com/advisories/GHSA-7w94-hxwm-gg99",
+        "title": "Fickling safety checks can miss dangerous standard-library imports",
+        "url": "https://github.com/advisories/GHSA-m6fh-58r7-x697",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-02T22:34:40.000Z",
-        "summary": "### Summary The `@waline/client` `UserList` widget builds its DOM by concatenating server-returned commenter fields directly into `root.innerHTML` with no HTML escaping. The commenter `nick` and `link` are stored and returned verbatim by t…",
-        "badge": "CVE-2026-64671",
-        "signal": "HIGH · CVSS 7.2"
+        "publishedAt": "2026-12-03T02:37:49.000Z",
+        "summary": "# Analysis The fix adds `_posixsubprocess`, `site` and `atexit` to the blocklist (https://github.com/trailofbits/fickling/commit/e8408615b63adf034f891f653692ab9b51f0f5af). # Original report _posixsubprocess, site, and atexit are missing fr…",
+        "badge": "CVE-2026-14534",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
-        "id": "ai-openai-cb268dfcb2ffdabc",
+        "id": "ai-openai-b29cd02dde08de01",
         "category": "ai",
-        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-        "url": "https://openai.com/business/customer-stories/leave-a-nest",
+        "title": "The demand for frontier intelligence",
+        "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
         "source": "OpenAI",
         "publishedAt": "2026-12-02T20:00:00.000Z",
-        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+        "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261723",
+        "id": "v2ex-1262009",
         "category": "dev",
-        "title": "网易 UU 远程真是个好东西啊",
-        "url": "https://www.v2ex.com/t/1261723",
+        "title": "模型升级以后，大家删过哪些原来觉得挺有用的配置？",
+        "url": "https://www.v2ex.com/t/1262009",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-02T15:08:39.000Z",
-        "summary": "我远程服务器连接，用 tailscale 太卡了，换了 UU 简直爽爆了，直接可以远程用 agent harness , 但是有个有个缺点，端口映射必须开着远程控制，这个什么时候能优化一个大的就完美了",
+        "publishedAt": "2026-12-03T14:14:18.000Z",
+        "summary": "我最近在整理自己的 dotfiles，想慢慢把 skills 减到个位数， AGENTS.md 也尽量控制在 3000 token 左右。这次删掉的一个 skill 叫 set-goal ，是我以前配合 /goal 用的 。 当时用 /goal 跑长任务，我经常只有个大概的想法，就会让 agent 先帮我想想，做到什么程度算完成，最后怎么检查。等这些说清楚了，再交给 /goal 去跑。用得多了，干脆做成了 skill。后来有些任务要转给另一个 agent，我又让它把验收条件…",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-it-e118a343a636a0eb",
+        "id": "cn-it-20d6b0ddab464e7e",
         "category": "cn",
-        "title": "微软发布 DirectX 12 Agility SDK 1.621，神经渲染推理最高提速 10 倍",
-        "url": "https://www.ithome.com/1/036/073.htm",
+        "title": "英特尔发布 Arc Pro B65 Super 工作站显卡：32GB 显存，最高 2.75GHz",
+        "url": "https://www.ithome.com/1/036/669.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-02T23:48:56.000Z",
-        "summary": "IT之家 12 月 3 日消息，微软昨日（12 月 2 日）发布公告，宣布推出 DirectX 12 Agility SDK 1.621 及着色器模型 6.10， 为个人电脑游戏引入硬件加速神经渲染能力。 IT之家注：DirectX 12 Agility SDK 是微软为 DirectX 12 推出的一种“快速更新”开发包，让游戏和应用不必等待 Windows 系统更新，就能使用较新的 DirectX 12 图形、着色器、光线追踪和 AI 相关功能。 着色器模型（Shade…",
+        "publishedAt": "2026-12-03T15:56:51.000Z",
+        "summary": "IT之家 12 月 3 日消息，英特尔宣布推出全新 Arc Pro B65 Super 工作站显卡。该产品在保留标准版 Arc Pro B65 核心配置的基础上，提高了图形频率和功耗上限，以提供更高的图形及 AI 推理性能。 英特尔 Arc Pro B65 Super 最高速频率达 2.75GHz，高于标准版 Arc Pro B65 的 2.4GHz；功耗上限（TBP）则从 200W 提升至 260W。 核心硬件方面，该显卡配备 20 个 X e 2 核心和 32GB GD…",
         "badge": "IT之家"
       },
       {
@@ -199,63 +199,63 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50734452",
+        "id": "hn-50744748",
         "category": "dev",
-        "title": "What to Make of the NSA Advisory",
-        "url": "https://words.filippo.io/nsa-advisory/",
+        "title": "I wish we’d stop talking about how we’re going to cure cancer",
+        "url": "https://www.science.org/content/blog-post/stop-it-just-stop-it",
         "source": "Hacker News",
-        "publishedAt": "2026-12-02T19:24:41.000Z",
+        "publishedAt": "2026-12-03T12:40:15.000Z",
         "badge": "HN",
-        "signal": "474 分 · 146 评论"
+        "signal": "960 分 · 521 评论"
       },
       {
-        "id": "cn-toutiao-7713937239805526059",
+        "id": "cn-toutiao-7715075335154306570",
         "category": "cn",
-        "title": "王兴兴：人已经打不过机器人了",
-        "url": "https://www.toutiao.com/trending/7713937239805526059/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713937239805526059%22%2C%22hot_board_impr_id%22%3A%2220261203082614C9B832FEC9FC67352E1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8E%8B%E5%85%B4%E5%85%B4%EF%BC%9A%E4%BA%BA%E5%B7%B2%E7%BB%8F%E6%89%93%E4%B8%8D%E8%BF%87%E6%9C%BA%E5%99%A8%E4%BA%BA%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7713937239805526059",
+        "title": "40秒回顾那威生平",
+        "url": "https://www.toutiao.com/trending/7715075335154306570/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715075335154306570%22%2C%22hot_board_impr_id%22%3A%2220261204003504BF037E64FFED1E03C8EB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2240%E7%A7%92%E5%9B%9E%E9%A1%BE%E9%82%A3%E5%A8%81%E7%94%9F%E5%B9%B3%22%7D&rank=&style_id=40132&topic_id=7715075335154306570",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "33,435,871 热度"
+        "signal": "19,485,572 热度"
       },
       {
-        "id": "github-advisory-ghsa-vf52-ppm4-c35w",
+        "id": "github-advisory-ghsa-cqhp-ggp7-58qj",
         "category": "security",
-        "title": "OpenTelemetry Collector gRPC zstd decoder permits pre-authentication memory exhaustion",
-        "url": "https://github.com/advisories/GHSA-vf52-ppm4-c35w",
+        "title": "Pion DTLS: Client authentication bypass when client and server connections share a session store",
+        "url": "https://github.com/advisories/GHSA-cqhp-ggp7-58qj",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-02T22:26:24.000Z",
-        "summary": "## Summary The OTLP/HTTP and OTLP/gRPC receive paths decode zstd-compressed requests without limiting the decoder's history window. A sender declares that window in a single header byte, and the decoder allocates it before producing any ou…",
-        "badge": "GHSA-VF52-PPM4-C35W",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-03T01:53:00.000Z",
+        "summary": "### Summary Pion DTLS does not distinguish sessions created by a client from sessions created by a server. When an application shares a SessionStore between its outbound connections and its listener, a malicious server previously contacted…",
+        "badge": "CVE-2026-135390",
+        "signal": "HIGH · CVSS 7.4"
       },
       {
-        "id": "ai-hugging-face-8d911eb36001a8ea",
+        "id": "ai-hugging-face-cbe7fe7c43bf2c42",
         "category": "ai",
-        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+        "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+        "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-02T15:06:47.000Z",
+        "publishedAt": "2026-12-03T05:01:31.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1261719",
+        "id": "v2ex-1261995",
         "category": "dev",
-        "title": "兄弟们，有代充过的吗，靠谱吗？",
-        "url": "https://www.v2ex.com/t/1261719",
+        "title": "使用微软的 OAuth2 要注册 Azure 吗？",
+        "url": "https://www.v2ex.com/t/1261995",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-02T14:29:37.000Z",
-        "summary": "如题。 想找代充搞个 Gemini 5x。有没有兄弟买过代充，靠谱吗？ 靠谱的兄弟能不能推荐一下。",
+        "publishedAt": "2026-12-03T12:48:55.000Z",
+        "summary": "如题，想用微软的 OAuth2，但是发现好像要注册 Azure 账户才能用？还是我操作方式不对？",
         "badge": "程序员",
-        "signal": "5 回复"
+        "signal": "1 回复"
       },
       {
-        "id": "cn-item-8babdb088c960ffb",
+        "id": "cn-item-746442379430ed8f",
         "category": "cn",
-        "title": "俄召见阿利两国大使就俄方船只遭袭提出抗议",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741738.shtml",
+        "title": "潘功胜：进一步完善人工智能企业融资支持体系",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-03/10742143.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-02T22:20:03.000Z",
-        "summary": "中新社莫斯科12月2日电 俄罗斯外交部2日发表声明说，俄外交部日前召见阿尔巴尼亚和利比亚两国驻俄大使，就乌克兰方面利用两国领土于11月22日对中转停靠在利比亚东部班加西港的俄方船只发动袭击提出强烈抗议。",
+        "publishedAt": "2026-12-03T09:57:17.000Z",
+        "summary": "中新社北京12月3日电 中国人民银行行长潘功胜12月3日表示，进一步完善人工智能企业融资支持体系，提升融资对科技创新的支持强度和多元化水平。",
         "badge": "中新网要闻"
       },
       {
@@ -270,45 +270,45 @@
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
-        "id": "ai-openai-1e64b36b869d8d72",
+        "id": "ai-openai-cb268dfcb2ffdabc",
         "category": "ai",
-        "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-        "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+        "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+        "url": "https://openai.com/business/customer-stories/leave-a-nest",
         "source": "OpenAI",
-        "publishedAt": "2026-12-02T01:05:00.000Z",
-        "summary": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+        "publishedAt": "2026-12-02T20:00:00.000Z",
+        "summary": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50732864",
+        "id": "hn-50745210",
         "category": "dev",
-        "title": "The end of freelance web development",
-        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "title": "Transferring Human Thoughts into Qwen",
+        "url": "https://ruxytrace.com/research/thought-transfer/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-02T18:00:41.000Z",
+        "publishedAt": "2026-12-03T13:20:42.000Z",
         "badge": "HN",
-        "signal": "310 分 · 273 评论"
+        "signal": "96 分 · 31 评论"
       },
       {
-        "id": "cn-it-5bcef7260ff941ee",
+        "id": "cn-it-6766f20e1f59ff8b",
         "category": "cn",
-        "title": "美国无方向盘无踏板自动驾驶车辆联邦法规即将落地，特斯拉 Cybercab 合规路径将明确",
-        "url": "https://www.ithome.com/1/036/072.htm",
+        "title": "绿联 NAS 私有云官宣接入华为鸿蒙生态，适配 HarmonyOS 6.1.1 (24) 及以上系统",
+        "url": "https://www.ithome.com/1/036/668.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-02T23:45:48.000Z",
-        "summary": "IT之家 12 月 3 日消息，针对没有方向盘和踏板的车辆的美国联邦法规，可能不久后就会正式落地。 美国国家公路交通安全管理局（NHTSA）局长乔纳森 · 莫里森（Jonathan Morrison）在该局近期举办的自动驾驶系统研讨会中表示，机构内的工程师和法务人员正在推进最终版本的法规，“不久之后就能出台，希望能尽快落地”。 现行不少美国联邦机动车安全标准，都默认车辆配备手动操控装置。正如莫里森所说：“几十年前，没有人预想过不需要人类驾驶员的车辆。” NHTSA 已经针对…",
+        "publishedAt": "2026-12-03T15:45:56.000Z",
+        "summary": "IT之家 12 月 3 日消息，UGREEN 绿联官方今日宣布， 绿联 NAS 私有云正式接入鸿蒙生态，移动端 & 电脑端均可搜索下载「绿联云」应用 ，适配 HarmonyOS NEXT 6.1.1 (24) 及以上系统。 绿联官方表示： HarmonyOS NEXT 被称为“纯血鸿蒙”，从内核到应用框架均为自研 。其他生态的应用要在其中运行的话，需要面向鸿蒙体系重新开发，或是采用过渡方案，选择卓易通作为中转，打造安卓兼容运行环境。 在接入鸿蒙生态之前，不少鸿蒙用户用的就是…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-hfm2-66rr-3mcf",
+        "id": "github-advisory-ghsa-hhpj-h56m-9f2p",
         "category": "security",
-        "title": "JWTKit: Unauthenticated denial of service when parsing malicious JWT headers",
-        "url": "https://github.com/advisories/GHSA-hfm2-66rr-3mcf",
+        "title": "Pion DTLS: Client authentication bypass through premature DTLS 1.2 session caching",
+        "url": "https://github.com/advisories/GHSA-hhpj-h56m-9f2p",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-02T22:08:55.000Z",
-        "summary": "### Summary JWTKit can crash while parsing a JWT header containing an extremely large integer value. When decoding header fields, the library parses JSON numbers as Double and converts integral values to Int without checking whether the va…",
-        "badge": "CVE-2026-142550",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-03T01:50:44.000Z",
+        "summary": "### Summary Pion DTLS saves resumable sessions before the original handshake has completed client authentication. An unauthenticated attacker can create an unfinished session and then resume it to bypass required client-certificate authent…",
+        "badge": "CVE-2026-135389",
+        "signal": "CRITICAL · CVSS 9.1"
       },
       {
         "id": "ai-google-deepmind-10ef75306f1db512",
@@ -321,24 +321,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1261701",
+        "id": "v2ex-1261982",
         "category": "dev",
-        "title": "UU 远程宣布收费，和网易 UU 一丝滑不烧心的开源项目出现了",
-        "url": "https://www.v2ex.com/t/1261701",
+        "title": "Python http.server 替代品：HFS mini 化繁为简的简易服务器",
+        "url": "https://www.v2ex.com/t/1261982",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-02T12:38:29.000Z",
-        "summary": "Github： Tailcat Box Tailcat Box 基于 Tailscale Tailcat：连接先通过公共 DERP 中继建立直连,和网易 UU 做到了一样的丝滑、流畅；同时支持大文件的 P2P 切片传输，P2P 内网穿透、SSH。 界面是 Wails 写的，密钥、聊天记录、传输文件都留在本机，Windows、macOS、Linux 桌面都支持。 不想写太多了，总之开源软件的一大优势就是不会收费以及没有暗箱操作，用着不烧心。",
+        "publishedAt": "2026-12-03T11:18:47.000Z",
+        "summary": "平时临时启动一个静态服务或局域网传文件，用 python -m http.server 每次都要打开终端、切目录、敲命令、复制地址到浏览器……太繁琐了。 这个开源的轻量级 HTTP 文件服务器 HFS Mini ，定位就是把这件事化繁为简， 绿色单文件、开箱即用 ： 核心特点 Go 语言单文件 + 资源内嵌，零依赖跨平台, 9MB,没有 Electron 前端资源直接打包进二进制文件，无 Node.js / Python 运行时依赖，100% 离线可用。 Windows 下…",
         "badge": "程序员",
-        "signal": "5 回复"
+        "signal": "12 回复"
       },
       {
-        "id": "cn-toutiao-7714598698654780991",
+        "id": "cn-toutiao-7714993747699777555",
         "category": "cn",
-        "title": "文明交通 共启新程",
-        "url": "https://www.toutiao.com/article/7714646789705499179",
+        "title": "“冰雪+”乘数效应持续释放",
+        "url": "https://www.toutiao.com/article/7714993068029592083",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "30,254,027 热度"
+        "signal": "17,631,275 热度"
       },
       {
         "id": "cisa-kev-cve-2026-136716",
@@ -352,74 +352,74 @@
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
-        "id": "ai-hugging-face-8fe571ad384ef01f",
+        "id": "ai-hugging-face-8d911eb36001a8ea",
         "category": "ai",
-        "title": "Voice Code Bench joins the Open ASR Leaderboard",
-        "url": "https://huggingface.co/blog/voice-code-bench",
+        "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+        "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
+        "publishedAt": "2026-12-02T15:06:47.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50719276",
+        "id": "hn-50706368",
         "category": "dev",
-        "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
-        "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+        "title": "Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF",
+        "url": "https://playground.archlang.uk/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-01T18:52:27.000Z",
+        "publishedAt": "2026-11-30T21:08:14.000Z",
         "badge": "HN",
-        "signal": "95 分 · 142 评论"
+        "signal": "65 分 · 20 评论"
       },
       {
-        "id": "cn-item-14113e84d436e06a",
+        "id": "cn-item-73af2306170123d4",
         "category": "cn",
-        "title": "欧盟称2027年将向也门提供9300万欧元人道主义援助",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-03/10741737.shtml",
+        "title": "新版医保钱包扩容升级 个人账户可为异地家人参保缴费",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-03/10742066.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-02T22:18:57.000Z",
-        "summary": "中新社布鲁塞尔12月2日电 (记者 德永健)在也门军事冲突持续升级之际，欧盟2日宣布，2027年将向也门提供9300万欧元人道主义援助，用于应对当地日益增加的人道主义需求。",
+        "publishedAt": "2026-12-03T08:37:22.000Z",
+        "summary": "新版医保钱包扩容升级激活家庭共济新模式",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-gxx9-vxm7-hgrq",
+        "id": "github-advisory-ghsa-q5pw-pp6j-mvfc",
         "category": "security",
-        "title": "JWTKit: Missing aud validation in Apple/Google/Microsoft identity tokens can enable cross-client authentication bypass",
-        "url": "https://github.com/advisories/GHSA-gxx9-vxm7-hgrq",
+        "title": "CredSweeper GitHub Action argument injection allows arbitrary command execution via --log_config",
+        "url": "https://github.com/advisories/GHSA-q5pw-pp6j-mvfc",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-02T21:55:43.000Z",
-        "summary": "### Summary `AppleIdentityToken`, `GoogleIdentityToken`, and `MicrosoftIdentityToken` validate a signed ID token's issuer and expiry, but do not validate that the `aud` claim is intended for the current application. This allows cross-clien…",
-        "badge": "CVE-2026-142551",
-        "signal": "HIGH · CVSS 8.1"
+        "publishedAt": "2026-12-03T01:22:37.000Z",
+        "summary": "### Summary The CredSweeper GitHub Action passes user-controlled inputs into the CredSweeper CLI as raw arguments. An attacker who can influence those action inputs can inject `--log_config `, which makes CredSweeper load attacker-chosen l…",
+        "badge": "GHSA-Q5PW-PP6J-MVFC",
+        "signal": "HIGH · CVSS 7.1"
       },
       {
-        "id": "ai-openai-02aec8b53abe4b23",
+        "id": "ai-openai-5bd1befd09e03063",
         "category": "ai",
-        "title": "Bringing dots to more people in ChatGPT",
-        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+        "title": "Joint statement on transition to post-quantum cryptography",
+        "url": "https://openai.com/index/joint-statement-post-quantum-cryptography",
         "source": "OpenAI",
-        "publishedAt": "2026-12-02T00:00:00.000Z",
-        "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+        "publishedAt": "2026-12-02T08:00:00.000Z",
+        "summary": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261689",
+        "id": "v2ex-1261955",
         "category": "dev",
-        "title": "高德竟然有免费的地图插件了",
-        "url": "https://www.v2ex.com/t/1261689",
+        "title": "antigravity 支持 Hong Kong 账号了～",
+        "url": "https://www.v2ex.com/t/1261955",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-02T11:57:30.000Z",
-        "summary": "给别人写项目的时候用到了地图，本来自己搜了一圈发现商用的一年要起步 5 万，真的太夸张了 zzz,但是让 ai 帮忙搜了一下发现高德竟然出了个免费版本的，虽然阉割了挺多的，但是给用户扎个点画个线还比较合适， https://lbs.amap.com/api/uri-api/guide/embedded-map/embedded-route ，感觉确实挺好用，分享一下，可以拿这个可以白嫖用户地图的预算（虽然撒谎不太好，但是钱确实到手了",
+        "publishedAt": "2026-12-03T09:07:15.000Z",
+        "summary": "澳门账号也支持了～ https://antigravity.google/docs/faq/#what-is-google-antigravitys-geographical-availability 前两天香港账号出的 99 优惠，没敢上车。。。。 工具汉化也在开发了，怎么感觉要跟国际接轨了？",
         "badge": "程序员",
         "signal": "6 回复"
       },
       {
-        "id": "cn-it-51a28288d31d3680",
+        "id": "cn-it-a80ff7a7973a316f",
         "category": "cn",
-        "title": "保时捷揭晓纯电 718 Boxster 设计图：依旧双座敞篷，明年一季度见",
-        "url": "https://www.ithome.com/1/036/071.htm",
+        "title": "单次充电跑了 1002.98 公里，Lucid Gravity 纯电 SUV 刷新吉尼斯世界纪录",
+        "url": "https://www.ithome.com/1/036/665.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-02T23:43:30.000Z",
-        "summary": "IT之家 12 月 3 日消息，保时捷计划在 2027 年第一季度推出纯电版 718 Boxster。距离正式亮相还有一段时间，保时捷不断发布伪装较少的测试车照片，并在当地时间 2 日公布了一张设计草图，提前展示新车面貌。 从草图来看，新车仍将保留前代 中置发动机 车型的经典设计理念，继续采用 双座敞篷跑车 布局。 第五代 Boxster 的前脸采用 Taycan 风格的大灯，拥有造型鲜明的前翼子板，保留了标志性的四点式灯光设计。前保险杠的造型更加激进，进气口内的主动式格栅…",
+        "publishedAt": "2026-12-03T15:40:43.000Z",
+        "summary": "IT之家 12 月 3 日消息，当地时间 1 日，Lucid 宣布旗下 Gravity Grand Touring 纯电 SUV 单次充电行驶 1002.98 公里，拿下了一项吉尼斯世界纪录 —— 单次充电行驶里程最长的电动 SUV 。 Lucid 公布纪录的时间，恰逢公司计划于 2027 年进入法国市场之际，为证明车辆能够应对法国道路环境，挑战路线特意安排在一年中 最不利于续航表现 的月份。 2026 年 11 月 21 日至 23 日，该车横穿法国完成挑战。曾获得多项吉…",
         "badge": "IT之家"
       },
       {
@@ -444,54 +444,54 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50730556",
+        "id": "hn-50746009",
         "category": "dev",
-        "title": "Nvidia partners with SpaceX to launch datacenters into space",
-        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "title": "Show HN: Nixorium – NixOS fleet management, in daily use in my school's labs",
+        "url": "https://github.com/giovantenne/nixorium",
         "source": "Hacker News",
-        "publishedAt": "2026-12-02T15:41:51.000Z",
+        "publishedAt": "2026-12-03T14:15:12.000Z",
         "badge": "HN",
-        "signal": "278 分 · 802 评论"
+        "signal": "20 分 · 14 评论"
       },
       {
-        "id": "cn-toutiao-7714600565539356698",
+        "id": "cn-toutiao-7714882313105539123",
         "category": "cn",
-        "title": "悉尼华人一家四口24小时内相继离世",
-        "url": "https://www.toutiao.com/trending/7714600565539356698/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714600565539356698%22%2C%22hot_board_impr_id%22%3A%2220261203082614C9B832FEC9FC67352E1B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%82%89%E5%B0%BC%E5%8D%8E%E4%BA%BA%E4%B8%80%E5%AE%B6%E5%9B%9B%E5%8F%A324%E5%B0%8F%E6%97%B6%E5%86%85%E7%9B%B8%E7%BB%A7%E7%A6%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7714600565539356698",
+        "title": "金正恩逛天津提走一袋特产麻花",
+        "url": "https://www.toutiao.com/video/7714954351856648211",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "27,374,976 热度"
+        "signal": "15,953,437 热度"
       },
       {
-        "id": "github-advisory-ghsa-jm57-r6vj-mwg9",
+        "id": "github-advisory-ghsa-2m57-xxmh-v696",
         "category": "security",
-        "title": "Pion DTLS: Unbounded handshake cache allows remote memory exhaustion",
-        "url": "https://github.com/advisories/GHSA-jm57-r6vj-mwg9",
+        "title": "Eclipse Theia: SSRF and internal response disclosure via request-service RPC",
+        "url": "https://github.com/advisories/GHSA-2m57-xxmh-v696",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-02T21:41:08.000Z",
-        "summary": "### Summary Pion DTLS retained handshake messages in an append-only cache without a limit on entry count or total memory consumption. The cache continued accepting entries after handshake completion. Discovered by Anthropic's OSS Scanner, …",
-        "badge": "CVE-2026-135392",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-03T01:14:23.000Z",
+        "summary": "### Impact A client that can reach the standard browser-facing `/services` messaging endpoint can invoke the `/services/request-service` RPC with an attacker-controlled URL. The Theia backend performs the HTTP request server-side via `Back…",
+        "badge": "CVE-2026-10055",
+        "signal": "HIGH · CVSS 8.5"
       },
       {
-        "id": "ai-hugging-face-167cc122864d48b1",
+        "id": "ai-hugging-face-8fe571ad384ef01f",
         "category": "ai",
-        "title": "Harness Engineering Through Configuration: What VAKRA Taught CUGA",
-        "url": "https://huggingface.co/blog/ibm-research/cuga-lessons-from-vakra",
+        "title": "Voice Code Bench joins the Open ASR Leaderboard",
+        "url": "https://huggingface.co/blog/voice-code-bench",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-01T15:50:26.000Z",
+        "publishedAt": "2026-12-02T00:00:00.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1261684",
+        "id": "v2ex-1261947",
         "category": "dev",
-        "title": "LiorUI · 一款免费的跨平台 ui 原型构建工具。正在上线 Vercel、Cloudflare 一键部署和 Expo EAS 打包功能。新增 skill 技能系统。",
-        "url": "https://www.v2ex.com/t/1261684",
+        "title": "多年经验开发的面后感：现在开发在外行人眼里真的那么不值钱了吗？",
+        "url": "https://www.v2ex.com/t/1261947",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-02T11:26:16.000Z",
-        "summary": "仓库地址： https://github.com/blue-idea/liorui 为什么选择 LiorUI 软件创造中最需要快速反馈的阶段，是「描述一个想法 → 对齐产品方向 → 生成可运行原型 → 持续迭代」。LiorUI 正是为这一阶段而生，它与 Google Stitch、Bolt.new、v0 这类快速原型工具同场竞技，但坚持 项目文件与工作流本地优先 。 LiorUI 不是 Claude Code、Cursor 等编码代理的替代品 ，而是一个互补的原型工作区：适…",
+        "publishedAt": "2026-12-03T08:42:12.000Z",
+        "summary": "今天去面了一个医疗方向的全栈岗位。因为 JD 上写的是“薪资面议”，我想着去看看也行。结果聊完，试用期只给 6K。听到这个数字我确实吓一跳，大概率是看我空窗期一年半，想狠狠压价。 简单交代下背景：我 13 年开发经验，纯技术流，一直专注写代码。因为一些原因空窗了一年半。这期间没闲着，尝试过无人机培训、AI 漫剧，还独立全栈开发了几个产品（虽然暂时没怎么推广，用户不多，但全链路的坑我都自己踩了一遍）。折腾一圈发现，自己最爱的还是安安静静写代码。 现在生存压力倒不大，但周围人（…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "43 回复"
       }
     ]
   },
@@ -508,8 +508,8 @@
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
-        "stars": 33145,
-        "starsToday": 1595
+        "stars": 34116,
+        "starsToday": 1418
       },
       {
         "id": "github-4251a228ae407247",
@@ -518,8 +518,8 @@
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 331429,
-        "starsToday": 973
+        "stars": 332056,
+        "starsToday": 906
       },
       {
         "id": "github-6cad99e48ae79e8b",
@@ -528,8 +528,8 @@
         "url": "https://github.com/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
-        "stars": 69958,
-        "starsToday": 577
+        "stars": 70370,
+        "starsToday": 588
       },
       {
         "id": "github-9bce4ceaabd5b747",
@@ -538,8 +538,8 @@
         "url": "https://github.com/jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
-        "stars": 74798,
-        "starsToday": 557
+        "stars": 75213,
+        "starsToday": 512
       },
       {
         "id": "github-e0c5b60fcbe6479b",
@@ -548,8 +548,8 @@
         "url": "https://github.com/cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 21087,
-        "starsToday": 232
+        "stars": 21307,
+        "starsToday": 287
       },
       {
         "id": "github-7491830dc8888f7f",
@@ -558,8 +558,8 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 215404,
-        "starsToday": 839
+        "stars": 216043,
+        "starsToday": 969
       },
       {
         "id": "github-8eba49d1985708e4",
@@ -568,8 +568,8 @@
         "url": "https://github.com/nginx/nginx",
         "description": "The official NGINX Open Source repository.",
         "language": "C",
-        "stars": 34250,
-        "starsToday": 132
+        "stars": 34329,
+        "starsToday": 119
       },
       {
         "id": "github-be5080db5ea179e4",
@@ -578,8 +578,8 @@
         "url": "https://github.com/openvinotoolkit/openvino",
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
-        "stars": 13609,
-        "starsToday": 157
+        "stars": 13704,
+        "starsToday": 128
       },
       {
         "id": "github-231c4b191ae0f4ae",
@@ -588,8 +588,8 @@
         "url": "https://github.com/cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
-        "stars": 77883,
-        "starsToday": 809
+        "stars": 78416,
+        "starsToday": 761
       },
       {
         "id": "github-5524ff15f43adf61",
@@ -598,10 +598,10 @@
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
-        "stars": 79576,
-        "starsToday": 693
+        "stars": 80067,
+        "starsToday": 687
       }
     ],
-    "updatedAt": "2026-12-03T00:26:14.593Z"
+    "updatedAt": "2026-12-03T16:35:04.934Z"
   }
 }
