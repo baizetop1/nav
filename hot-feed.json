@@ -1,29 +1,29 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-04T03:10:14.454Z",
+  "generatedAt": "2026-12-04T09:10:09.456Z",
   "intelligence": {
-    "updatedAt": "2026-12-04T03:10:14.454Z",
+    "updatedAt": "2026-12-04T09:10:09.456Z",
     "items": [
       {
-        "id": "cn-item-6875194e9d183cf9",
+        "id": "cn-item-33b49990bbc7f60d",
         "category": "cn",
-        "title": "外语院系迎来“重组潮”：“外语+”不能只做表面文章",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-04/10742541.shtml",
+        "title": "日本大阪府突发火灾 人员伤亡情况不明",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T03:04:29.000Z",
-        "summary": "◎记者 张盖伦",
+        "publishedAt": "2026-12-04T08:36:19.000Z",
+        "summary": "中新网12月4日电 据日本广播协会(NHK)报道，当地时间4日下午，日本大阪府藤井寺市发生火灾，暂不清楚是否有人员伤亡等情况。",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-125160",
+        "id": "cisa-kev-cve-2026-87887",
         "category": "security",
-        "title": "TYPO3 TYPO3 CMS：TYPO3 CMS Information Disclosure Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
+        "title": "Acronis Acronis Backup：Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
         "source": "CISA KEV",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, p…",
-        "badge": "CVE-2026-125160",
-        "signal": "已遭利用 · 整改期限 2026-12-14"
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+        "badge": "CVE-2026-87887",
+        "signal": "已遭利用 · 整改期限 2026-12-17"
       },
       {
         "id": "ai-openai-4cb875fa8c036c79",
@@ -36,23 +36,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50754860",
+        "id": "hn-50757517",
         "category": "dev",
-        "title": "I quit big tech to build with AI",
-        "url": "https://drawsolve.com/blog/building-with-ai",
+        "title": "Intellectual Debt After Generative AI",
+        "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T00:55:48.000Z",
+        "publishedAt": "2026-12-04T07:24:44.000Z",
         "badge": "HN",
-        "signal": "154 分 · 100 评论"
+        "signal": "88 分 · 40 评论"
       },
       {
-        "id": "cn-it-b9a63c4edc82d3a6",
+        "id": "cn-it-21350386219d3d29",
         "category": "cn",
-        "title": "HWiNFO 即将新增对 AMD 下一代芯片组的初步支持",
-        "url": "https://www.ithome.com/1/036/831.htm",
+        "title": "消息称 iQOO Z12 Turbo 手机“年后见”，搭载风扇散热",
+        "url": "https://www.ithome.com/1/037/084.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-04T02:58:55.000Z",
-        "summary": "IT之家 12 月 4 日消息，硬件诊断监控软件 HWiNFO 官网显示， 该软件即将新增对 AMD 下一代芯片组的初步支持 。 AMD Socket AM5 平台目前主要使用 Promontory 21 (PROM21) 芯片组，可将 4 条 PCIe Gen4 拆分为 8 条 PCIe Gen4、4 条 PCIe Gen3、多个 USB 接口，扩展性不如英特尔对位的 B860 等产品。 而在更高等级的产品线上，串联 2 个 PROM21 的 X670 (E) / X87…",
+        "publishedAt": "2026-12-04T08:42:03.000Z",
+        "summary": "IT之家 12 月 4 日消息，博主 @数码闲聊站 今日爆料，iQOO Z12 Turbo 手机“年后见”，这也是 Z 系列首个上风扇散热的性能机，核心体验相当 Turbo。 目前尚不清楚该机的具体规格。IT之家注意到， iQOO 于 1 月 15 日发布了 iQOO Z11 Turbo 手机 ，售价 2699 元起，首销期立减后售 2399 元起，国补到手价 2039.15 元起。 ▲ iQOO Z11 Turbo 作为参考，iQOO Z11 Turbo 采用铝合金中框，…",
         "badge": "IT之家"
       },
       {
@@ -76,35 +76,35 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1262066",
+        "id": "v2ex-1262225",
         "category": "dev",
-        "title": "被 AI 震惊到睡不着，于是我又造了一个扩展：ChromeLocalTranslator",
-        "url": "https://www.v2ex.com/t/1262066",
+        "title": "我也基于开源改了一个键盘🐱",
+        "url": "https://www.v2ex.com/t/1262225",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T01:48:34.000Z",
-        "summary": "被 AI 的开发速度和开发质量震惊之后，我有点睡不着了。 我随便逛了逛 Gayhub，看看最近有什么有意思的项目。 然后我发现：Chrome 自带的翻译开 TUN 也会时不时抽风。 我问 AI：有没有什么不限次数的翻译方案？ AI 找到了 Chrome 138 的一个新 API： Translator API 。 查了一下官方文档发现，这个 API 可以在本地完成语言检测和翻译，不用自己本地跑模型或者接 API 了。（但是本地只自带中文和英文的数据，其他语言要另外下载。） …",
+        "publishedAt": "2026-12-04T08:35:47.000Z",
+        "summary": "完全免费、离线单机（更新只有下安装包覆盖） https://moyocat.wo0ow.com/",
         "badge": "程序员",
-        "signal": "7 回复"
+        "signal": "1 回复"
       },
       {
-        "id": "cn-toutiao-7715100585498264091",
+        "id": "cn-toutiao-7715083478405120522",
         "category": "cn",
-        "title": "河南省委书记代省长先后调研胖东来",
-        "url": "https://www.toutiao.com/trending/7715100585498264091/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715100585498264091%22%2C%22hot_board_impr_id%22%3A%2220261204111014EA67346BF5FDAA99EBFF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B2%B3%E5%8D%97%E7%9C%81%E5%A7%94%E4%B9%A6%E8%AE%B0%E4%BB%A3%E7%9C%81%E9%95%BF%E5%85%88%E5%90%8E%E8%B0%83%E7%A0%94%E8%83%96%E4%B8%9C%E6%9D%A5%22%7D&rank=&style_id=40132&topic_id=7715100585498264091",
+        "title": "近百人抬1.5吨变压器上泰山",
+        "url": "https://www.toutiao.com/trending/7715083478405120522/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715083478405120522%22%2C%22hot_board_impr_id%22%3A%2220261204171009E27CCAC1FD6527335D11%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%91%E7%99%BE%E4%BA%BA%E6%8A%AC1.5%E5%90%A8%E5%8F%98%E5%8E%8B%E5%99%A8%E4%B8%8A%E6%B3%B0%E5%B1%B1%22%7D&rank=&style_id=40132&topic_id=7715083478405120522",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "25,759,868 热度"
+        "signal": "32,415,379 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-61500",
+        "id": "cisa-kev-cve-2026-125160",
         "category": "security",
-        "title": "Rejetto HTTP File Server (HFS)：Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
+        "title": "TYPO3 TYPO3 CMS：TYPO3 CMS Information Disclosure Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125160",
         "source": "CISA KEV",
         "publishedAt": "2026-11-30T00:00:00.000Z",
-        "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login …",
-        "badge": "CVE-2026-61500",
-        "signal": "已遭利用 · 整改期限 2026-12-03"
+        "summary": "TYPO3 CMS contains a generation of error message containing sensitive information vulnerability that could allow an unauthenticated remote attacker to disclose upload storage paths and determine the public URL of attacker-uploaded files, p…",
+        "badge": "CVE-2026-125160",
+        "signal": "已遭利用 · 整改期限 2026-12-14"
       },
       {
         "id": "ai-hugging-face-5eca8860eaebf67e",
@@ -116,23 +116,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50751970",
+        "id": "hn-50756729",
         "category": "dev",
-        "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-        "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+        "title": "Keeping HTTPS Connections Safe in Chrome",
+        "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-03T20:30:54.000Z",
+        "publishedAt": "2026-12-04T05:16:56.000Z",
         "badge": "HN",
-        "signal": "230 分 · 49 评论"
+        "signal": "199 分 · 99 评论"
       },
       {
-        "id": "cn-item-ea2dab6ea7624e47",
+        "id": "cn-item-033b33d28356a90a",
         "category": "cn",
-        "title": "特朗普是否签涉爱泼斯坦新法案？美媒：白宫拒绝透露",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742587.shtml",
+        "title": "湖南长沙一店铺被指虐杀犬只 官方通报：已暂停营业",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742777.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T03:00:27.000Z",
-        "summary": "中新网12月4日电 据美国有线电视新闻网(CNN)报道，当地时间12月3日，美国白宫拒绝透露总统特朗普是否计划签署涉及已故富商爱泼斯坦的新法案。白宫方面表示，将会对这份在国会通过的法案开展“评估审查”。",
+        "publishedAt": "2026-12-04T08:30:31.000Z",
+        "summary": "中新网12月4日电 据“开福市场监督”微信公众号消息，湖南省长沙市开福区市场监督管理局12月4日发布情况通报称，12月3日晚，有群众反映一店铺存在虐杀犬只行为，开福区市场监督管理局联合有关部门和属地街道、社区第一时间赶赴现场处置。经初步核查，该犬只系居民自家饲养，由犬只主人委托该店铺进行处理。目前，该店铺已暂停营业，涉事人员已被批评教育，相关调查工作正在开展中。",
         "badge": "中新网要闻"
       },
       {
@@ -157,36 +157,36 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1262036",
+        "id": "v2ex-1262222",
         "category": "dev",
-        "title": "思考了很久，QuireKit 还是支持了 20 年前的 .doc，浏览器/Node 通用，MIT 开源",
-        "url": "https://www.v2ex.com/t/1262036",
+        "title": "先帝创业未半而中道崩殂",
+        "url": "https://www.v2ex.com/t/1262222",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T00:26:12.000Z",
-        "summary": "刚开始做 QuireKit Classic 编辑器时，我其实没打算支持 .doc 。那是 Word 97–2003 年代的二进制格式，离现在已经 20 多年了，新软件默认导出的早就都是 .docx 。 但其实真正对接业务可能绕不开这种老格式。不少企业内部系统、政企表单和老软件至今还在导出 .doc ，运转多年的公司手里也沉淀着大量历史文件，WPS 和 Office 至今也都留着对 .doc 的支持。而且 Classic Editor 要走向企业，这一步也是必要的：其他格式我…",
+        "publishedAt": "2026-12-04T08:29:54.000Z",
+        "summary": "技术部一直稳定用一个中转站，月付费平均 3000+这样子。 中转站换主题，发票有问题，被财务投诉，考虑到后续风险以及安全，要自建 买了个 200 的账号，自建，两个人用，发现没啥问题。周一所有人（15 个人）切过来，瞬间被拉黑，然后又买了两个号，又被拉黑了 现在新起了个 deepseek 的。。 自建中转有啥焚决么？哪里可以拿到低成本号池 还特地和运维说，你弄好了，拿出去做生意",
         "badge": "程序员",
-        "signal": "6 回复"
+        "signal": "4 回复"
       },
       {
-        "id": "cn-it-bff1c38b82388657",
+        "id": "cn-it-ecd04ababf54dcae",
         "category": "cn",
-        "title": "网易云音乐官宣适配苹果 iPhone Duo 折叠屏手机",
-        "url": "https://www.ithome.com/1/036/816.htm",
+        "title": "中国电信柯瑞文：内部打造了 300 余个 AI 应用、12 类数字员工，今年以来降本增效超 30 亿元",
+        "url": "https://www.ithome.com/1/037/083.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-04T02:51:30.000Z",
-        "summary": "IT之家 12 月 4 日消息，网易云音乐 iOS 版于 12 月 3 日更新到 9.6.40 版本 ，官宣适配了苹果 iPhone Duo。 根据一些博主晒出的截图，网易云音乐已适配了 iPhone Duo 的外屏、横竖向内屏 ，不过没有适配半折叠态。 IT之家注意到， QQ 音乐早在今年 9 月就官宣适配了苹果 iPhone Duo ，导航栏显示在屏幕一侧，以便为内容留出尽可能多的纵向空间，音乐控制项则依然在屏幕下方。 此外， QQ 音乐适配了 iPhone Duo 的…",
+        "publishedAt": "2026-12-04T08:40:34.000Z",
+        "summary": "IT之家 12 月 4 日消息，2026 数智科技生态大会主论坛于今日（12 月 4 日）在广州举行。中国电信董事长柯瑞文出席大会并发表题为《智云筑基智惠新程》的主旨演讲。 柯瑞文介绍，中国电信深入推进 AI 内部应用， 围绕重点领域打造 300 余个 AI 应用、12 类数字员工，今年以来促进降本提质增效超过 30 亿元 。 在客服领域，中国电信打造端到端智能客服系统，已在广东 10000 号全面上线，形成一支由数字员工接力服务的客服团队， AI 独立接话占比达到 80%…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-120705",
+        "id": "cisa-kev-cve-2026-61500",
         "category": "security",
-        "title": "OSGeo GeoServer：OSGeo GeoServer XML Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705",
+        "title": "Rejetto HTTP File Server (HFS)：Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
         "source": "CISA KEV",
-        "publishedAt": "2026-11-27T00:00:00.000Z",
-        "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a cr…",
-        "badge": "CVE-2026-120705",
-        "signal": "已遭利用 · 整改期限 2026-11-30"
+        "publishedAt": "2026-11-30T00:00:00.000Z",
+        "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login …",
+        "badge": "CVE-2026-61500",
+        "signal": "已遭利用 · 整改期限 2026-12-03"
       },
       {
         "id": "ai-google-deepmind-8865f1872d6a4d13",
@@ -199,23 +199,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50748168",
+        "id": "hn-50757204",
         "category": "dev",
-        "title": "How far behind are open-weight models?",
-        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "title": "Future of Software Is Open Source",
+        "url": "https://bexx.io/post/future-of-software-is-open-source/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-03T16:22:57.000Z",
+        "publishedAt": "2026-12-04T06:34:56.000Z",
         "badge": "HN",
-        "signal": "550 分 · 450 评论"
+        "signal": "48 分 · 26 评论"
       },
       {
-        "id": "cn-toutiao-7715247411211537947",
+        "id": "cn-toutiao-7715360024729636378",
         "category": "cn",
-        "title": "金正恩结束访华 站车门前挥手作别",
-        "url": "https://www.toutiao.com/article/7715243934259921451",
+        "title": "黄仁勋听证会特朗普都看不下去了",
+        "url": "https://www.toutiao.com/trending/7715360024729636378/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715360024729636378%22%2C%22hot_board_impr_id%22%3A%2220261204171009E27CCAC1FD6527335D11%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%84%E4%BB%81%E5%8B%8B%E5%90%AC%E8%AF%81%E4%BC%9A%E7%89%B9%E6%9C%97%E6%99%AE%E9%83%BD%E7%9C%8B%E4%B8%8D%E4%B8%8B%E5%8E%BB%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7715360024729636378",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "23,308,493 热度"
+        "signal": "29,330,648 热度"
       },
       {
         "id": "github-advisory-ghsa-xfcm-rmv3-crmq",
@@ -238,35 +238,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1262014",
+        "id": "v2ex-1262219",
         "category": "dev",
-        "title": "看到很多人反应 Agy pro 消耗快，大概是 Claude code pro 的一半，比 codex 多一些",
-        "url": "https://www.v2ex.com/t/1262014",
+        "title": "有没有大佬研究过抖音延续处罚有什么解封机制",
+        "url": "https://www.v2ex.com/t/1262219",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-03T14:43:28.000Z",
-        "summary": "想听听大家的体感，有使用其中两款 pro 或三款 pro 订阅的朋友说一下。 我个人感觉 codex pro 也就 claude code 的 1/3。",
+        "publishedAt": "2026-12-04T08:19:10.000Z",
+        "summary": "有没有大佬研究过抖音延续处罚有什么解封机制 被坑惨了 某鱼上全是骗子",
         "badge": "程序员",
-        "signal": "8 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-item-44c9c8f26e7e6016",
+        "id": "cn-item-b245d221b7cb25e5",
         "category": "cn",
-        "title": "国家统计局：11月下旬流通领域重要生产资料7种产品价格上涨",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742513.shtml",
+        "title": "16个！2026年国家先进制造业集群名单公布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742773.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T02:08:28.000Z",
-        "summary": "中新网12月4日电 据国家统计局网站消息，12月4日，国家统计局发布2026年11月下旬流通领域重要生产资料市场价格变动情况，据对全国流通领域9大类50种重要生产资料市场价格的监测显示，2026年11月下旬与11月中旬相比，7种产品价格上涨，41种下降，2种持平。",
+        "publishedAt": "2026-12-04T08:00:25.000Z",
+        "summary": "中新网12月4日电 据“工信微报”微信公众号消息，工业和信息化部近日公布《2026年国家先进制造业集群名单》，共计16个集群上榜。",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-129243",
+        "id": "cisa-kev-cve-2026-120705",
         "category": "security",
-        "title": "OSGeo GeoServer：OSGeo GeoServer Incorrect Authorization Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243",
+        "title": "OSGeo GeoServer：OSGeo GeoServer XML Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120705",
         "source": "CISA KEV",
         "publishedAt": "2026-11-27T00:00:00.000Z",
-        "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service par…",
-        "badge": "CVE-2026-129243",
+        "summary": "OsGeo GeoServer contains an XML injection vulnerability that allows an unauthenticated remote attacker to cause the server to read local text files accessible to the GeoServer process or fetch attacker-specified HTTP or HTTPS URLs via a cr…",
+        "badge": "CVE-2026-120705",
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
@@ -280,23 +280,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50749139",
+        "id": "hn-50754860",
         "category": "dev",
-        "title": "Rex is now available to everyone",
-        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "title": "I quit big tech to build with AI",
+        "url": "https://drawsolve.com/blog/building-with-ai",
         "source": "Hacker News",
-        "publishedAt": "2026-12-03T17:20:53.000Z",
+        "publishedAt": "2026-12-04T00:55:48.000Z",
         "badge": "HN",
-        "signal": "692 分 · 243 评论"
+        "signal": "555 分 · 270 评论"
       },
       {
-        "id": "cn-it-9a1a949ddf9af291",
+        "id": "cn-it-01b8473a2bf82b9f",
         "category": "cn",
-        "title": "涵盖洗衣机、净化器、电动牙刷、音箱，卢伟冰预告 4 款小米科技家电旗舰本月见",
-        "url": "https://www.ithome.com/1/036/815.htm",
+        "title": "36.99 万元起：别克全新至境世家上市，首款搭载 Momenta R7 世界模型的 MPV",
+        "url": "https://www.ithome.com/1/037/082.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-04T02:49:58.000Z",
-        "summary": "IT之家 12 月 4 日消息，今天（4 日）上午，小米集团合伙人兼总裁、手机部总裁、小米品牌总经理卢伟冰在微博发文宣布，12 月准备了 4 款科技家电旗舰新品。 卢伟冰还分享了这些产品背后的“一些创新思考”，IT之家附上原文如下： 小米科技家电，新技术，新体验 家电是一个非常成熟的产业，但大家对美好生活的期待，一直在变化。技术在进步，生活方式在改变，但一些家电的使用体验，还没有跟上时代的脚步。 我认为，成熟行业的创新机会，不仅在于提升产品的性能上限，更在于突破产品的体验边…",
+        "publishedAt": "2026-12-04T08:35:51.000Z",
+        "summary": "IT之家 12 月 4 日消息，别克全新至境世家今日上市，包含三款车型， 售价区间 36.99-46.99 万元 。 悦世版：36.99 万元 领世版：40.99 万元 2.0T 金标盛世版：46.99 万元 尺寸方面，新车长 5260mm、宽 2023mm、高 1835/1820mm，轴距 3160mm。有幻影黑、珍珠白、哑光灰三款外观色可选。 动力与续航方面，全新至境世家增加 2.0T 版本，发动机最大额定功率 160kW；全系搭载 67kWh 的时代上汽磷酸铁锂 6C…",
         "badge": "IT之家"
       },
       {
@@ -321,34 +321,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1262009",
+        "id": "v2ex-1262218",
         "category": "dev",
-        "title": "模型升级以后，大家删过哪些原来觉得挺有用的配置？",
-        "url": "https://www.v2ex.com/t/1262009",
+        "title": "和 AI 聊天的时候，如何知道对面模型是否量化版模型？",
+        "url": "https://www.v2ex.com/t/1262218",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-03T14:14:18.000Z",
-        "summary": "我最近在整理自己的 dotfiles，想慢慢把 skills 减到个位数， AGENTS.md 也尽量控制在 3000 token 左右。这次删掉的一个 skill 叫 set-goal ，是我以前配合 /goal 用的 。 当时用 /goal 跑长任务，我经常只有个大概的想法，就会让 agent 先帮我想想，做到什么程度算完成，最后怎么检查。等这些说清楚了，再交给 /goal 去跑。用得多了，干脆做成了 skill。后来有些任务要转给另一个 agent，我又让它把验收条件…",
+        "publishedAt": "2026-12-04T08:16:47.000Z",
+        "summary": "量化版模型的优点是需要的显存少非常多， INT4 大模型的智力是否明显比 float 大模型差很多么？",
         "badge": "程序员",
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7714880210356666377",
+        "id": "cn-toutiao-7715343250818727999",
         "category": "cn",
-        "title": "非遗万象 美美与共",
-        "url": "https://www.toutiao.com/article/7715058632248820239",
+        "title": "一张用电表读出产业升级新空间",
+        "url": "https://www.toutiao.com/article/7715259219397755432",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "21,090,396 热度"
+        "signal": "26,539,468 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-136716",
+        "id": "cisa-kev-cve-2026-129243",
         "category": "security",
-        "title": "Drupal Core：Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716",
+        "title": "OSGeo GeoServer：OSGeo GeoServer Incorrect Authorization Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-129243",
         "source": "CISA KEV",
         "publishedAt": "2026-11-27T00:00:00.000Z",
-        "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual …",
-        "badge": "CVE-2026-136716",
+        "summary": "GeoServer contains an incorrect authorization vulnerability that allows an unauthenticated remote attacker to bypass service-level role checks and invoke operations protected solely by those checks via a request with a prefixed service par…",
+        "badge": "CVE-2026-129243",
         "signal": "已遭利用 · 整改期限 2026-11-30"
       },
       {
@@ -361,23 +361,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50755448",
+        "id": "hn-50756380",
         "category": "dev",
-        "title": "Qwen4-35B-A3B",
-        "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+        "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T02:12:12.000Z",
+        "publishedAt": "2026-12-04T04:17:06.000Z",
         "badge": "HN",
-        "signal": "126 分 · 21 评论"
+        "signal": "86 分 · 3 评论"
       },
       {
-        "id": "cn-item-0b25039f57937608",
+        "id": "cn-item-0bab9ae800aefbe9",
         "category": "cn",
-        "title": "“短途乘商务座蹭饭将成历史”，12306回应",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742523.shtml",
+        "title": "教会机器人干活有多难？走进具身机器人训练场",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742713.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T02:06:06.000Z",
-        "summary": "近日，国铁集团发布动车组列车计价新规：自12月28日起，高铁商务座起码里程调整为100公里，不足100公里的按100公里计价。",
+        "publishedAt": "2026-12-04T07:52:03.000Z",
+        "summary": "走进具身机器人训练场",
         "badge": "中新网要闻"
       },
       {
@@ -402,25 +402,65 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1261995",
+        "id": "v2ex-1262211",
         "category": "dev",
-        "title": "使用微软的 OAuth2 要注册 Azure 吗？",
-        "url": "https://www.v2ex.com/t/1261995",
+        "title": "Gemini Jio Pro 突然被终止了",
+        "url": "https://www.v2ex.com/t/1262211",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-03T12:48:55.000Z",
-        "summary": "如题，想用微软的 OAuth2，但是发现好像要注册 Azure 账户才能用？还是我操作方式不对？",
+        "publishedAt": "2026-12-04T08:03:21.000Z",
+        "summary": "突然收到邮件，说 Jio Pro 终止了，然后还让我找 Jio review。发生神魔事了",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "17 回复"
       },
       {
-        "id": "cn-it-140f341c4515a41e",
+        "id": "cn-it-e9a3db25aa9b5412",
         "category": "cn",
-        "title": "特斯拉汽车充电站虚拟排队系统在美国实际投用遇阻，部分车主素质不佳导致插队问题频发",
-        "url": "https://www.ithome.com/1/036/814.htm",
+        "title": "云、算力、Token 等新兴业务快速演进，工信部规范互联网数据中心业务计费管理工作",
+        "url": "https://www.ithome.com/1/037/075.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-04T02:45:35.000Z",
-        "summary": "IT之家 12 月 4 日消息，随着节假日期间特斯拉超级充电站（Supercharger）客流量持续增加，部分热门站点经常出现车辆排队等候充电的情况。为缓解这一问题，特斯拉此前测试了一套虚拟排队系统，近期已将其推广至美国 300 多个充电站。不过，该系统在实际使用中暴露出不少问题，许多车主反映部分无良司机并不遵守虚拟队列顺序。 按照这套机制，车辆抵达繁忙的超级充电站后，系统会提示车主加入等候名单，并提供预计等待时间。轮到车主后，系统会指定一个充电车位，并要求其在 3 分钟内…",
+        "publishedAt": "2026-12-04T08:30:22.000Z",
+        "summary": "IT之家 12 月 4 日消息，今日，工业和信息化部印发《关于规范互联网数据中心业务计费管理工作的通知》，官方就相关内容解读进行解读。 据介绍，互联网数据中心业务（IT之家注：以下简称 IDC 业务）是支撑数字经济发展、赋能人工智能创新应用的重要底座。随着 云、算力、Token 等新兴业务快速演进，计费模式日趋多元复杂，计费管理的规范化水平直接关系广大用户切身利益及行业生态健康有序发展。 《通知》主要有六方面内容： 一是建立健全计费管理制度 。围绕提升 IDC 业务计费系统…",
         "badge": "IT之家"
+      },
+      {
+        "id": "cisa-kev-cve-2026-136716",
+        "category": "security",
+        "title": "Drupal Core：Drupal Core Improper Check for Unusual or Exceptional Conditions Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-136716",
+        "source": "CISA KEV",
+        "publishedAt": "2026-11-27T00:00:00.000Z",
+        "summary": "Drupal Core contains an improper check for unusual or exceptional conditions vulnerability that allows an unauthenticated remote attacker to take over a site via the exposed Drupal installer when the site is in one of the affected unusual …",
+        "badge": "CVE-2026-136716",
+        "signal": "已遭利用 · 整改期限 2026-11-30"
+      },
+      {
+        "id": "ai-google-deepmind-3ffa5c39e01e3431",
+        "category": "ai",
+        "title": "Finding faster quantum algorithms with agents and formal verification",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-11-23T16:59:40.000Z",
+        "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
+        "badge": "Google DeepMind"
+      },
+      {
+        "id": "hn-50748168",
+        "category": "dev",
+        "title": "How far behind are open-weight models?",
+        "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-03T16:22:57.000Z",
+        "badge": "HN",
+        "signal": "660 分 · 525 评论"
+      },
+      {
+        "id": "cn-toutiao-7715285029358797362",
+        "category": "cn",
+        "title": "中戏演员回应没法接600一天的戏",
+        "url": "https://www.toutiao.com/trending/7715285029358797362/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715285029358797362%22%2C%22hot_board_impr_id%22%3A%2220261204171009E27CCAC1FD6527335D11%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%88%8F%E6%BC%94%E5%91%98%E5%9B%9E%E5%BA%94%E6%B2%A1%E6%B3%95%E6%8E%A5600%E4%B8%80%E5%A4%A9%E7%9A%84%E6%88%8F%22%7D&rank=&style_id=40132&topic_id=7715285029358797362",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "24,013,903 热度"
       },
       {
         "id": "cisa-kev-cve-2026-103406",
@@ -434,46 +474,6 @@
         "signal": "已遭利用 · 整改期限 2026-11-28"
       },
       {
-        "id": "ai-google-deepmind-3ffa5c39e01e3431",
-        "category": "ai",
-        "title": "Finding faster quantum algorithms with agents and formal verification",
-        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-11-23T16:59:40.000Z",
-        "summary": "Using agent teams and formal verification to improve quantum algorithms for fusion and chemistry.",
-        "badge": "Google DeepMind"
-      },
-      {
-        "id": "hn-50750276",
-        "category": "dev",
-        "title": "Post-quantum key exchange in Tailscale v1.106",
-        "url": "https://tailscale.com/blog/pqc-key-exchange",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-03T18:29:02.000Z",
-        "badge": "HN",
-        "signal": "339 分 · 54 评论"
-      },
-      {
-        "id": "cn-toutiao-7714477552966107172",
-        "category": "cn",
-        "title": "张展硕破尘封14年世界纪录夺冠",
-        "url": "https://www.toutiao.com/trending/7714477552966107172/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227714477552966107172%22%2C%22hot_board_impr_id%22%3A%2220261204111014EA67346BF5FDAA99EBFF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%BC%A0%E5%B1%95%E7%A1%95%E7%A0%B4%E5%B0%98%E5%B0%8114%E5%B9%B4%E4%B8%96%E7%95%8C%E7%BA%AA%E5%BD%95%E5%A4%BA%E5%86%A0%22%7D&rank=&style_id=40132&topic_id=7714477552966107172",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "19,083,380 热度"
-      },
-      {
-        "id": "cisa-kev-cve-2026-133469",
-        "category": "security",
-        "title": "Vates Xen Orchestra：Vates Xen Orchestra Improper Validation of Specified Type of Input Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133469",
-        "source": "CISA KEV",
-        "publishedAt": "2026-11-25T00:00:00.000Z",
-        "summary": "Vates Xen Orchestra contains an improper validation of specified type of input vulnerability that could allow an unauthenticated attacker to bypass authentication and perform actions with administrative privileges via a specially crafted a…",
-        "badge": "CVE-2026-133469",
-        "signal": "已遭利用 · 整改期限 2026-11-28"
-      },
-      {
         "id": "ai-hugging-face-8d911eb36001a8ea",
         "category": "ai",
         "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
@@ -483,15 +483,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1261982",
+        "id": "v2ex-1262193",
         "category": "dev",
-        "title": "Python http.server 替代品：HFS mini 化繁为简的简易服务器",
-        "url": "https://www.v2ex.com/t/1261982",
+        "title": "Qwen4-35B 社区口碑两极分化",
+        "url": "https://www.v2ex.com/t/1262193",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-03T11:18:47.000Z",
-        "summary": "平时临时启动一个静态服务或局域网传文件，用 python -m http.server 每次都要打开终端、切目录、敲命令、复制地址到浏览器……太繁琐了。 这个开源的轻量级 HTTP 文件服务器 HFS Mini ，定位就是把这件事化繁为简， 绿色单文件、开箱即用 ： 核心特点 Go 语言单文件 + 资源内嵌，零依赖跨平台, 9MB,没有 Electron 前端资源直接打包进二进制文件，无 Node.js / Python 运行时依赖，100% 离线可用。 Windows 下…",
+        "publishedAt": "2026-12-04T07:32:09.000Z",
+        "summary": "社区口碑两极分化，主要抱怨的是运行慢，但是我相信后期分数肯定能涨起来。。 Highworth 烂番茄分： https://highworth.ai/zh/models/qwen4-35b-a3b",
         "badge": "程序员",
-        "signal": "20 回复"
+        "signal": "0 回复"
       }
     ]
   },
@@ -508,7 +508,7 @@
         "url": "https://github.com/elementalsouls/Claude-BugHunter",
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
-        "stars": 34570,
+        "stars": 34881,
         "starsToday": 1422
       },
       {
@@ -518,7 +518,7 @@
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 332326,
+        "stars": 332513,
         "starsToday": 904
       },
       {
@@ -528,7 +528,7 @@
         "url": "https://github.com/HKUDS/CLI-Anything",
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
-        "stars": 70614,
+        "stars": 70763,
         "starsToday": 585
       },
       {
@@ -538,7 +538,7 @@
         "url": "https://github.com/jingyaogong/minimind",
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
-        "stars": 75344,
+        "stars": 75479,
         "starsToday": 513
       },
       {
@@ -548,7 +548,7 @@
         "url": "https://github.com/cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 21405,
+        "stars": 21487,
         "starsToday": 290
       },
       {
@@ -558,7 +558,7 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 216342,
+        "stars": 216559,
         "starsToday": 966
       },
       {
@@ -568,7 +568,7 @@
         "url": "https://github.com/nginx/nginx",
         "description": "The official NGINX Open Source repository.",
         "language": "C",
-        "stars": 34367,
+        "stars": 34402,
         "starsToday": 119
       },
       {
@@ -578,7 +578,7 @@
         "url": "https://github.com/openvinotoolkit/openvino",
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
-        "stars": 13760,
+        "stars": 13789,
         "starsToday": 126
       },
       {
@@ -588,7 +588,7 @@
         "url": "https://github.com/cathrynlavery/diagram-design",
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
-        "stars": 78647,
+        "stars": 78877,
         "starsToday": 759
       },
       {
@@ -598,10 +598,10 @@
         "url": "https://github.com/mvanhorn/last30days-skill",
         "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
         "language": "Python",
-        "stars": 80297,
+        "stars": 80449,
         "starsToday": 689
       }
     ],
-    "updatedAt": "2026-12-04T03:10:14.454Z"
+    "updatedAt": "2026-12-04T09:10:09.456Z"
   }
 }
