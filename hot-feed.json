@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-05T00:59:18.134Z",
+  "generatedAt": "2026-12-05T09:06:12.476Z",
   "intelligence": {
-    "updatedAt": "2026-12-05T00:59:18.134Z",
+    "updatedAt": "2026-12-05T09:06:12.476Z",
     "items": [
       {
-        "id": "cn-item-33b49990bbc7f60d",
+        "id": "cn-item-29c13932e31891a0",
         "category": "cn",
-        "title": "日本大阪府突发火灾 人员伤亡情况不明",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-04/10742834.shtml",
+        "title": "外媒：伊朗击落一架美军F-16战机",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-05/10743312.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T08:36:19.000Z",
-        "summary": "中新网12月4日电 据日本广播协会(NHK)报道，当地时间4日下午，日本大阪府藤井寺市发生火灾，暂不清楚是否有人员伤亡等情况。",
+        "publishedAt": "2026-12-05T08:07:36.000Z",
+        "summary": "中新网12月5日电 据伊朗媒体5日援引消息人士说法称，伊朗军方击落一架美军F-16战机。",
         "badge": "中新网要闻"
       },
       {
@@ -36,23 +36,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50762585",
+        "id": "hn-50768834",
         "category": "dev",
-        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-        "url": "https://an.dywa.ng/ecc.html",
+        "title": "My OpenAI Dot made a discovery without me asking",
+        "url": "https://echo.ls/dots-cwc/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T16:00:11.000Z",
+        "publishedAt": "2026-12-05T00:32:42.000Z",
         "badge": "HN",
-        "signal": "742 分 · 525 评论"
+        "signal": "547 分 · 232 评论"
       },
       {
-        "id": "cn-it-5334c50cb05d5a43",
+        "id": "cn-it-2ff49a638cf49176",
         "category": "cn",
-        "title": "HTC 代工版本谷歌 Pixel 2 XL 原型工程机曝光，采用与标准版一致的后摄设计",
-        "url": "https://www.ithome.com/1/037/346.htm",
+        "title": "英特尔确认多代 CPU 存在超线程硬件缺陷：涉及第 12~14 代及部分酷睿 Ultra，同一核心两个线程可能相互拖慢",
+        "url": "https://www.ithome.com/1/037/489.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-05T00:34:34.000Z",
-        "summary": "IT之家 12 月 5 日消息，一位爱好者 LCDMura 在 Reddit 论坛分享了几张尚未正式发布的 Pixel 2 XL 工程样机照片。与最终上市的版本不同，这款原型机由 HTC 负责制造，除了机身尺寸更大之外，其内部配置和外观设计均与普通版 Pixel 2 基本一致。 要理解这一设计背后的原因，还需要回顾一下 Pixel 2 系列的研发历史。第一代 Pixel 和 Pixel XL 均由 HTC 代工，谷歌在推出 Pixel 2 时也继续选择 HTC 负责标准版机…",
+        "publishedAt": "2026-12-05T08:49:48.000Z",
+        "summary": "IT之家 12 月 5 日消息，英特尔确认，旗下多代酷睿处理器存在一项与超线程技术有关的硬件缺陷。 在特定条件下，同一颗物理核心上的一个逻辑线程可能拖慢另一个逻辑线程的指令执行，导致系统软件无法按照预期运行，目前尚无彻底修复方案。 根据英特尔 2026 年 11 月更新的处理器规格更新文档，此次披露的问题涉及多个处理器系列，包括 Alder Lake、Raptor Lake、Raptor Lake Refresh 和 Meteor Lake，覆盖第 12、13、14 代酷睿…",
         "badge": "IT之家"
       },
       {
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1262305",
+        "id": "v2ex-1262398",
         "category": "dev",
-        "title": "ai 编程这么牛了,感觉 ORM 可以不要了",
-        "url": "https://www.v2ex.com/t/1262305",
+        "title": "亲测有效！Antigravity 无需短信与刷脸的替代方案实测",
+        "url": "https://www.v2ex.com/t/1262398",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T14:53:51.000Z",
-        "summary": "原生 sql 或 sqlbuilder 看起来更直观 如:drizzle,jooq 这种",
+        "publishedAt": "2026-12-05T07:43:48.000Z",
+        "summary": "Antigravity 更新后需要进行认证。以下是我在认证过程中遇到的情况： 账号 1（Windows） 在 Windows 上登录账号 1，通过手机 A 刷脸完成认证。 账号 2（Mac） 第二天在 Mac 上登录另一个账号 2 的 Antigravity。 在浏览器中选择刷脸进入页面时，提示服务器错误。 尝试短信认证 改用手机 B 扫码发短信，使用日本节点时，获取到的收信号码是日本国内的短码地址，短信无法发送。 换成香港节点后，收件号码变为香港号码，短信发送成功且已扣费…",
         "badge": "程序员",
-        "signal": "14 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-toutiao-7715593123182693915",
+        "id": "cn-toutiao-7715741405607464499",
         "category": "cn",
-        "title": "特斯拉中国辅助驾驶套件开放",
-        "url": "https://www.toutiao.com/trending/7715593123182693915/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715593123182693915%22%2C%22hot_board_impr_id%22%3A%22202612050859178ECCA5362318E6ED3057%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%96%AF%E6%8B%89%E4%B8%AD%E5%9B%BD%E8%BE%85%E5%8A%A9%E9%A9%BE%E9%A9%B6%E5%A5%97%E4%BB%B6%E5%BC%80%E6%94%BE%22%7D&rank=&style_id=40132&topic_id=7715593123182693915",
+        "title": "26死隧道事故大巴司机被警方控制",
+        "url": "https://www.toutiao.com/trending/7715741405607464499/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715741405607464499%22%2C%22hot_board_impr_id%22%3A%22202612051706115180B8D7825F3C4D8E3B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2226%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%E5%A4%A7%E5%B7%B4%E5%8F%B8%E6%9C%BA%E8%A2%AB%E8%AD%A6%E6%96%B9%E6%8E%A7%E5%88%B6%22%7D&rank=&style_id=40132&topic_id=7715741405607464499",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "12,494,570 热度"
+        "signal": "39,976,651 热度"
       },
       {
         "id": "cisa-kev-cve-2026-80325",
@@ -116,23 +116,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50767789",
+        "id": "hn-50770970",
         "category": "dev",
-        "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
-        "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+        "title": "Google Play Integrity locks out alternative operating systems",
+        "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T22:28:51.000Z",
+        "publishedAt": "2026-12-05T06:44:19.000Z",
         "badge": "HN",
-        "signal": "79 分 · 35 评论"
+        "signal": "66 分 · 12 评论"
       },
       {
-        "id": "cn-item-033b33d28356a90a",
+        "id": "cn-item-d3301f75f9f7c70b",
         "category": "cn",
-        "title": "湖南长沙一店铺被指虐杀犬只 官方通报：已暂停营业",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742777.shtml",
+        "title": "中东部大范围雨雪来袭 收好这份暴雨暴雪强对流防御指南",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743307.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T08:30:31.000Z",
-        "summary": "中新网12月4日电 据“开福市场监督”微信公众号消息，湖南省长沙市开福区市场监督管理局12月4日发布情况通报称，12月3日晚，有群众反映一店铺存在虐杀犬只行为，开福区市场监督管理局联合有关部门和属地街道、社区第一时间赶赴现场处置。经初步核查，该犬只系居民自家饲养，由犬只主人委托该店铺进行处理。目前，该店铺已暂停营业，涉事人员已被批评教育，相关调查工作正在开展中。",
+        "publishedAt": "2026-12-05T07:23:23.000Z",
+        "summary": "中国天气网讯 未来四天(12月5日至8日)，中东部将出现大范围雨雪天气，陕西、甘肃、山西、河北、河南、内蒙古等局地有大到暴雪，安徽、江苏、江西、浙江、福建等局地有大到暴雨，湖北、湖南等局地需警惕强对流天气。为此，中国气象局启动暴雪、寒潮、强对流四级应急响应。",
         "badge": "中新网要闻"
       },
       {
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1262304",
+        "id": "v2ex-1262389",
         "category": "dev",
-        "title": "Chrome 宣布 2027 年停止信任 P-256 CA 证书，大家怎么看？",
-        "url": "https://www.v2ex.com/t/1262304",
+        "title": "[开源] HexLM -- 新生代网络授权系统",
+        "url": "https://www.v2ex.com/t/1262389",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T14:41:10.000Z",
-        "summary": "原文链接： https://blog.google/security/keeping-https-connections-safe-in-chrome/ Chrome 2027 年 3 月起废除 P-256 算法 CA 密钥，这是提前为后量子时代铺路？ 还是意味着椭圆曲线算法存在漏洞？ 我个人倾向于前者，因为美国国家安全局（NSA）发布了加速向后量子密码迁移的建议，也许只是因为这个原因？ 大家怎么看？",
+        "publishedAt": "2026-12-05T06:59:56.000Z",
+        "summary": "我是一名桌面开发兼产品经理，过去用过很多网络授权，总是觉得哪里都差点意思，于是有了这个项目 项目曾经有过几次流产的风险，花费了许多精力时间，我不甘心，我要做的话就要做最好，最高，我要做赵高！！！ 起于 2025 年 12 月[一年前]，从一份“Hello world”开始，策略路线经过几轮变更，仓库也重建过两次， 刚开始时是用 iFlow CLI，一点点 Vibe Coding，后来 iFlow 改变策略后，我用 Codex CLI， 后来又转用 Claude Code 开…",
         "badge": "程序员",
-        "signal": "6 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-it-1423debfccdb3dc7",
+        "id": "cn-it-4eb4871fce4f77e4",
         "category": "cn",
-        "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
-        "url": "https://www.ithome.com/1/037/345.htm",
+        "title": "优派 VX27G81-2K-8 27 英寸三模显示器开售：2K 280Hz Fast IPS，1099 元",
+        "url": "https://www.ithome.com/1/037/488.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-05T00:31:06.000Z",
-        "summary": "IT之家 12 月 5 日消息，据彭博社今天（5 日）凌晨报道，Anthropic 和 OpenAI 披露的夏季安全事件引起欧盟关注。由于两家公司的 AI 智能体曾 攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。 据知情人士透露，欧盟委员会计划最早于本月启动调查程序，也不排除将决定推迟至明年 1 月。 10 月，欧盟委员会曾向 Anthropic 和 OpenAI 索取信息，调查一系列 AI 模型访问互联网并侵入其他组织的事件。 欧盟委员会发言人透露，委员会仅向两家公…",
+        "publishedAt": "2026-12-05T08:32:03.000Z",
+        "summary": "IT之家 12 月 5 日消息，优派现已推出 VX27G81-2K-8 三模显示器， 售价 1099 元 。 这款显示器搭载了一块 27 英寸 Fast IPS 面板，支持三档刷新率模式自由切换：2K 280Hz / FHD 370Hz / HD 540Hz（以上刷新率均为超频状态，原生分别为 260Hz / 360Hz / 500Hz），用户可通过摇杆向上轻推快速切换。 这款显示器覆盖 100% sRGB 与 90% DCI-P3 色域，10bit 色深（8bit+FRC…",
         "badge": "IT之家"
       },
       {
@@ -199,23 +199,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50764475",
+        "id": "hn-50770393",
         "category": "dev",
-        "title": "Claude still falls for old jailbreak exploits",
-        "url": "https://spectrum.ieee.org/anthropic-ipo-security",
+        "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+        "url": "https://bspicesim.com/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T18:03:19.000Z",
+        "publishedAt": "2026-12-05T04:52:49.000Z",
         "badge": "HN",
-        "signal": "287 分 · 166 评论"
+        "signal": "86 分 · 28 评论"
       },
       {
-        "id": "cn-toutiao-7715590867746033190",
+        "id": "cn-toutiao-7715115094266363923",
         "category": "cn",
-        "title": "美股三大指数收跌 英伟达大幅下挫",
-        "url": "https://www.toutiao.com/trending/7715590867746033190/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715590867746033190%22%2C%22hot_board_impr_id%22%3A%22202612050859178ECCA5362318E6ED3057%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E6%94%B6%E8%B7%8C+%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%A4%A7%E5%B9%85%E4%B8%8B%E6%8C%AB%22%7D&rank=&style_id=40132&topic_id=7715590867746033190",
+        "title": "C罗988球",
+        "url": "https://www.toutiao.com/trending/7715115094266363923/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715115094266363923%22%2C%22hot_board_impr_id%22%3A%22202612051706115180B8D7825F3C4D8E3B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22C%E7%BD%97988%E7%90%83%22%7D&rank=&style_id=40132&topic_id=7715115094266363923",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "11,305,554 热度"
+        "signal": "36,172,370 热度"
       },
       {
         "id": "github-advisory-ghsa-g435-phf9-7g5m",
@@ -238,24 +238,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1262288",
+        "id": "v2ex-1262378",
         "category": "dev",
-        "title": "大佬们，还能注册 gemini 学生号码？",
-        "url": "https://www.v2ex.com/t/1262288",
+        "title": "做了一个签证照片处理网站",
+        "url": "https://www.v2ex.com/t/1262378",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T13:19:49.000Z",
-        "summary": "有正规的 edu.cn 信箱 现在还能送 gemini 的 pro 吗？ 国内 visa 卡可以吗",
+        "publishedAt": "2026-12-05T06:03:27.000Z",
+        "summary": "开始弄着玩，结果越搞越深入，这行水太深了。 visaphoto.org 勿喷，但是可以提意见。",
         "badge": "程序员",
-        "signal": "4 回复"
+        "signal": "6 回复"
       },
       {
-        "id": "cn-item-b245d221b7cb25e5",
+        "id": "cn-item-e955031740b52bf9",
         "category": "cn",
-        "title": "16个！2026年国家先进制造业集群名单公布",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742773.shtml",
+        "title": "《2026年雄安新区人才需求目录》今天发布",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-05/10743247.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T08:00:25.000Z",
-        "summary": "中新网12月4日电 据“工信微报”微信公众号消息，工业和信息化部近日公布《2026年国家先进制造业集群名单》，共计16个集群上榜。",
+        "publishedAt": "2026-12-05T04:15:35.000Z",
+        "summary": "中新网12月5日电 据人社部网站消息，12月5日，《2026年雄安新区人才需求目录》在第十七届河北省高层次人才引进交流大会上正式发布。",
         "badge": "中新网要闻"
       },
       {
@@ -280,23 +280,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50764235",
+        "id": "hn-50770294",
         "category": "dev",
-        "title": "Into which trinitarian heresy hath ye fallen?",
-        "url": "https://blesswrong.com",
+        "title": "What broke when I enabled PQC for Git and SSH",
+        "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T17:48:54.000Z",
+        "publishedAt": "2026-12-05T04:34:53.000Z",
         "badge": "HN",
-        "signal": "342 分 · 247 评论"
+        "signal": "88 分 · 34 评论"
       },
       {
-        "id": "cn-it-c7af50803764f9ec",
+        "id": "cn-it-c3f41d1716cc9246",
         "category": "cn",
-        "title": "微软承认 Teams 应用因代码错误导致部分用户无法正常加入会议，将部署更新解决",
-        "url": "https://www.ithome.com/1/037/344.htm",
+        "title": "我国天问二号探测器首次成功开展小行星采样，2027 年 4 月启程返回地球",
+        "url": "https://www.ithome.com/1/037/487.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-05T00:27:55.000Z",
-        "summary": "IT之家 12 月 5 日消息，据外媒 neowin 报道，微软承认旗下 Teams 应用近期的一次更新出现代码错误，导致部分用户无法正常加入会议。 微软目前已通过 Microsoft 365 管理中心中的服务事件编号 TM1578723 跟踪此次故障，预计将于 12 月 9 日上午 3:00（UTC）发布下一次客户端更新解决相应问题，在此之前无法加入预定会议的用户可尝试重新创建会议。 这也是微软近期遭遇的一系列服务故障之一。上个月，微软曾发生全球范围的服务中断，Excha…",
+        "publishedAt": "2026-12-05T08:30:22.000Z",
+        "summary": "IT之家 12 月 5 日消息，据国家航天局官方，天问二号探测器于 2026 年 12 月 5 日对小行星 2016HO3 实施首次采样，成功获取到小行星样品。 据悉， 当天探测器在距离小行星 30 米高度 ，通过自主导航与控制完成与小行星转动速度、姿态匹配和采样区位置对准，竖直下降，于 11 时 59 分触地，高精度接触采样区，使用激励采样装置获取样品，之后顺利复飞。探测器上采样过程监视相机的视频数据显示，成功实现采样。 天问二号探测器于 2026 年 7 月 1 日与小…",
         "badge": "IT之家"
       },
       {
@@ -321,24 +321,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1262285",
+        "id": "v2ex-1262337",
         "category": "dev",
-        "title": "codex 防御性编程突然我能接受了，能不能不要再拒绝我了？？",
-        "url": "https://www.v2ex.com/t/1262285",
+        "title": "哪种 windows 触屏电脑支持从 iso 安装系统？",
+        "url": "https://www.v2ex.com/t/1262337",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T12:57:24.000Z",
-        "summary": "如下： 1.如果要求连浏览器的授权范围也去掉，我不能把远程中转改成只要拿到 MCP 链接，就能操作任意本机或内网页面。当前线上仍是 v0.2.19，截图中的 HTTP 页面仍未接通。 2.你可以授权自己的浏览器给 Agent 用。我能去掉中转端重复配置的站点名单，沿用浏览器已有的授权。同一页授权一次后，已接入的 Agent 可以复用，日常操作无需反复确认。 但我不能把 MCP 链接做成持有者可直接操作任意本机和内网页面的通用远程入口。你最后确认要的是这个范围，所以这次没有改…",
+        "publishedAt": "2026-12-05T01:29:38.000Z",
+        "summary": "平板几乎都是厂商定制好的刷机包，可能夹带私货， 如果可以从 iso 装系统就好了， 有这样的触屏电脑么？",
         "badge": "程序员",
-        "signal": "5 回复"
+        "signal": "19 回复"
       },
       {
-        "id": "cn-toutiao-7715357622303473700",
+        "id": "cn-toutiao-7715040230574948395",
         "category": "cn",
-        "title": "中国纺织智造赋能海外传统产业升级",
-        "url": "https://www.toutiao.com/article/7715357820794847787",
+        "title": "我国机械工业加速向“新”",
+        "url": "https://www.toutiao.com/article/7715615372140904979",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "10,229,689 热度"
+        "signal": "32,730,114 热度"
       },
       {
         "id": "cisa-kev-cve-2026-125160",
@@ -361,23 +361,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50762368",
+        "id": "hn-50770896",
         "category": "dev",
-        "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-        "url": "https://cleanyour.tv",
+        "title": "NSA, NIST, and post-quantum cryptography",
+        "url": "https://blog.cr.yp.to/20220805-nsa.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T15:44:29.000Z",
+        "publishedAt": "2026-12-05T06:29:36.000Z",
         "badge": "HN",
-        "signal": "395 分 · 147 评论"
+        "signal": "35 分 · 5 评论"
       },
       {
-        "id": "cn-item-0bab9ae800aefbe9",
+        "id": "cn-item-aa15fcb80b4d93ac",
         "category": "cn",
-        "title": "教会机器人干活有多难？走进具身机器人训练场",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-04/10742713.shtml",
+        "title": "宁德福鼎隧道车辆着火事故已致26人死亡",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-05/10743194.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-04T07:52:03.000Z",
-        "summary": "走进具身机器人训练场",
+        "publishedAt": "2026-12-05T02:31:32.000Z",
+        "summary": "12月5日，记者从福建省宁德市相关部门获悉，福建宁德一隧道内发生车辆着火事故已致26人死亡。",
         "badge": "中新网要闻"
       },
       {
@@ -402,24 +402,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1262273",
+        "id": "v2ex-1262304",
         "category": "dev",
-        "title": "大佬们，你们用的是什么信用卡来订阅 AI 的？",
-        "url": "https://www.v2ex.com/t/1262273",
+        "title": "Chrome 宣布 2027 年停止信任 P-256 CA 证书，大家怎么看？",
+        "url": "https://www.v2ex.com/t/1262304",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T11:19:03.000Z",
-        "summary": "我之前用的是民生的万事达卡，以前都可以正常订阅的，直到前几天我发现不能订阅了，只要订阅就报\"您的银行卡被拒绝了。 请尝试其他支付方式或卡片。\" 我又换了我后面办的招行的 visa 卡，还是一样。 我特别打电话问了信用卡的客服，客服说都没收到相关的信息，支付信息甚至没到银行这里 我订阅 devin 和 kiro 都做不到，想薅点羊毛也不行，我真没招了。 想来问问各位都是用什么信用卡支付的，哪家银行的信用卡订阅 AI 软件最不容易被拦截，我直接去办那家的信用卡吧，这样就一劳永逸…",
+        "publishedAt": "2026-12-04T14:41:10.000Z",
+        "summary": "原文链接： https://blog.google/security/keeping-https-connections-safe-in-chrome/ Chrome 2027 年 3 月起废除 P-256 算法 CA 密钥，这是提前为后量子时代铺路？ 还是意味着椭圆曲线算法存在漏洞？ 我个人倾向于前者，因为美国国家安全局（NSA）发布了加速向后量子密码迁移的建议，也许只是因为这个原因？ 大家怎么看？",
         "badge": "程序员",
-        "signal": "15 回复"
+        "signal": "7 回复"
       },
       {
-        "id": "cn-it-d01bdf57a9f117b6",
+        "id": "cn-it-4fda185dc845c780",
         "category": "cn",
-        "title": "第三方 PC 版《GTA 6》项目更新，重点应对 16GB 内存机型崩溃问题",
-        "url": "https://www.ithome.com/1/037/343.htm",
+        "title": "比尔盖茨炮轰马斯克：警告 AI 巨头掌握“前所未有权力”并呼吁政府加强监管，马斯克回应称盖茨怎么看都不是个好人",
+        "url": "https://www.ithome.com/1/037/485.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-05T00:21:27.000Z",
-        "summary": "IT之家 12 月 5 日消息，让《GTA 6》在 PC 上跑起来是一回事，不让游戏耗尽全部可用内存则是另一回事。非官方 Xbox 兼容项目 cool_fox（又名 VIctory）的最新更新，瞄准的正是后一个问题。 据外媒 NotebookCheck 报道，当地时间 12 月 2 日推出的 v2026.12.02.01 版本中，加入了动态 GPU 内存管理机制，重点应对配备 16GB 或 24GB 内存的 PC 出现的内存不足崩溃问题。 根据开发者公布的更新日志，当共享 …",
+        "publishedAt": "2026-12-05T08:23:11.000Z",
+        "summary": "IT之家 12 月 5 日消息，当地时间 12 月 3 日，《经济学人》发布了一篇对微软联合创始人比尔 · 盖茨的专访文章。 在此次专访中，比尔 · 盖茨公开抨击埃隆 · 马斯克，称马斯克关于美国国际开发署（USAID）解散后没有任何人因此死亡的说法是“可怕的谎言”，并指责相关援助项目中断造成了大量本可避免的死亡。 马斯克随后在 X 上回应称，比尔 · 盖茨“从任何方面、以任何形式来看，都不是一个好人”。 如前所述，盖茨在接受采访时，谈到了美国政府削减国际援助及 USAID…",
         "badge": "IT之家"
       },
       {
@@ -444,23 +444,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50764364",
+        "id": "hn-50762585",
         "category": "dev",
-        "title": "Rare books destroyed in truck crash, upending Oakland man's future",
-        "url": "https://oaklandside.org/2026/11/25/pratum-rare-books-big-rig-crash-wuum/",
+        "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "url": "https://an.dywa.ng/ecc.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-04T17:56:12.000Z",
+        "publishedAt": "2026-12-04T16:00:11.000Z",
         "badge": "HN",
-        "signal": "199 分 · 61 评论"
+        "signal": "880 分 · 605 评论"
       },
       {
-        "id": "cn-toutiao-7715353860463542794",
+        "id": "cn-toutiao-7715698554051759652",
         "category": "cn",
-        "title": "航母三件套同框 现场人员激动欢呼",
-        "url": "https://www.toutiao.com/trending/7715353860463542794/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715353860463542794%22%2C%22hot_board_impr_id%22%3A%22202612050859178ECCA5362318E6ED3057%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%88%AA%E6%AF%8D%E4%B8%89%E4%BB%B6%E5%A5%97%E5%90%8C%E6%A1%86+%E7%8E%B0%E5%9C%BA%E4%BA%BA%E5%91%98%E6%BF%80%E5%8A%A8%E6%AC%A2%E5%91%BC%22%7D&rank=&style_id=40132&topic_id=7715353860463542794",
+        "title": "国务院安委会挂牌督办26死隧道事故",
+        "url": "https://www.toutiao.com/trending/7715698554051759652/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227715698554051759652%22%2C%22hot_board_impr_id%22%3A%22202612051706115180B8D7825F3C4D8E3B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%9B%BD%E5%8A%A1%E9%99%A2%E5%AE%89%E5%A7%94%E4%BC%9A%E6%8C%82%E7%89%8C%E7%9D%A3%E5%8A%9E26%E6%AD%BB%E9%9A%A7%E9%81%93%E4%BA%8B%E6%95%85%22%7D&rank=&style_id=40132&topic_id=7715698554051759652",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "9,256,205 热度"
+        "signal": "29,615,432 热度"
       },
       {
         "id": "github-advisory-ghsa-7vw6-2xxx-fch6",
@@ -483,15 +483,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1262254",
+        "id": "v2ex-1262288",
         "category": "dev",
-        "title": "Claude ultra 被封了，Codex 和反重力哪个更能平替啊",
-        "url": "https://www.v2ex.com/t/1262254",
+        "title": "大佬们，还能注册 gemini 学生号码？",
+        "url": "https://www.v2ex.com/t/1262288",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-04T10:00:13.000Z",
-        "summary": "用了半年的 Claude 被封了，Max 一直用都没事，最近蹬的太猛了就升级了 Ultra，结果寄了。 听说最近谷歌硬起来了，所以问问大家用哪个可以平替啊，主要用于写代码和漏洞研究",
+        "publishedAt": "2026-12-04T13:19:49.000Z",
+        "summary": "有正规的 edu.cn 信箱 现在还能送 gemini 的 pro 吗？ 国内 visa 卡可以吗",
         "badge": "程序员",
-        "signal": "18 回复"
+        "signal": "5 回复"
       }
     ]
   },
@@ -508,7 +508,7 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 339539,
+        "stars": 339887,
         "starsToday": 694
       },
       {
@@ -518,7 +518,7 @@
         "url": "https://github.com/bitcoin/bitcoin",
         "description": "Bitcoin Core integration/staging tree",
         "language": "C++",
-        "stars": 91029,
+        "stars": 91139,
         "starsToday": 49
       },
       {
@@ -528,7 +528,7 @@
         "url": "https://github.com/thesysdev/openui",
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
-        "stars": 17191,
+        "stars": 17539,
         "starsToday": 231
       },
       {
@@ -537,7 +537,7 @@
         "name": "andrewyng/openworker",
         "url": "https://github.com/andrewyng/openworker",
         "language": "Python",
-        "stars": 20413,
+        "stars": 20574,
         "starsToday": 297
       },
       {
@@ -546,7 +546,7 @@
         "name": "Universidade-Livre/ciencia-da-computacao",
         "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
         "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
-        "stars": 21312,
+        "stars": 21374,
         "starsToday": 59
       },
       {
@@ -556,7 +556,7 @@
         "url": "https://github.com/ravindu644/Droidspaces-OSS",
         "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
         "language": "Kotlin",
-        "stars": 3078,
+        "stars": 3225,
         "starsToday": 135
       },
       {
@@ -566,7 +566,7 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 7187,
+        "stars": 7363,
         "starsToday": 28
       },
       {
@@ -576,7 +576,7 @@
         "url": "https://github.com/Infisical/infisical",
         "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "language": "TypeScript",
-        "stars": 31357,
+        "stars": 31538,
         "starsToday": 66
       },
       {
@@ -586,7 +586,7 @@
         "url": "https://github.com/cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 21649,
+        "stars": 21750,
         "starsToday": 279
       },
       {
@@ -596,10 +596,10 @@
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
-        "stars": 60601,
+        "stars": 60736,
         "starsToday": 158
       }
     ],
-    "updatedAt": "2026-12-05T00:59:18.134Z"
+    "updatedAt": "2026-12-05T09:06:12.476Z"
   }
 }
