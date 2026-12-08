@@ -1,18 +1,99 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-07T21:57:02.322Z",
+  "generatedAt": "2026-12-08T07:43:46.182Z",
   "intelligence": {
-    "updatedAt": "2026-12-07T21:57:02.322Z",
+    "updatedAt": "2026-12-08T07:43:46.182Z",
     "items": [
       {
-        "id": "cn-item-1712b9ee8f5c5b6a",
+        "id": "cn-item-3729d84881da323d",
         "category": "cn",
-        "title": "中国两部门公布《全国社会保障基金境内投资管理办法》",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744521.shtml",
+        "title": "新版消防产品CCC认证实施规则来了 实现全品类统一管理",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744867.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-07T13:24:12.000Z",
-        "summary": "中新社北京12月7日电 (记者 赵建华)中国财政部、人力资源和社会保障部近日公布《全国社会保障基金境内投资管理办法》(“办法”)，自2027年1月1日起施行。办法共10章、59条，包括总则、管理和投资运营、投资范围和比例等内容。",
+        "publishedAt": "2026-12-08T07:27:53.000Z",
+        "summary": "中新网12月8日电 据国家市场监督管理总局网站消息，为切实保障人民群众生命财产安全和公共消防安全，近日，市场监管总局(国家认监委)发布《强制性产品认证实施规则 消防产品(试行)》(以下简称新版规则)，以更细要求、更严举措规范认证实施，从源头筑牢消防产品质量安全底线。",
         "badge": "中新网要闻"
+      },
+      {
+        "id": "cisa-kev-cve-2026-145693",
+        "category": "security",
+        "title": "Microsoft Exchange Server：Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145693",
+        "source": "CISA KEV",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "summary": "Microsoft Exchange Server contains an improper neutralization of input during web page generation vulnerability in Outlook on the web. An unauthenticated attacker can send a specially crafted email that, when viewed by a user in OWA, can e…",
+        "badge": "CVE-2026-145693",
+        "signal": "已遭利用 · 整改期限 2026-12-10"
+      },
+      {
+        "id": "ai-openai-4f74d0be62886077",
+        "category": "ai",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "source": "OpenAI",
+        "publishedAt": "2026-12-05T09:00:00.000Z",
+        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "badge": "OpenAI"
+      },
+      {
+        "id": "hn-50803268",
+        "category": "dev",
+        "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
+        "url": "https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-08T01:43:08.000Z",
+        "badge": "HN",
+        "signal": "220 分 · 100 评论"
+      },
+      {
+        "id": "cn-it-feeb3de67c93fa2f",
+        "category": "cn",
+        "title": "光荣特库摩公布《卡莉亚的炼金工房》25 分钟实机演示，2027 年 2 月 25 日发售",
+        "url": "https://www.ithome.com/1/038/645.htm",
+        "source": "IT之家",
+        "publishedAt": "2026-12-08T07:41:22.000Z",
+        "summary": "IT之家 12 月 8 日消息，光荣特库摩与旗下 Gust 工作室公布了一段长达 25 分钟的《卡莉亚的炼金工房 ～夜之王国与追忆之道标～》实机演示视频。 此次公开的内容主要为特别节目中的实机游玩片段，玩家可以通过视频了解游戏的实际运行画面。光荣特库摩表示，此次发布英文字幕版，旨在让海外玩家也能了解游戏内容。 游戏故事发生在阿拉迪斯大陆。大陆地下存在着一片广袤且充满谜团的世界，失去记忆的主人公卡莉亚将在这里展开冒险，并与形形色色的角色相遇。 《卡莉亚的炼金工房 ～夜之王国与…",
+        "badge": "IT之家"
+      },
+      {
+        "id": "github-advisory-ghsa-647v-fx48-f595",
+        "category": "security",
+        "title": "whatsapp-api-js: Pre-auth Unbounded Webhook Body Buffering DoS",
+        "url": "https://github.com/advisories/GHSA-647v-fx48-f595",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-07T22:59:37.000Z",
+        "summary": "### Summary The `whatsapp-api-js` library's built-in `node:http` and `vercel` webhook middlewares buffer the entire HTTP POST body into server memory before verifying the WhatsApp `x-hub-signature-256` signature. An unauthenticated remote …",
+        "badge": "CVE-2026-84991",
+        "signal": "HIGH · CVSS 7.5"
+      },
+      {
+        "id": "ai-google-deepmind-44bff40c9fe9a872",
+        "category": "ai",
+        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-01T17:01:46.000Z",
+        "badge": "Google DeepMind"
+      },
+      {
+        "id": "v2ex-1263065",
+        "category": "dev",
+        "title": "感觉最近微信输入法增强了啊",
+        "url": "https://www.v2ex.com/t/1263065",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-08T07:13:24.000Z",
+        "summary": "我用微信输入法的语音输入的时候，他会自动给我格式化，整理成 有条理的 问题是什么，原因有以下几种 1.xxx 2.xxx 3.xxx 我个人说话确实比较喜欢这样方式，但是以前都是一大段，让人看不明白，现在这样我很惊喜。 总体来说挺有意思的。",
+        "badge": "程序员",
+        "signal": "4 回复"
+      },
+      {
+        "id": "cn-toutiao-7716742130651106835",
+        "category": "cn",
+        "title": "政治局会议定调2027楼市",
+        "url": "https://www.toutiao.com/trending/7716742130651106835/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716742130651106835%22%2C%22hot_board_impr_id%22%3A%2220261208154345BE3B2A67377DFE7D0455%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%94%BF%E6%B2%BB%E5%B1%80%E4%BC%9A%E8%AE%AE%E5%AE%9A%E8%B0%832027%E6%A5%BC%E5%B8%82%22%7D&rank=&style_id=40132&topic_id=7716742130651106835",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "35,210,047 热度"
       },
       {
         "id": "cisa-kev-cve-2026-139934",
@@ -26,14 +107,13 @@
         "signal": "已遭利用 · 整改期限 2026-12-07"
       },
       {
-        "id": "ai-openai-4f74d0be62886077",
+        "id": "ai-hugging-face-21baa3a3dd6fd4ff",
         "category": "ai",
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-        "source": "OpenAI",
-        "publishedAt": "2026-12-05T09:00:00.000Z",
-        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-        "badge": "OpenAI"
+        "title": "Post-quantum SSH on the Hub",
+        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "source": "Hugging Face",
+        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "badge": "Hugging Face"
       },
       {
         "id": "hn-50800677",
@@ -43,57 +123,59 @@
         "source": "Hacker News",
         "publishedAt": "2026-12-07T21:06:26.000Z",
         "badge": "HN",
-        "signal": "109 分 · 8 评论"
+        "signal": "563 分 · 133 评论"
       },
       {
-        "id": "cn-it-90874af0a64b43a9",
+        "id": "cn-item-cc23554093ce8db5",
         "category": "cn",
-        "title": "苹果 watchOS 27.3 RC 发布",
-        "url": "https://www.ithome.com/1/038/312.htm",
-        "source": "IT之家",
-        "publishedAt": "2026-12-07T18:25:24.000Z",
-        "summary": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 Apple Watch 用户推送了 watchOS 27.3 RC 更新（内部版本号：24S309），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果…",
-        "badge": "IT之家"
+        "title": "中国军队多型装备全域联动亮相中国航展",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10744853.shtml",
+        "source": "中新网要闻",
+        "publishedAt": "2026-12-08T07:17:12.000Z",
+        "summary": "中新网12月8日电 12月8日下午，国防部新闻发言人蒋斌大校就近期涉军问题发布消息。",
+        "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-grm3-hcqf-hm28",
+        "id": "github-advisory-ghsa-5r4m-2pw8-7gvw",
         "category": "security",
-        "title": "EverOS: Path traversal in the knowledge document upload via unvalidated filename",
-        "url": "https://github.com/advisories/GHSA-grm3-hcqf-hm28",
+        "title": "express-restify-mongoose: NoSQL injection via unfiltered $where/$function/$accumulator in user-supplied query parameter",
+        "url": "https://github.com/advisories/GHSA-5r4m-2pw8-7gvw",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-07T20:17:25.000Z",
-        "summary": "**Action: upgrade to `everos` 1.2.1.** Every release except `1.1.4` is affected — see the table below for the exact ranges. ### Impact The knowledge document upload used the client-supplied filename to build the path where the original fil…",
-        "badge": "CVE-2026-115875",
-        "signal": "HIGH · CVSS 8.2"
+        "publishedAt": "2026-12-07T22:58:45.000Z",
+        "summary": "## Summary express-restify-mongoose accepts arbitrary MongoDB query operators from HTTP query parameters without sanitization. An unauthenticated remote attacker can inject `$where` (or `$function`/`$accumulator` in aggregate contexts) to …",
+        "badge": "CVE-2026-85281",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-google-deepmind-44bff40c9fe9a872",
+        "id": "ai-openai-7dd96501f27b5a89",
         "category": "ai",
-        "title": "CellGemma: Predicting cell responses to help accelerate cancer research",
-        "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-12-01T17:01:46.000Z",
-        "badge": "Google DeepMind"
+        "title": "Expanding AI access for California’s public servants",
+        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "source": "OpenAI",
+        "publishedAt": "2026-12-04T16:00:00.000Z",
+        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+        "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1262889",
+        "id": "v2ex-1263055",
         "category": "dev",
-        "title": "国内用户的网站，不想备案，服务器买哪里好？",
-        "url": "https://www.v2ex.com/t/1262889",
+        "title": "刚刚在一个接单群看到的",
+        "url": "https://www.v2ex.com/t/1263055",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-07T14:26:09.000Z",
-        "summary": "香港？香港的机器能正常访问外网吗？",
+        "publishedAt": "2026-12-08T06:43:45.000Z",
+        "summary": "而且发出来就有人接了",
         "badge": "程序员",
-        "signal": "4 回复"
+        "signal": "14 回复"
       },
       {
-        "id": "cn-toutiao-7716519176030913034",
+        "id": "cn-it-ba087bc4693df93e",
         "category": "cn",
-        "title": "俄中将盯中国武器40分钟",
-        "url": "https://www.toutiao.com/trending/7716519176030913034/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716519176030913034%22%2C%22hot_board_impr_id%22%3A%2220261208055702F5F4C95A85FAA0A8EE84%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E4%B8%AD%E5%B0%86%E7%9B%AF%E4%B8%AD%E5%9B%BD%E6%AD%A6%E5%99%A840%E5%88%86%E9%92%9F%22%7D&rank=&style_id=40132&topic_id=7716519176030913034",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "30,719,648 热度"
+        "title": "苹果 iOS 27.3 RC 将升级“背景音”品牌，Soundscapes 界面图标首度曝光",
+        "url": "https://www.ithome.com/1/038/644.htm",
+        "source": "IT之家",
+        "publishedAt": "2026-12-08T07:40:47.000Z",
+        "summary": "IT之家 12 月 8 日消息，开发者 Andreas Storm 今天（12 月 8 日）在 X 平台发布推文，通过挖掘 iOS 27.3 RC 候选版代码， 发现苹果正在酝酿 Soundscapes（直译为音景）全新应用。 该开发者在 iOS 27.3 RC 版 Home 应用中，设置音频自动化时发现 Soundscapes 图标，及对应的 SF Symbol 图标。该图标采用白色圆形设计，背景为红色至深紫色渐变；在深色模式下，背景则会变为黑色。 从目前掌握的信息看，“…",
+        "badge": "IT之家"
       },
       {
         "id": "cisa-kev-cve-2026-80325",
@@ -107,13 +189,14 @@
         "signal": "已遭利用 · 整改期限 2026-12-07"
       },
       {
-        "id": "ai-hugging-face-d46886757902f8d6",
+        "id": "ai-google-deepmind-8865f1872d6a4d13",
         "category": "ai",
-        "title": "Harness Adapters for All, Now!",
-        "url": "https://huggingface.co/blog/harness-adapters-for-all",
-        "source": "Hugging Face",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
-        "badge": "Hugging Face"
+        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
+        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-01T16:58:29.000Z",
+        "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
+        "badge": "Google DeepMind"
       },
       {
         "id": "hn-50798828",
@@ -123,59 +206,57 @@
         "source": "Hacker News",
         "publishedAt": "2026-12-07T18:46:09.000Z",
         "badge": "HN",
-        "signal": "403 分 · 57 评论"
+        "signal": "896 分 · 101 评论"
       },
       {
-        "id": "cn-item-56a5387899629e7c",
+        "id": "cn-toutiao-7716709297622777910",
         "category": "cn",
-        "title": "中国央行黄金储备“25连增” 报7894万盎司",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744517.shtml",
-        "source": "中新网要闻",
-        "publishedAt": "2026-12-07T13:16:01.000Z",
-        "summary": "中新社北京12月7日电 (陶思阅)中国央行7日公布的官方储备资产数据显示，11月末黄金储备报7894万盎司，较10月增加64万盎司。此为央行连续第25个月增持黄金。",
-        "badge": "中新网要闻"
+        "title": "特朗普称永远不会忘记珍珠港袭击",
+        "url": "https://www.toutiao.com/trending/7716709297622777910/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716709297622777910%22%2C%22hot_board_impr_id%22%3A%2220261208154345BE3B2A67377DFE7D0455%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E7%A7%B0%E6%B0%B8%E8%BF%9C%E4%B8%8D%E4%BC%9A%E5%BF%98%E8%AE%B0%E7%8F%8D%E7%8F%A0%E6%B8%AF%E8%A2%AD%E5%87%BB%22%7D&rank=&style_id=40132&topic_id=7716709297622777910",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "31,859,368 热度"
       },
       {
-        "id": "github-advisory-ghsa-rh46-vc3j-w2w3",
+        "id": "github-advisory-ghsa-374v-j3m9-frpm",
         "category": "security",
-        "title": "OpenBao - Internal Operation Dispatching Leads to Token Creation",
-        "url": "https://github.com/advisories/GHSA-rh46-vc3j-w2w3",
+        "title": "phonenumbers: Remote panic in Parse() via crafted RFC3966 input with `tel:` after `;phone-context=`",
+        "url": "https://github.com/advisories/GHSA-374v-j3m9-frpm",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-07T20:15:04.000Z",
-        "summary": "### Impact OpenBao's request handling mechanism did not validate operation type when non-HTTP API requests were created, such as with inline authentication and workflows. Certain internal operation types would result in token issues when h…",
-        "badge": "CVE-2026-104088",
-        "signal": "CRITICAL · CVSS 0.0"
+        "publishedAt": "2026-12-07T22:56:46.000Z",
+        "summary": "### Summary `phonenumbers.Parse()` panics with `slice bounds out of range` when given an RFC3966-style string in which the literal `tel:` appears *after* the `;phone-context=` parameter. `buildNationalNumberForParsing` locates the two mark…",
+        "badge": "CVE-2026-81193",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-openai-7dd96501f27b5a89",
+        "id": "ai-hugging-face-d46886757902f8d6",
         "category": "ai",
-        "title": "Expanding AI access for California’s public servants",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
-        "source": "OpenAI",
-        "publishedAt": "2026-12-04T16:00:00.000Z",
-        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-        "badge": "OpenAI"
+        "title": "Harness Adapters for All, Now!",
+        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "source": "Hugging Face",
+        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1262862",
+        "id": "v2ex-1263051",
         "category": "dev",
-        "title": "以前使用饿了么库写后台管理，中午外卖点饿了么",
-        "url": "https://www.v2ex.com/t/1262862",
+        "title": "为什么大家都在用 Tailscale，而不是功能看起来差不多的 ZeroTier？",
+        "url": "https://www.v2ex.com/t/1263051",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-07T11:40:46.000Z",
-        "summary": "谁懂那段时光。感觉最难的不是写代码而是修复饿了么组件库的 bug 来满足自己项目的需求 现在我自己收集了一些组件自己整合了一个自己的库 感叹现在 ai 太强大了 以前写出一个这种网站 不得几万的 start 谁懂 以后可能纯粹的技术和代码打交道的岗位估计没有了 个人感觉程序员慢慢进入靠关系 靠人情事故的岗位了",
+        "publishedAt": "2026-12-08T06:33:47.000Z",
+        "summary": "最近折腾异地组网，把 ZeroTier 和 Tailscale 都装了一遍。 单看功能清单，两家其实高度重叠：免费额度、NAT 穿透、虚拟内网、ACL、子网路由、Exit Node / 网关、全平台客户端…… 但不管是看教程、问朋友还是翻帖子，最后被推荐的几乎都是 Tailscale，ZeroTier 出现的频率明显低很多。所以想认真请教一下： 你最后选 Tailscale 的决定性因素是什么？NAT 穿透成功率、延迟、稳定性，还是 MagicDNS / ACL / Exi…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "28 回复"
       },
       {
-        "id": "cn-it-8ae7f3646042b402",
+        "id": "cn-item-850ca0a89bb67d22",
         "category": "cn",
-        "title": "苹果 visionOS 27.3 RC 发布",
-        "url": "https://www.ithome.com/1/038/311.htm",
-        "source": "IT之家",
-        "publishedAt": "2026-12-07T18:25:24.000Z",
-        "summary": "IT之家 12 月 8 日消息，苹果今日向 Vision Pro 用户推送了 visionOS 27.3 RC 更新（内部版本号：24N310），本次更新距离上次发布 Beta/RC 间隔 7 天。 需要注意的是，因苹果各区域节点服务器配置缓存问题，可能有些地方探测到升级更新的时间略有延迟，一般半小时内，不会太久。 本文由机器人发布，IT之家稍后将为大家带来具体更新内容。 附 visionOS 27 发布历史： 2026-12-01：visionOS 27.3 Beta 3…",
-        "badge": "IT之家"
+        "title": "四川简阳一茶楼发生一起持刀伤人案致2死4伤 警方通报",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744843.shtml",
+        "source": "中新网要闻",
+        "publishedAt": "2026-12-08T07:13:00.000Z",
+        "summary": "中新网12月8日电 据“成都简阳公安”微信公众号消息，12月8日，四川省简阳市公安局发布警情通报称，2026年12月6日20时许，简阳市龙颈路一茶楼发生一起持刀伤人案件。接警后，公安机关迅速赶赴现场处置。",
+        "badge": "中新网要闻"
       },
       {
         "id": "cisa-kev-cve-2026-80326",
@@ -189,87 +270,6 @@
         "signal": "已遭利用 · 整改期限 2026-12-07"
       },
       {
-        "id": "ai-google-deepmind-8865f1872d6a4d13",
-        "category": "ai",
-        "title": "Accurate scientific data curation and citation verification with Google Antigravity",
-        "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-12-01T16:58:29.000Z",
-        "summary": "New Scientific Literature customizations to turn papers into datasets and verified manuscripts.",
-        "badge": "Google DeepMind"
-      },
-      {
-        "id": "hn-50799662",
-        "category": "dev",
-        "title": "Cohere Transcribe 2: Open-Weight Speech Recognition",
-        "url": "https://cohere.com/blog/transcribe-2",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-07T19:49:54.000Z",
-        "badge": "HN",
-        "signal": "130 分 · 47 评论"
-      },
-      {
-        "id": "cn-toutiao-7716460969904538162",
-        "category": "cn",
-        "title": "中方强烈谴责巴基斯坦恐袭事件",
-        "url": "https://www.toutiao.com/trending/7716460969904538162/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716460969904538162%22%2C%22hot_board_impr_id%22%3A%2220261208055702F5F4C95A85FAA0A8EE84%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E6%96%B9%E5%BC%BA%E7%83%88%E8%B0%B4%E8%B4%A3%E5%B7%B4%E5%9F%BA%E6%96%AF%E5%9D%A6%E6%81%90%E8%A2%AD%E4%BA%8B%E4%BB%B6%22%7D&rank=&style_id=40132&topic_id=7716460969904538162",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "27,796,287 热度"
-      },
-      {
-        "id": "github-advisory-ghsa-5qxq-cgm8-6j7r",
-        "category": "security",
-        "title": "node-tar async extract: deep symlink linkpath reaches quadratic getDirs, causing uncatchable heap-exhaustion DoS",
-        "url": "https://github.com/advisories/GHSA-5qxq-cgm8-6j7r",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-07T15:34:40.000Z",
-        "summary": "## Summary node-tar's default asynchronous extractor (`tar.extract({file})` and the `Unpack` stream) serializes overlapping filesystem operations through a `PathReservations` system. For a symbolic-link or hardlink entry, the filesystem ch…",
-        "badge": "CVE-2026-140119",
-        "signal": "HIGH · CVSS 0.0"
-      },
-      {
-        "id": "ai-hugging-face-4d233fcb8e8623e4",
-        "category": "ai",
-        "title": "Ash: a leading Physical AI model built for the edge",
-        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-        "source": "Hugging Face",
-        "publishedAt": "2026-12-04T15:30:06.000Z",
-        "badge": "Hugging Face"
-      },
-      {
-        "id": "v2ex-1262852",
-        "category": "dev",
-        "title": "整理分享下我认为的 cli 和桌面端的优缺点，各有各的特点吧",
-        "url": "https://www.v2ex.com/t/1262852",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-07T10:21:44.000Z",
-        "summary": "反正底层模型一致，但是体验差别。CLI 感觉最大的好处就是方便、快捷，使用的时候很连贯（指是写逻辑、跑测试的时候），而且轻量化，方便跨多个平台进行套娃，但是你要是并发多，经常截图看图，桌面端就很方便，更别说有 computer use，也是个大加分项。当然缺点就是比较吃内存，而且用久了真的会卡，我有个同事的电脑配置就不怎么够，就比较常用 CLI，哦对，CLI 还有个优势是上下文干净一些。 web 的话只有要快速偶尔写点什么东西的时候会用，这个不影响本地环境，又不占资源，不想…",
-        "badge": "程序员",
-        "signal": "0 回复"
-      },
-      {
-        "id": "cn-item-eb7d8cc1039f7172",
-        "category": "cn",
-        "title": "我国标准物质总量突破2万项 计量基础支撑能力持续跃升",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744493.shtml",
-        "source": "中新网要闻",
-        "publishedAt": "2026-12-07T13:12:25.000Z",
-        "summary": "中新网12月7日电 据国家市场监督管理总局网站消息，标准物质是开展化学分析、生物检测、食品安全等检测活动必不可少的“标尺”与“砝码”。2026年前10个月，我国共批准发布国家标准物质1028项，累计批准发布国家标准物质突破2万项，国际计量互认能力稳居国际第一梯队，为科技创新、生态环保、食品安全、医疗卫生等重点领域高质量发展筑牢精准可靠的计量根基。",
-        "badge": "中新网要闻"
-      },
-      {
-        "id": "cisa-kev-cve-2026-87887",
-        "category": "security",
-        "title": "Acronis Acronis Backup：Acronis Acronis Backup Incorrect Authorization Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
-        "source": "CISA KEV",
-        "publishedAt": "2026-12-03T00:00:00.000Z",
-        "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
-        "badge": "CVE-2026-87887",
-        "signal": "已遭利用 · 整改期限 2026-12-17"
-      },
-      {
         "id": "ai-openai-d5586bff1aad9fb6",
         "category": "ai",
         "title": "Sierra completes 3 months of work in 2 days with Codex",
@@ -280,34 +280,34 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50797510",
+        "id": "hn-50803168",
         "category": "dev",
-        "title": "They are vibecoding in the field",
-        "url": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
+        "title": "Finding a zero-day RCE in Zoom's custom video codec",
+        "url": "https://mrbruh.com/zoom/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-07T17:00:54.000Z",
+        "publishedAt": "2026-12-08T01:32:55.000Z",
         "badge": "HN",
-        "signal": "318 分 · 193 评论"
+        "signal": "159 分 · 22 评论"
       },
       {
-        "id": "cn-it-0873b8c21d9b50bc",
+        "id": "cn-it-e6a394a4d5452216",
         "category": "cn",
-        "title": "苹果 macOS 27.3 RC 发布",
-        "url": "https://www.ithome.com/1/038/310.htm",
+        "title": "鸿蒙智行问界新 M7 定档 12 月 15 日上市：搭载华为乾崑智驾 ADS 5，全国试驾车陆续到店",
+        "url": "https://www.ithome.com/1/038/642.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-07T18:25:23.000Z",
-        "summary": "IT之家 12 月 8 日消息，苹果今日向 Mac 电脑用户推送了 macOS 27.3 RC 更新（内部版本号：26C60），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注册 苹果开发者计划 ，之后通过【设置】【通用】【软件…",
+        "publishedAt": "2026-12-08T07:37:48.000Z",
+        "summary": "IT之家 12 月 8 日消息，问界汽车官方今日宣布， 鸿蒙智行问界新 M7 定档 12 月 15 日正式上市 ，发布会地点位于深圳。 问界汽车官方今日还宣布， 问界新 M7 试驾车陆续抵达全国 228 座城市，936 家门店 。 鸿蒙智行问界新 M7 设计细节已公开。新车拥有全新迎宾电动踏板、HUAWEI Sound 音响系统等，并延续了家族鲲鹏展翼设计。据IT之家此前报道，该车已于 11 月 23 日首发登场，带来了「翡冷翠」和「暖阳金」两款新配色， 并升级了面向 L3…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-343g-5v7x-x325",
+        "id": "github-advisory-ghsa-c57w-9q2x-54pc",
         "category": "security",
-        "title": "node-tar: Uncapped linkpath drives quadratic getDirs in async path reservation causing uncatchable OOM DoS",
-        "url": "https://github.com/advisories/GHSA-343g-5v7x-x325",
+        "title": "Morgan: Path traversal via attacker-controlled filenames and URLs from a package index",
+        "url": "https://github.com/advisories/GHSA-c57w-9q2x-54pc",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-07T15:34:18.000Z",
-        "summary": "## Summary `tar`'s asynchronous extract path (`tar.x`, `tar.extract`, `new Unpack()`) runs an uncapped, quadratic `PathReservations.getDirs()` over `entry.linkpath`. An attacker who supplies a tar archive with a deeply-nested link target (…",
-        "badge": "CVE-2026-140118",
+        "publishedAt": "2026-12-07T22:55:38.000Z",
+        "summary": "### Impact Morgan's `mirror` command trusts the `filename` and `url` fields returned by a package index without validation. A malicious or compromised index — or a network attacker able to tamper with index responses — can supply a filenam…",
+        "badge": "CVE-2026-77284",
         "signal": "HIGH · CVSS 0.0"
       },
       {
@@ -321,24 +321,106 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1262850",
+        "id": "v2ex-1263043",
         "category": "dev",
-        "title": "Claude Team 是啥？稳不稳？",
-        "url": "https://www.v2ex.com/t/1262850",
+        "title": "小程序做抖音和小红书等图片和视频的下载，这类工具会被告吗，能赚钱吗",
+        "url": "https://www.v2ex.com/t/1263043",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-07T10:15:40.000Z",
-        "summary": "最近搞了几个 Claude Pro 1 活下来 1/4 2 dead 1: 临时七天号，网上特价买的，基本秒封 2 dead 2：额度满了一个，切换 chat，秒封 3 dead 3：pro 用的好好的，我想试试升级 max，秒封 CC 效果比 Codex 好，使用起来，焦虑很。 大家有啥好路子没？",
+        "publishedAt": "2026-12-08T06:19:50.000Z",
+        "summary": "这类下载工具开源的有很多，技术上不是难事，我自己搜索，这样的小程序到是一大把，叫去水印、下载器等。 前期投入个人服务器+域名等各种费用估计大几百，我问国内 ai,说一旦投诉，收益冻结，账号封禁，还可能收律师函 大家了解这个吗，这种下载工具会被告吗，能不能赚钱",
         "badge": "程序员",
         "signal": "5 回复"
       },
       {
-        "id": "cn-toutiao-7716024673888501779",
+        "id": "cn-toutiao-7716237594111393811",
         "category": "cn",
-        "title": "全球唯一！月球正背面月壤同框航展",
-        "url": "https://www.toutiao.com/article/7716430447818949120",
+        "title": "这份外贸“成绩单”背后有哪些亮点",
+        "url": "https://www.toutiao.com/trending/7716237594111393811/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716237594111393811%22%2C%22hot_board_impr_id%22%3A%2220261208154345BE3B2A67377DFE7D0455%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%BB%BD%E5%A4%96%E8%B4%B8%E2%80%9C%E6%88%90%E7%BB%A9%E5%8D%95%E2%80%9D%E8%83%8C%E5%90%8E%E6%9C%89%E5%93%AA%E4%BA%9B%E4%BA%AE%E7%82%B9%22%7D&rank=&style_id=40132&topic_id=7716237594111393811",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "25,151,121 热度"
+        "signal": "28,827,548 热度"
+      },
+      {
+        "id": "cisa-kev-cve-2026-87887",
+        "category": "security",
+        "title": "Acronis Acronis Backup：Acronis Acronis Backup Incorrect Authorization Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-87887",
+        "source": "CISA KEV",
+        "publishedAt": "2026-12-03T00:00:00.000Z",
+        "summary": "Acronis Backup plugin for cPanel & WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure.",
+        "badge": "CVE-2026-87887",
+        "signal": "已遭利用 · 整改期限 2026-12-17"
+      },
+      {
+        "id": "ai-hugging-face-4d233fcb8e8623e4",
+        "category": "ai",
+        "title": "Ash: a leading Physical AI model built for the edge",
+        "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+        "source": "Hugging Face",
+        "publishedAt": "2026-12-04T15:30:06.000Z",
+        "badge": "Hugging Face"
+      },
+      {
+        "id": "hn-50797973",
+        "category": "dev",
+        "title": "Ask HN: Is learning a waste of time?",
+        "url": "https://news.ycombinator.com/item?id=50797973",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-07T17:37:36.000Z",
+        "badge": "HN",
+        "signal": "601 分 · 520 评论"
+      },
+      {
+        "id": "cn-item-8bbeaaed593b7775",
+        "category": "cn",
+        "title": "A股收评：三大指数集体涨超1%，超5200只个股飘红",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-08/10744846.shtml",
+        "source": "中新网要闻",
+        "publishedAt": "2026-12-08T07:06:17.000Z",
+        "summary": "A股收评：三大指数集体涨超1%，超5200只个股飘红；航天军工爆发，贵金属、半导体、通信设备上涨；白酒、银行下跌",
+        "badge": "中新网要闻"
+      },
+      {
+        "id": "github-advisory-ghsa-x88r-fhx7-52h6",
+        "category": "security",
+        "title": "Nextcloud MCP Server: Unauthenticated cross-user scope tampering & disclosure on the user-management API (`/users/{id}/scopes` & `/access`)",
+        "url": "https://github.com/advisories/GHSA-x88r-fhx7-52h6",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-07T22:54:18.000Z",
+        "summary": "### Summary The management endpoints `PATCH /api/v1/users/{user_id}/scopes` and `GET /api/v1/users/{user_id}/access` authenticate via `_extract_basic_auth`, which validates **only that the Basic-auth username equals the `{user_id}` path se…",
+        "badge": "CVE-2026-62970",
+        "signal": "HIGH · CVSS 8.6"
+      },
+      {
+        "id": "ai-openai-4cb875fa8c036c79",
+        "category": "ai",
+        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+        "url": "https://openai.com/business/customer-stories/intuit",
+        "source": "OpenAI",
+        "publishedAt": "2026-12-03T14:00:00.000Z",
+        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+        "badge": "OpenAI"
+      },
+      {
+        "id": "v2ex-1263024",
+        "category": "dev",
+        "title": "电脑上同时装固态硬盘和机械硬盘，数据更有保障，这种说法成立么？",
+        "url": "https://www.v2ex.com/t/1263024",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-08T05:11:34.000Z",
+        "summary": "好多人相信机械硬盘比固态硬盘更为可靠， 所以硬是把光驱拆了，装个机械硬盘， 是否有这种必要？",
+        "badge": "程序员",
+        "signal": "14 回复"
+      },
+      {
+        "id": "cn-it-da99d34242920b42",
+        "category": "cn",
+        "title": "AYANEO 预热其首款专业级拉伸手柄，预计 12 月 12 日 20:00 产品分享会发布",
+        "url": "https://www.ithome.com/1/038/641.htm",
+        "source": "IT之家",
+        "publishedAt": "2026-12-08T07:37:47.000Z",
+        "summary": "IT之家 12 月 8 日消息，AYANEO 昨日宣布将于 12 月 12 日 20:00 举行新一期的产品分享会，届时将有一款全新产品亮相。 而根据该品牌今日发布的预热，这一新品应该就是 AYANEO 首款专业级拉伸手柄 AYANEO CONTROLLER FLEX。 IT之家注意到，这款拉伸手柄 采用非对称设计 ，配备十字形 D-Pad 方向键，两个摇杆配套光效灯环。",
+        "badge": "IT之家"
       },
       {
         "id": "cisa-kev-cve-2026-125160",
@@ -352,88 +434,6 @@
         "signal": "已遭利用 · 整改期限 2026-12-14"
       },
       {
-        "id": "ai-hugging-face-5eca8860eaebf67e",
-        "category": "ai",
-        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-        "url": "https://huggingface.co/blog/qwen4",
-        "source": "Hugging Face",
-        "publishedAt": "2026-12-04T00:00:00.000Z",
-        "badge": "Hugging Face"
-      },
-      {
-        "id": "hn-50800830",
-        "category": "dev",
-        "title": "21-Year-Old Linux Kernel Flaw Enables Firewall Bypass via Crafted IPv6 Packets",
-        "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-07T21:20:41.000Z",
-        "badge": "HN",
-        "signal": "20 分 · 4 评论"
-      },
-      {
-        "id": "cn-item-80585a57d0294eff",
-        "category": "cn",
-        "title": "冷热饮水机新国标发布 性能、安全等体验升级",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744461.shtml",
-        "source": "中新网要闻",
-        "publishedAt": "2026-12-07T12:49:16.000Z",
-        "summary": "中新网12月7日电 据国家市场监督管理总局网站消息，冷热饮水机凭借安装灵活、取水便捷的优势，市场规模稳步增长。近日，市场监管总局(国家标准委)修订发布《冷热饮水机》(GB/T 22090—2026)国家标准，规定了冷热饮水机的性能要求和试验方法，将推动产品提质升级，持续改善消费体验。",
-        "badge": "中新网要闻"
-      },
-      {
-        "id": "github-advisory-ghsa-9239-v992-p74f",
-        "category": "security",
-        "title": "node-tar: Denial of service via unbounded memory allocation bypassing maxDecompressionRatio",
-        "url": "https://github.com/advisories/GHSA-9239-v992-p74f",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-05T00:16:01.000Z",
-        "summary": "### Summary The `maxDecompressionRatio` guard `tar` added for GHSA-23hp-3jrh-7fpw is evaluated *after* node zlib has already materialized the inflated output, so it observes an allocation rather than bounding one. A remote, unauthenticated…",
-        "badge": "CVE-2026-140229",
-        "signal": "HIGH · CVSS 0.0"
-      },
-      {
-        "id": "ai-openai-4cb875fa8c036c79",
-        "category": "ai",
-        "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
-        "url": "https://openai.com/business/customer-stories/intuit",
-        "source": "OpenAI",
-        "publishedAt": "2026-12-03T14:00:00.000Z",
-        "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
-        "badge": "OpenAI"
-      },
-      {
-        "id": "v2ex-1262846",
-        "category": "dev",
-        "title": "ClaudeCode 封号之后 还能退款吗？",
-        "url": "https://www.v2ex.com/t/1262846",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-07T09:58:53.000Z",
-        "summary": "apple 订阅的 查不多 10 天封号的 但是 apple 不给退了 A 畜也不给退 我靠 有没有佬知道的能不能退啊",
-        "badge": "程序员",
-        "signal": "10 回复"
-      },
-      {
-        "id": "cn-it-7a096d585947f06e",
-        "category": "cn",
-        "title": "苹果 iOS/iPadOS 27.3 RC 发布",
-        "url": "https://www.ithome.com/1/038/309.htm",
-        "source": "IT之家",
-        "publishedAt": "2026-12-07T18:25:23.000Z",
-        "summary": "【 点此直达升级教程 】 IT之家 12 月 8 日消息，苹果今日向 iPhone 和 iPad 用户推送了 iOS/iPadOS 27.3 RC 更新（内部版本号：24C65），本次更新距离上次发布 Beta/RC 间隔 7 天。 如何升级 iOS / iPadOS / watchOS / macOS 开发版和公测版？ • 公开测试版 ：需注册 Apple Beta 版软件计划 ，之后通过【设置】【通用】【软件更新】【Beta 版更新】来升级； • 开发预览版 ：需登录注…",
-        "badge": "IT之家"
-      },
-      {
-        "id": "cisa-kev-cve-2026-61500",
-        "category": "security",
-        "title": "Rejetto HTTP File Server (HFS)：Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-61500",
-        "source": "CISA KEV",
-        "publishedAt": "2026-11-30T00:00:00.000Z",
-        "summary": "Rejetto HTTP File Server (HFS) contains a use of cryptographically weak pseudo-random number generator vulnerability that allows an unauthenticated remote attacker to recover the session-cookie signing key from predictable values in login …",
-        "badge": "CVE-2026-61500",
-        "signal": "已遭利用 · 整改期限 2026-12-03"
-      },
-      {
         "id": "ai-google-deepmind-3ffa5c39e01e3431",
         "category": "ai",
         "title": "Finding faster quantum algorithms with agents and formal verification",
@@ -444,54 +444,54 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50779738",
+        "id": "hn-50803387",
         "category": "dev",
-        "title": "OpenRouter has GPT-4 and GPT-3.5 endpoints but they go to GPT-4.1 mini/4o",
-        "url": "https://bsky.app/profile/emollick.bsky.social/post/3n3wtotp3ps2d",
+        "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
+        "url": "https://zhoujingyu.com/nedo/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-06T00:55:53.000Z",
+        "publishedAt": "2026-12-08T02:03:23.000Z",
         "badge": "HN",
-        "signal": "32 分 · 6 评论"
+        "signal": "91 分 · 11 评论"
       },
       {
-        "id": "cn-toutiao-7716076733666115603",
+        "id": "cn-toutiao-7716825625314463283",
         "category": "cn",
-        "title": "解放军挎包挂“一定要解放台湾”徽章",
-        "url": "https://www.toutiao.com/trending/7716076733666115603/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716076733666115603%22%2C%22hot_board_impr_id%22%3A%2220261208055702F5F4C95A85FAA0A8EE84%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%A7%A3%E6%94%BE%E5%86%9B%E6%8C%8E%E5%8C%85%E6%8C%82%E2%80%9C%E4%B8%80%E5%AE%9A%E8%A6%81%E8%A7%A3%E6%94%BE%E5%8F%B0%E6%B9%BE%E2%80%9D%E5%BE%BD%E7%AB%A0%22%7D&rank=&style_id=40132&topic_id=7716076733666115603",
+        "title": "黑人法官宽慰梁杰财案嫌犯引众怒",
+        "url": "https://www.toutiao.com/trending/7716825625314463283/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716825625314463283%22%2C%22hot_board_impr_id%22%3A%2220261208154345BE3B2A67377DFE7D0455%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%91%E4%BA%BA%E6%B3%95%E5%AE%98%E5%AE%BD%E6%85%B0%E6%A2%81%E6%9D%B0%E8%B4%A2%E6%A1%88%E5%AB%8C%E7%8A%AF%E5%BC%95%E4%BC%97%E6%80%92%22%7D&rank=&style_id=40132&topic_id=7716825625314463283",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "22,757,675 热度"
+        "signal": "26,084,244 热度"
       },
       {
-        "id": "github-advisory-ghsa-jjv7-h974-mjch",
+        "id": "github-advisory-ghsa-h9jm-vfr6-ppcp",
         "category": "security",
-        "title": "Istio: Workload identity impersonation via a mis-encoded SAN when using an external certificate signer",
-        "url": "https://github.com/advisories/GHSA-jjv7-h974-mjch",
+        "title": "Versity Gateway: Pre-auth LDAP filter injection via access-key-id allows blind extraction of user secret keys",
+        "url": "https://github.com/advisories/GHSA-h9jm-vfr6-ppcp",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-04T23:01:14.000Z",
-        "summary": "### Summary A URI SAN is a context-specific, primitive GeneralName with tag number 6 (identifier octet `0x86`). `ExtractIDsFromSAN` (san.go) matched on the tag number alone, ignoring the ASN.1 class and the constructed bit, and an unmapped…",
-        "badge": "CVE-2026-145366",
-        "signal": "HIGH · CVSS 8.2"
+        "publishedAt": "2026-12-07T22:48:48.000Z",
+        "summary": "### Summary A pre-authentication LDAP filter injection in the LDAP IAM backend allows any unauthenticated network attacker to extract the S3 secret key of any LDAP-backed user (including admin-role users) via a blind boolean oracle, and su…",
+        "badge": "CVE-2026-64854",
+        "signal": "CRITICAL · CVSS 9.8"
       },
       {
-        "id": "ai-hugging-face-c86dc9c84cf7f490",
+        "id": "ai-hugging-face-5eca8860eaebf67e",
         "category": "ai",
-        "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
-        "url": "https://huggingface.co/blog/allenai/molmo3",
+        "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+        "url": "https://huggingface.co/blog/qwen4",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-03T15:55:32.000Z",
+        "publishedAt": "2026-12-04T00:00:00.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1262843",
+        "id": "v2ex-1263009",
         "category": "dev",
-        "title": "qwen4 35ba3b iq3_xxs 在 intel a750 8g 上跑出了单流 75tps decode",
-        "url": "https://www.v2ex.com/t/1262843",
+        "title": "哪个智能音箱能对接 AI?",
+        "url": "https://www.v2ex.com/t/1263009",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-07T09:53:37.000Z",
-        "summary": "我的环境是 r5 5500 配 48g 的 ddr4 2666 内存。 先让 glm5.4 搭架子，第一版是把 strata 的 cuda 翻译成 sycl，没做算子优化和时序上的排序优化，此时跑到了 28tps，相比于 llamacpp 不做任何优化的 10tps,此时已翻三倍。 然后设置 goal，连续跑了 15 个小时，中间我去睡觉了，优化到了 60tps，glm5.4 没额度了。我换了 gemini neon 跑了 1 个小时也没额度了，又换 6.2sol 跑了一个…",
+        "publishedAt": "2026-12-08T03:57:18.000Z",
+        "summary": "想搞个小米智能音箱，刷机对接 deepseek 玩，别的牌子也可以，求推荐",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "2 回复"
       }
     ]
   },
@@ -508,8 +508,8 @@
         "url": "https://github.com/RinDig/icm-architect",
         "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "language": "Python",
-        "stars": 8625,
-        "starsToday": 1292
+        "stars": 9316,
+        "starsToday": 1293
       },
       {
         "id": "github-a11abd9221f2e095",
@@ -518,8 +518,8 @@
         "url": "https://github.com/Niko1221/Strata",
         "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
         "language": "C++",
-        "stars": 56069,
-        "starsToday": 2847
+        "stars": 56849,
+        "starsToday": 2852
       },
       {
         "id": "github-ef1b23482cb8eee3",
@@ -528,7 +528,7 @@
         "url": "https://github.com/bitcoin/bitcoin",
         "description": "Bitcoin Core integration/staging tree",
         "language": "C++",
-        "stars": 92036,
+        "stars": 92146,
         "starsToday": 573
       },
       {
@@ -538,7 +538,7 @@
         "url": "https://github.com/thesysdev/openui",
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
-        "stars": 20476,
+        "stars": 20978,
         "starsToday": 1306
       },
       {
@@ -548,7 +548,7 @@
         "url": "https://github.com/Infisical/infisical",
         "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
         "language": "TypeScript",
-        "stars": 33031,
+        "stars": 33212,
         "starsToday": 582
       },
       {
@@ -558,8 +558,8 @@
         "url": "https://github.com/jesdga95/basalt",
         "description": "Local inference engine optimized for NVIDIA Blackwell",
         "language": "C++",
-        "stars": 3975,
-        "starsToday": 304
+        "stars": 4247,
+        "starsToday": 523
       },
       {
         "id": "github-b049be2401d02689",
@@ -568,7 +568,7 @@
         "url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stars": 11646,
+        "stars": 12184,
         "starsToday": 1026
       },
       {
@@ -578,7 +578,7 @@
         "url": "https://github.com/unslothai/unsloth",
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "language": "Python",
-        "stars": 82080,
+        "stars": 82262,
         "starsToday": 483
       },
       {
@@ -588,7 +588,7 @@
         "url": "https://github.com/jundot/omlx",
         "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
         "language": "Python",
-        "stars": 24995,
+        "stars": 25072,
         "starsToday": 305
       },
       {
@@ -597,10 +597,10 @@
         "name": "lukasz-madon/awesome-remote-job",
         "url": "https://github.com/lukasz-madon/awesome-remote-job",
         "description": "A curated list of awesome remote jobs and resources. Inspired by https://github.com/vinta/awesome-python",
-        "stars": 54131,
-        "starsToday": 1076
+        "stars": 54738,
+        "starsToday": 1780
       }
     ],
-    "updatedAt": "2026-12-07T21:57:02.322Z"
+    "updatedAt": "2026-12-08T07:43:46.182Z"
   }
 }
