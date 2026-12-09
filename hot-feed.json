@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-08T20:28:36.501Z",
+  "generatedAt": "2026-12-09T05:48:15.122Z",
   "intelligence": {
-    "updatedAt": "2026-12-08T20:28:36.501Z",
+    "updatedAt": "2026-12-09T05:48:15.122Z",
     "items": [
       {
-        "id": "cn-item-711d5a0acb623582",
+        "id": "cn-item-cce2b65f85802635",
         "category": "cn",
-        "title": "中俄举行战略安全磋商",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745055.shtml",
+        "title": "长护险覆盖超3.4亿人 累计超460万人享受待遇",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745423.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-08T11:22:19.000Z",
-        "summary": "中新社北京12月8日电 12月8日，中共中央政治局委员、中央外办主任王毅在北京同俄罗斯联邦安全会议秘书绍伊古共同主持中俄第二十一轮战略安全磋商，围绕涉及两国战略安全利益的重要问题进行深入讨论，就进一步深化中俄战略协作达成新的共识。",
+        "publishedAt": "2026-12-09T04:47:14.000Z",
+        "summary": "中新网12月9日电 据国家医保局微信公众号消息，国家医保局落实《关于加快建立长期护理保险制度的意见》，推动长护险从制度试点探索转向全国建制、全面推行。27个省份及兵团印发省级实施方案，制度覆盖超3.4亿人，累计超460万人享受待遇，基金支出累计超1300亿元。",
         "badge": "中新网要闻"
       },
       {
@@ -26,45 +26,45 @@
         "signal": "已遭利用 · 整改期限 2026-12-10"
       },
       {
-        "id": "ai-openai-6e720a665ec56d08",
+        "id": "ai-openai-ed1489c8631c87b3",
         "category": "ai",
-        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
         "source": "OpenAI",
-        "publishedAt": "2026-12-08T08:00:00.000Z",
-        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "publishedAt": "2026-12-08T18:00:00.000Z",
+        "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50810966",
+        "id": "hn-50818064",
         "category": "dev",
-        "title": "Nano Banana 3",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "title": "Anneal – Formal verification for Rust programs in Lean 4",
+        "url": "https://github.com/google/anneal",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T17:03:55.000Z",
+        "publishedAt": "2026-12-09T03:30:24.000Z",
         "badge": "HN",
-        "signal": "557 分 · 281 评论"
+        "signal": "141 分 · 45 评论"
       },
       {
-        "id": "cn-it-d3d66b0f7a7e972d",
+        "id": "cn-it-398d56be892036df",
         "category": "cn",
-        "title": "又一关键特性补齐：华为鸿蒙 HarmonyOS 7.0.0.130 版本新增“通过蓝牙共享网络”功能",
-        "url": "https://www.ithome.com/1/038/946.htm",
+        "title": "微软推送 Win11 年末累积更新：重塑搜索体验，焕新“运行”框",
+        "url": "https://www.ithome.com/1/039/124.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-08T15:41:05.000Z",
-        "summary": "IT之家 12 月 8 日消息，据华为官方团队“MateP 手机软件维护”披露，Mate XTs 非凡大师、Mate X7 系列、Mate 80 系列、Pura X Max 系列、Pura 90 系列机型 HarmonyOS 7.0.0.130 版本升级不限量开放，新增 AI 快捷栏等功能。 ▲ IT之家开箱：华为 Mate 80 Pro Max 风驰版图赏 IT之家在实测过程中发现，新版本又补齐了一项关键特性 —— 新增“通过蓝牙共享网络”功能 。 该功能支持手机与其他设…",
+        "publishedAt": "2026-12-09T05:38:55.000Z",
+        "summary": "IT之家 12 月 9 日消息，微软今天（12 月 9 日）面向 Windows 11 推送 KB5135566 累积更新， 这也是微软 2026 年推送的最后一个安全累积更新。 版本号方面，26H2 版本安装后升级到 Build 26300.10248，而 25H2 安装后升至 Build 26200.10248，包含 11 月 19 日发布的可选更新所有内容。 功能方面，本次更新最大的亮点，在于全面重构 Windows Search 搜索体验。微软使用 WinUI 3 …",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-2grc-qr7q-6m36",
+        "id": "github-advisory-ghsa-vwcw-r26r-22cc",
         "category": "security",
-        "title": "Gogs: Arbitrary file write via git diff --output argument injection in DiffBinary",
-        "url": "https://github.com/advisories/GHSA-2grc-qr7q-6m36",
+        "title": "Delegated django CMS administrators can take over superuser accounts",
+        "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T19:30:28.000Z",
-        "summary": "## Summary The `DiffBinary()` function in gogs/git-module passes user-controlled branch names to `git diff --full-index --binary ` without `--end-of-options`. An attacker who pushes a branch named `--output=/path/to/target` can trigger arb…",
-        "badge": "CVE-2026-82401",
-        "signal": "CRITICAL · CVSS 9.6"
+        "publishedAt": "2026-12-09T00:46:30.000Z",
+        "summary": "## Summary When the CMS permission system is enabled (`CMS_PERMISSION = True`), a staff user who has been delegated user management rights can change the password of a **superuser** account through the \"Users (page)\" admin, and then log in…",
+        "badge": "GHSA-VWCW-R26R-22CC",
+        "signal": "HIGH · CVSS 7.2"
       },
       {
         "id": "ai-google-deepmind-bc6025967d0f52e6",
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1263204",
+        "id": "v2ex-1263335",
         "category": "dev",
-        "title": "被 Claude 封号逼疯的中国人 已经飞去非洲农村收账号了 [转发]",
-        "url": "https://www.v2ex.com/t/1263204",
+        "title": "电脑装了 workbuddy,codebuddy,豆包,千问办公,TRAE,Qoder.我感觉十分强大的感觉",
+        "url": "https://www.v2ex.com/t/1263335",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-08T17:38:17.000Z",
-        "summary": "被 Claude 封号逼疯的中国人 已经飞去非洲农村收账号了 - cnBeta.COM 移动版 https://m.cnbeta.com.tw/view/1589858.htm 摘要： “凌晨三点，在非洲布隆迪的原始部落，一位从没上过学的五十多岁大妈，在 AI 智能体 Claude Code 上写了三行代码，还敲了几十个简体中文页面，并消耗了 500 万 Token。”与此同时，位于旧金山的 Claude 母公司 Anthropic 的工作人员，在后台看到了非洲大妈的这番操…",
+        "publishedAt": "2026-12-09T05:40:27.000Z",
+        "summary": "如题, 有没有和我一样的...",
         "badge": "程序员",
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7716895121555328575",
+        "id": "cn-toutiao-7717131254113911323",
         "category": "cn",
-        "title": "为什么说2027年日子会明显好起来",
-        "url": "https://www.toutiao.com/trending/7716895121555328575/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716895121555328575%22%2C%22hot_board_impr_id%22%3A%22202612090428364D99F29127C4A2D36E0F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%BA%E4%BB%80%E4%B9%88%E8%AF%B42027%E5%B9%B4%E6%97%A5%E5%AD%90%E4%BC%9A%E6%98%8E%E6%98%BE%E5%A5%BD%E8%B5%B7%E6%9D%A5%22%7D&rank=&style_id=40132&topic_id=7716895121555328575",
+        "title": "黑龙江漠河-40℃冻冒烟了",
+        "url": "https://www.toutiao.com/trending/7717131254113911323/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717131254113911323%22%2C%22hot_board_impr_id%22%3A%2220261209134814E745332A9FA2E34C28EF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%BB%91%E9%BE%99%E6%B1%9F%E6%BC%A0%E6%B2%B3-40%E2%84%83%E5%86%BB%E5%86%92%E7%83%9F%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7717131254113911323",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "37,955,934 热度"
+        "signal": "46,861,752 热度"
       },
       {
         "id": "cisa-kev-cve-2026-139934",
@@ -116,65 +116,65 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50809071",
+        "id": "hn-50810966",
         "category": "dev",
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "title": "Nano Banana 3",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T14:48:53.000Z",
+        "publishedAt": "2026-12-08T17:03:55.000Z",
         "badge": "HN",
-        "signal": "454 分 · 338 评论"
+        "signal": "951 分 · 474 评论"
       },
       {
-        "id": "cn-item-00406f7ea08f6da6",
+        "id": "cn-item-545c7b23a2700328",
         "category": "cn",
-        "title": "2026年度全国基本医保参保人数13.31亿 连续两年增长",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-08/10745030.shtml",
+        "title": "沈海高速福鼎段隧道事故3名重症伤员全部转入普通病房",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745422.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-08T10:34:03.000Z",
-        "summary": "中新网12月8日电 据国家医保局微信公众号消息，截至2026年11月底，2026年度全国基本医保参保人数13.31亿，已超过2025年基本医保参保总人数，连续两年实现增长，参保率稳定在95%。职工医保参保人数占比提高到29.56%，参保结构持续优化。",
+        "publishedAt": "2026-12-09T04:39:28.000Z",
+        "summary": "记者9日从福建省福鼎市医院了解到，经国家、省、市专家联合会诊评估，沈海高速福鼎段隧道着火事故的2名重症伤者，因病情好转于12月9日上午转入呼吸科普通病房。此前收治在该院重症医学科的另1名患者，已于7日转入呼吸科普通病房。至此，这起事故的3名重症伤员全部转入普通病房。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-mgh6-c957-m897",
+        "id": "github-advisory-ghsa-79vf-xh44-8cpm",
         "category": "security",
-        "title": "Terragrunt: CAS Git source `ref` values can execute local commands through `git fetch`",
-        "url": "https://github.com/advisories/GHSA-mgh6-c957-m897",
+        "title": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
+        "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T19:00:52.000Z",
-        "summary": "### Summary Terragrunt's Content Addressable Storage (CAS) path for Git sources took the `?ref=` value from a module source URL and passed it to `git fetch` as a positional argument without first ending Git's option parsing. Git treats an …",
-        "badge": "CVE-2026-104193",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-09T00:34:22.000Z",
+        "summary": "### Summary A staff user with permission to edit a single placeholder can read the rendered content of any plugin in the installation, including plugins on pages and in clipboards they have no permission for. The same request also creates …",
+        "badge": "GHSA-79VF-XH44-8CPM",
+        "signal": "HIGH · CVSS 7.1"
       },
       {
-        "id": "ai-openai-9d9823e93f22dcd6",
+        "id": "ai-openai-6e720a665ec56d08",
         "category": "ai",
-        "title": "Millennium expands access to OpenAI models and expertise",
-        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
         "source": "OpenAI",
-        "publishedAt": "2026-12-08T05:00:00.000Z",
-        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "publishedAt": "2026-12-08T08:00:00.000Z",
+        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1263198",
+        "id": "v2ex-1263330",
         "category": "dev",
-        "title": "Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star",
-        "url": "https://www.v2ex.com/t/1263198",
+        "title": "不仅仅是不能提供苹果境外账号 AI 境外账号也不让展示了",
+        "url": "https://www.v2ex.com/t/1263330",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-08T15:51:40.000Z",
-        "summary": "Rust 版本的 Pi 已经有 40+款扩展插件了，快来让 rpi 收录你的仓库，获得更多 star 扩展列表： https://rpi.bigfisharc.cn/packages.html?lang=zh 如何收录: https://rpi.bigfisharc.cn/submit.html?lang=zh 欢迎大家来投稿！ 官网 https://rpi.bigfisharc.cn/ 文档 https://rpi.bigfisharc.cn/docs.html 仓库 h…",
+        "publishedAt": "2026-12-09T05:10:48.000Z",
+        "summary": "昨天网信办一开始是让我删掉几个苹果境外 id 账号链接。 今天又联系我，说境外 AI 账号内容也不能展示了。 因为淘宝闲鱼也有这些商家在卖，在做代充什么的。 他说淘宝闲鱼这些也会慢慢让下架的。 我直接把整个目录都删了，反正我也没靠这个赚钱，懒得折腾了。 但是里面有百多家 AI 商家的数据，我把整个目录打包了，有需要源码的找我拿就行，免费的。 因为本来就很简单，很多我想做的功能都还没做，随便放到一个网站二级目录就行。 可能有点区别的是，我很早就实现了把每一个具体商品也做成了独…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "4 回复"
       },
       {
-        "id": "cn-it-3cd3210910b81be2",
+        "id": "cn-it-9bfede1cb84bd7fc",
         "category": "cn",
-        "title": "Suno 支持 YouTube 限制 AI 音乐参与 Premium 订阅分成，引发用户强烈不满",
-        "url": "https://www.ithome.com/1/038/945.htm",
+        "title": "AI 逼近加密防线：比特币陷入史上最长下跌，过去 425 天已下跌 68%",
+        "url": "https://www.ithome.com/1/039/123.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-08T15:33:18.000Z",
-        "summary": "IT之家 12 月 8 日消息，据外媒 TechRadar 报道，AI 音乐创作平台 Suno 最近公开支持 YouTube 限制 AI 生成音乐参与 Premium 订阅收入分成， 引发大量用户不满 ， 部分用户甚至威胁停止使用 Suno 。 据IT之家此前报道 ，YouTube 本月通过官方博客宣布，完全由 AI 生成的音乐将无法获得 YouTube Premium 订阅收入分成，上传这些歌曲的用户也因此无法从中获利。 随后 Suno 首席产品官 Jack Brody …",
+        "publishedAt": "2026-12-09T05:26:11.000Z",
+        "summary": "IT之家 12 月 9 日消息，彭博社今天（12 月 9 日）发布博文，报道称比特币的处境仍在恶化。自 2025 年 10 月暴跌以来，比特币已连续下行超过 428 天， 创下历史上最长的下跌周期，过去 425 天累计跌幅约 68%。 美国国家安全局与多家大型科技公司上周三联合警告，包括比特币在内广泛使用的一种加密方法，因 AI 的最新进展而面临风险，并建议尽快过渡到新系统。这番表态直接动摇了市场对资产安全的信任。此后，比特币的跌幅已达约 20%。 Glassnode 在题…",
         "badge": "IT之家"
       },
       {
@@ -198,34 +198,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50807594",
+        "id": "hn-50771154",
         "category": "dev",
-        "title": "Security Update Regarding HashiCorp CI Systems",
-        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+        "title": "Chrome switched config signing from P-256 to hybrid post-quantum MLDSA and P-256",
+        "url": "https://twitter.com/paulmillr/status/2129049156719427881",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T12:57:15.000Z",
+        "publishedAt": "2026-12-05T07:26:42.000Z",
         "badge": "HN",
-        "signal": "714 分 · 308 评论"
+        "signal": "68 分 · 9 评论"
       },
       {
-        "id": "cn-toutiao-7716858061230460457",
+        "id": "cn-toutiao-7716033886627201060",
         "category": "cn",
-        "title": "珠海原市长被开除党籍：使用假身份证",
-        "url": "https://www.toutiao.com/trending/7716858061230460457/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716858061230460457%22%2C%22hot_board_impr_id%22%3A%22202612090428364D99F29127C4A2D36E0F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%8F%A0%E6%B5%B7%E5%8E%9F%E5%B8%82%E9%95%BF%E8%A2%AB%E5%BC%80%E9%99%A4%E5%85%9A%E7%B1%8D%EF%BC%9A%E4%BD%BF%E7%94%A8%E5%81%87%E8%BA%AB%E4%BB%BD%E8%AF%81%22%7D&rank=&style_id=40132&topic_id=7716858061230460457",
+        "title": "多部门介入调查顺丰货到付款乱象",
+        "url": "https://www.toutiao.com/trending/7716033886627201060/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716033886627201060%22%2C%22hot_board_impr_id%22%3A%2220261209134814E745332A9FA2E34C28EF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E9%83%A8%E9%97%A8%E4%BB%8B%E5%85%A5%E8%B0%83%E6%9F%A5%E9%A1%BA%E4%B8%B0%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%B9%B1%E8%B1%A1%22%7D&rank=&style_id=40132&topic_id=7716033886627201060",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "34,343,949 热度"
+        "signal": "42,402,267 热度"
       },
       {
-        "id": "github-advisory-ghsa-6x95-wq6m-qwpf",
+        "id": "github-advisory-ghsa-qmhq-mh7j-xr7c",
         "category": "security",
-        "title": "pygeoapi: SQL Injection in OGRProvider via unescaped attribute filter values and item identifiers",
-        "url": "https://github.com/advisories/GHSA-6x95-wq6m-qwpf",
+        "title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
+        "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T18:34:59.000Z",
-        "summary": "### Impact pygeoapi.provider.ogr.OGRProvider constructs `OGRLayer.SetAttributeFilter()` expressions by directly interpolating unescaped user input from OGC API - Features query parameters and item identifiers. For SQLite/GeoPackage and rel…",
-        "badge": "CVE-2026-77576",
-        "signal": "HIGH · CVSS 8.2"
+        "publishedAt": "2026-12-08T23:20:41.000Z",
+        "summary": "### Impact Users of `mongodb+srv://` are susceptible to a crafted SRV record (specifically its `target`) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate…",
+        "badge": "CVE-2026-126837",
+        "signal": "CRITICAL · CVSS 0.0"
       },
       {
         "id": "ai-hugging-face-21baa3a3dd6fd4ff",
@@ -237,24 +237,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1263171",
+        "id": "v2ex-1263317",
         "category": "dev",
-        "title": "造了 Gemini/chatgpt 网页版控制电脑的 mcp 桌面版轮子 怎么做社区冷启动 自信超过 github 的 9 成开源项目",
-        "url": "https://www.v2ex.com/t/1263171",
+        "title": "真的得给 AI 大人磕一个了，拯救了我的 3T 硬盘",
+        "url": "https://www.v2ex.com/t/1263317",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-08T13:14:45.000Z",
-        "summary": "解决之前很多人要用 Tailscale 或者 cf 的命令行的问题 点开始就能获取一个 可以让 agent 控制的 shell 和模拟键鼠 但是 x 发帖几乎没有流量怎么办 冷启动根本起不来 想要一些 star 和关注 但是不好做效果 github ssesweb/local-mcp 项目 支持中日英多语言 以及 mac 和 win，我很自信这个超过 github 的多数轮子 但真的不知道怎么推流 求大佬教我！！！",
+        "publishedAt": "2026-12-09T04:20:57.000Z",
+        "summary": "昨晚图方便，直接拿易驱线插上机械硬盘传一份小文档，结果直接嘎嘣了。 慌得一比。 用 TestDisk，DiskGenius 各种尝试都没有救回来。 早上灵机一动，打开 DSH 让大肥鱼帮我诊断一下，让它谨慎点给我一个修复方案。 然后把方案丢给 minimax 又审了一遍，确定没啥大问题了就让 DeepSeek 帮我修复。 只用了十几分钟就修好了，DeepSeek 顺带吐槽了我昨晚用其他软件瞎操作导致的风险。 AI 大人，太强了。",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-item-51da2d8005165f30",
+        "id": "cn-item-9ba3d457f53b0b54",
         "category": "cn",
-        "title": "婴幼儿服装国家标准升级 强化重金属等化学物质限量管控",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744986.shtml",
+        "title": "XXXXL月亮要来了 这份观测指南请收好",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-09/10745412.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-08T09:27:33.000Z",
-        "summary": "中新网12月8日电 据国家市场监督管理总局网站消息，近日，市场监管总局批准发布《机织婴幼儿服装》(GB/T 33271—2026)国家标准。该标准适用于36个月及以下婴幼儿，覆盖以纺织机织物为主要面料生产的服装，从绳带附件、化学物质、服用质量维度构建系统化技术规范，为婴幼儿健康成长保驾护航。",
+        "publishedAt": "2026-12-09T04:09:00.000Z",
+        "summary": "据国际流星组织(IMO)预报，北京时间12月14日22时左右，2026年双子座流星雨将迎来极大，每小时天顶最大流量约为150颗。这场每年如期而至的天象奇观值得期待。",
         "badge": "中新网要闻"
       },
       {
@@ -269,45 +269,45 @@
         "signal": "已遭利用 · 整改期限 2026-12-07"
       },
       {
-        "id": "ai-openai-4f74d0be62886077",
+        "id": "ai-openai-9d9823e93f22dcd6",
         "category": "ai",
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Millennium expands access to OpenAI models and expertise",
+        "url": "https://openai.com/index/millennium-expands-openai-access",
         "source": "OpenAI",
-        "publishedAt": "2026-12-05T09:00:00.000Z",
-        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "publishedAt": "2026-12-08T05:00:00.000Z",
+        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50810899",
+        "id": "hn-50813672",
         "category": "dev",
-        "title": "State of AI 2026 by OpenRouter",
-        "url": "https://openrouter.ai/state-of-ai/2026",
+        "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
+        "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T17:00:16.000Z",
+        "publishedAt": "2026-12-08T19:57:30.000Z",
         "badge": "HN",
-        "signal": "158 分 · 56 评论"
+        "signal": "283 分 · 103 评论"
       },
       {
-        "id": "cn-it-6ca1551f4d08a798",
+        "id": "cn-it-d949cfbe25bda992",
         "category": "cn",
-        "title": "400 吨变压器卡在桥梁承重：亚马逊 AI 数据中心建设被卡脖子，美国电力变压器平均交货周期约 128 周",
-        "url": "https://www.ithome.com/1/038/944.htm",
+        "title": "Omdia：2026 年第三季度全球可穿戴腕带设备出货量同比增长 2.9%，华为小米苹果前三",
+        "url": "https://www.ithome.com/1/039/122.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-08T15:32:09.000Z",
-        "summary": "北京时间 12 月 8 日消息，美国印第安纳州霍巴特一处亚马逊数据中心需要五台变压器，为配套变电站供电。但每趟运输的车辆和设备总重约 80 万磅，合 400 美制短吨、约 363 吨，是美国一辆合法卡车 8 万磅总重上限的十倍。州交通部门对沿途桥梁的承重能力提出疑虑，原定 11 月中旬开始的运输因此推迟。 变压器用于调整电压，让电网输送的电力适合数据中心及配套设施使用。据《芝加哥论坛报》报道，五台设备原计划从公用事业公司 NIPSCO 在瓦尔帕莱索的铁路支线卸下，分五批运往…",
+        "publishedAt": "2026-12-09T05:21:30.000Z",
+        "summary": "IT之家 12 月 9 日消息，Omdia 发文，据估算，2026 年第三季度，全球可穿戴腕带设备出货量 同比增长 2.9%，达到 5,620 万台 ，继第一季度同比持平、第二季度同比下降 2% 后恢复增长。 本次复苏伴随平均售价（ASP）创下历史新高：基础手环均价为 64 美元 （IT之家注：现汇率约合 427.8 元人民币） ，智能手表均价为 434 美元 （现汇率约合 2,901 元人民币） ，正向更高价值的设备倾斜。 三大主流品类均实现增长，其中基础手表占总出货量的…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-8w7m-q6hg-mfqm",
+        "id": "github-advisory-ghsa-77w5-j825-v4qm",
         "category": "security",
-        "title": "imgproxy source-address guard permits CGNAT addresses",
-        "url": "https://github.com/advisories/GHSA-8w7m-q6hg-mfqm",
+        "title": "MongoDB Node.js driver timeout can expose other users’ database replies",
+        "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T18:20:05.000Z",
-        "summary": "## Affected product imgproxy's HTTP/HTTPS source-image fetcher when `IMGPROXY_ALLOW_PRIVATE_SOURCE_ADDRESSES=false` and an untrusted party can select a source URL. ## Summary The source-address guard permits addresses in `100.64.0.0/10` be…",
-        "badge": "CVE-2026-115582",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-08T23:19:11.000Z",
+        "summary": "### Impact Applications that set `timeoutMS` (the experimental Client-Side Operation Timeout feature) are affected. If a write uses almost all of its `timeoutMS` budget on a slow link to the database, the driver throws `MongoOperationTimeo…",
+        "badge": "CVE-2026-119179",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-8865f1872d6a4d13",
@@ -320,24 +320,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1263155",
+        "id": "v2ex-1263296",
         "category": "dev",
-        "title": "Agent 跑自动测验，我被锁飞出自己电脑",
-        "url": "https://www.v2ex.com/t/1263155",
+        "title": "gemini pro 简单体验",
+        "url": "https://www.v2ex.com/t/1263296",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-08T11:41:26.000Z",
-        "summary": "正常使用电脑，回来突然发现人脸、PIN、密码全部无法解锁，以为电脑中毒或出现致命 bug。折腾许久进入后发现是 Playwright 有一些致命的逻辑，把我直接锁出了自己的账户，如果安全策略设严了甚至能导致永久无法登进电脑。下面是我事后和 agent 的排查与复盘记录。 这是一起非常典型的“后台自动化测试触发操作系统底层安全策略”的连环事故。下面为你完整复盘当时的时间线、你的真实经历、排查过程中的转折、底层原理，以及最终做了哪些修复与兜底。 一、事情的起因与你的真实经历（2…",
+        "publishedAt": "2026-12-09T03:22:54.000Z",
+        "summary": "前情提要 https://www.v2ex.com/t/1261595 汇报一下实际体验，昨天下午开了 gemini pro。 毫无疑问 gemini 的输出可读性高了很多。 5h 用量感觉很大，neo high 干了 32m，hydraogen high 干了 41m，5h 额度干了 80%，周额度干了 20%。相比 gpt plus，5h 额度大概能蹬 40m 的 sol 6.2 high，周额度大概会掉 15%以上。我最近是高强度重构项目用量比较大，如果是维护阶段估计…",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-toutiao-7716827027127205938",
+        "id": "cn-toutiao-7716691051138891795",
         "category": "cn",
-        "title": "我国部署服务业发展促就业行动",
-        "url": "https://www.toutiao.com/trending/7716827027127205938/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716827027127205938%22%2C%22hot_board_impr_id%22%3A%22202612090428364D99F29127C4A2D36E0F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%88%91%E5%9B%BD%E9%83%A8%E7%BD%B2%E6%9C%8D%E5%8A%A1%E4%B8%9A%E5%8F%91%E5%B1%95%E4%BF%83%E5%B0%B1%E4%B8%9A%E8%A1%8C%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7716827027127205938",
+        "title": "6个高频词解码2026中国经济",
+        "url": "https://www.toutiao.com/article/7716947066345374208",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "31,075,690 热度"
+        "signal": "38,367,157 热度"
       },
       {
         "id": "cisa-kev-cve-2026-87887",
@@ -360,65 +360,65 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50813095",
+        "id": "hn-50809071",
         "category": "dev",
-        "title": "Vega",
-        "url": "https://www.nianticspatial.com/blog/vega",
+        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T19:19:10.000Z",
+        "publishedAt": "2026-12-08T14:48:53.000Z",
         "badge": "HN",
-        "signal": "54 分 · 10 评论"
+        "signal": "778 分 · 534 评论"
       },
       {
-        "id": "cn-item-ea1ca1ae18a9131a",
+        "id": "cn-item-b2ea41bc5b52eb77",
         "category": "cn",
-        "title": "最高检挂牌督办福建宁德吉坑隧道火灾事故案",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-08/10744976.shtml",
+        "title": "趋同交易有了基准 惩治内幕交易与“老鼠仓”新规拟出台",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-09/10745394.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-08T09:03:16.000Z",
-        "summary": "中新网12月8日电 据最高人民检察院微博消息，为依法从严惩治危害生产安全刑事犯罪，保护人民群众生命财产安全，最高人民检察院决定对福建宁德吉坑隧道火灾事故案予以挂牌督办。",
+        "publishedAt": "2026-12-09T03:27:02.000Z",
+        "summary": "将违法认定标准、处罚裁量尺度逐一细化成文",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-3xcw-6mj4-4c25",
+        "id": "github-advisory-ghsa-783c-g97w-mq7q",
         "category": "security",
-        "title": "d9: Directus' Authenticated Users Can Extract Concealed Fields via Aggregate Queries",
-        "url": "https://github.com/advisories/GHSA-3xcw-6mj4-4c25",
+        "title": "d9 webhook flow error responses can expose sensitive data",
+        "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T18:09:00.000Z",
-        "summary": "> Port of upstream GHSA-38hg-ww64-rrwc (CVE-2026-35442). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #425, released in `@wbce-d9/api` 12.6.1, `@wbce-d9/directus9` 12.0.21. ### Summary Aggregate functions (`min`, `max`) …",
-        "badge": "GHSA-3XCW-6MJ4-4C25",
-        "signal": "HIGH · CVSS 8.1"
+        "publishedAt": "2026-12-08T23:16:34.000Z",
+        "summary": "> Port of upstream GHSA-fm3h-p9wm-h74h (CVE-2025-30353). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #400, released in `@wbce-d9/api` 12.5.11. ### Describe the Bug In Directus, when a **Flow** with the \"_Webhook_\" trigg…",
+        "badge": "GHSA-783C-G97W-MQ7Q",
+        "signal": "HIGH · CVSS 8.6"
       },
       {
-        "id": "ai-openai-7dd96501f27b5a89",
+        "id": "ai-openai-4f74d0be62886077",
         "category": "ai",
-        "title": "Expanding AI access for California’s public servants",
-        "url": "https://openai.com/index/expanding-ai-access-california-government",
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
         "source": "OpenAI",
-        "publishedAt": "2026-12-04T16:00:00.000Z",
-        "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+        "publishedAt": "2026-12-05T09:00:00.000Z",
+        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1263151",
+        "id": "v2ex-1263277",
         "category": "dev",
-        "title": "新鲜的 HappyWan 第一批社区评分出来了",
-        "url": "https://www.v2ex.com/t/1263151",
+        "title": "[求助] 哪些大厂可以用 opus 5.5 并且实惠点 被封号已经老实了",
+        "url": "https://www.v2ex.com/t/1263277",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-08T11:17:55.000Z",
-        "summary": "目测视频生成领域已经干到第一了， https://highworth.ai/zh/models/happywan",
+        "publishedAt": "2026-12-09T02:47:03.000Z",
+        "summary": "github copilot 有点想开了 记得最早的时候就是用的这个 grok build （原 cursor） 我记得也有额度 但是很少 同样订阅的情况下好像 copilot 更顶一点",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-it-fdd1000885ca6ace",
+        "id": "cn-it-9776a60c37180792",
         "category": "cn",
-        "title": "雷克沙 BLUE SE 存储卡发售：读速 100MB/s，32GB 售价 49 元",
-        "url": "https://www.ithome.com/1/038/943.htm",
+        "title": "Pulsar eS FPS-IEM 游戏耳机预售：具备 FPS 专属调音，619 元",
+        "url": "https://www.ithome.com/1/039/120.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-08T15:27:22.000Z",
-        "summary": "IT之家 12 月 8 日消息，雷克沙 BLUE SE 存储卡（MicroSD）现已在京东开售，提供多个版本可选： 32GB：49 元，学生 47 元 64GB：69 元，学生 66 元 128GB：99 元，学生 96 元 京东 雷克沙（Lexar）32GB TF（MicroSD）存储卡 V10 A1 读 100MB/s 监控录像平板内存卡 录制高清视频 一卡多用 (蓝卡 SE) 49 元 直达链接 该产品符合 V10 视频速度等级标准，读取速度最高可达 100MB/s，…",
+        "publishedAt": "2026-12-09T05:12:31.000Z",
+        "summary": "IT之家 12 月 9 日消息，韩国外设品牌 Pulsar（派世）今日启动了其首款音频设备 eS FPS-IEM 游戏耳机的预售。其采用入耳式设计，支持 3.5mm 有线连接，具备 FPS 专属调音， 价格为 619 元 。 IT之家了解到，eS FPS-IEM 搭载定制平衡电枢（动铁）单元 ，灵敏度 123±3 dB，阻抗 4Ω±50%，失真度≤3%，额定功率 2mW。 其质量仅 11.5g，结合密闭声学腔体与贴合耳道的佩戴设计；除标准的均衡模式外还提供了 FPS 竞技模…",
         "badge": "IT之家"
       },
       {
@@ -443,34 +443,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50811663",
+        "id": "hn-50813095",
         "category": "dev",
-        "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-        "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+        "title": "Vega",
+        "url": "https://www.nianticspatial.com/blog/vega",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T17:50:55.000Z",
+        "publishedAt": "2026-12-08T19:19:10.000Z",
         "badge": "HN",
-        "signal": "81 分 · 48 评论"
+        "signal": "354 分 · 87 评论"
       },
       {
-        "id": "cn-toutiao-7716925317969022502",
+        "id": "cn-toutiao-7716429376610484260",
         "category": "cn",
-        "title": "纽约又有2名亚裔遇袭",
-        "url": "https://www.toutiao.com/trending/7716925317969022502/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716925317969022502%22%2C%22hot_board_impr_id%22%3A%22202612090428364D99F29127C4A2D36E0F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E5%8F%88%E6%9C%892%E5%90%8D%E4%BA%9A%E8%A3%94%E9%81%87%E8%A2%AD%22%7D&rank=&style_id=40132&topic_id=7716925317969022502",
+        "title": "中国航展秒变演唱会现场",
+        "url": "https://www.toutiao.com/trending/7716429376610484260/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227716429376610484260%22%2C%22hot_board_impr_id%22%3A%2220261209134814E745332A9FA2E34C28EF%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E5%9B%BD%E8%88%AA%E5%B1%95%E7%A7%92%E5%8F%98%E6%BC%94%E5%94%B1%E4%BC%9A%E7%8E%B0%E5%9C%BA%22%7D&rank=&style_id=40132&topic_id=7716429376610484260",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "28,118,447 热度"
+        "signal": "34,716,040 热度"
       },
       {
-        "id": "github-advisory-ghsa-7fcv-4hr6-54fw",
+        "id": "github-advisory-ghsa-68x5-h4fj-7x4j",
         "category": "security",
-        "title": "Mobile Next: HTTP server mode is reachable from the network without authentication",
-        "url": "https://github.com/advisories/GHSA-7fcv-4hr6-54fw",
+        "title": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
+        "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T16:32:18.000Z",
-        "summary": "## Summary When mobile-mcp was started in SSE mode (`--port`), the Express server bound to all network interfaces (0.0.0.0) with no authentication or access controls. Any machine on the same network could connect and invoke every MCP tool,…",
-        "badge": "CVE-2026-108391",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-08T21:19:35.000Z",
+        "summary": "### Impact An unauthenticated attacker could leak a store's PayPal OAuth 2.0 access token and use the server as an SSRF proxy. The refund webhook endpoint (`POST /paypal-webhook/api/`, route `sylius_paypal_webhook_refund_order`) did not ve…",
+        "badge": "CVE-2026-97388",
+        "signal": "HIGH · CVSS 8.2"
       },
       {
         "id": "ai-hugging-face-4d233fcb8e8623e4",
@@ -482,15 +482,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1263124",
+        "id": "v2ex-1263255",
         "category": "dev",
-        "title": "ai 加持下众生平等",
-        "url": "https://www.v2ex.com/t/1263124",
+        "title": "antigravity 不干活了，弹了一个验证，我该怎么办啊",
+        "url": "https://www.v2ex.com/t/1263255",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-08T09:43:07.000Z",
-        "summary": "以前不会的技术，实现不了的功能，现在都能实现了。只要舍得 TOKEN，感觉众生平台。简直就是程序员的真理啊。有没有同感？",
+        "publishedAt": "2026-12-09T02:13:43.000Z",
+        "summary": "是被制裁了吗？",
         "badge": "程序员",
-        "signal": "41 回复"
+        "signal": "7 回复"
       }
     ]
   },
@@ -507,8 +507,8 @@
         "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
-        "stars": 62173,
-        "starsToday": 400
+        "stars": 62377,
+        "starsToday": 398
       },
       {
         "id": "github-d5be2e29a471edb8",
@@ -517,8 +517,8 @@
         "url": "https://github.com/helm/helm",
         "description": "The Kubernetes Package Manager",
         "language": "Go",
-        "stars": 30698,
-        "starsToday": 60
+        "stars": 30775,
+        "starsToday": 23
       },
       {
         "id": "github-8744e4a1dbb8d993",
@@ -527,8 +527,8 @@
         "url": "https://github.com/RinDig/icm-architect",
         "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
         "language": "Python",
-        "stars": 9912,
-        "starsToday": 1704
+        "stars": 10190,
+        "starsToday": 1709
       },
       {
         "id": "github-757bb2aa982fbfd2",
@@ -537,8 +537,8 @@
         "url": "https://github.com/ruvnet/ruflo",
         "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
         "language": "TypeScript",
-        "stars": 83341,
-        "starsToday": 222
+        "stars": 83496,
+        "starsToday": 129
       },
       {
         "id": "github-5fef8a8289d56d7b",
@@ -547,8 +547,8 @@
         "url": "https://github.com/prettier/prettier",
         "description": "Prettier is an opinionated code formatter.",
         "language": "JavaScript",
-        "stars": 52624,
-        "starsToday": 17
+        "stars": 52747,
+        "starsToday": 19
       },
       {
         "id": "github-b6996c4cb6bbbb3d",
@@ -557,8 +557,8 @@
         "url": "https://github.com/fluxcd/flux2",
         "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
         "language": "Go",
-        "stars": 8660,
-        "starsToday": 58
+        "stars": 8744,
+        "starsToday": 13
       },
       {
         "id": "github-2fe557721be7835e",
@@ -567,7 +567,7 @@
         "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
         "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
         "language": "Python",
-        "stars": 82329,
+        "stars": 82540,
         "starsToday": 219
       },
       {
@@ -577,8 +577,8 @@
         "url": "https://github.com/thesysdev/openui",
         "description": "The Open Standard for Generative UI",
         "language": "TypeScript",
-        "stars": 21420,
-        "starsToday": 1182
+        "stars": 21722,
+        "starsToday": 1187
       },
       {
         "id": "github-15d28e2042b09184",
@@ -587,8 +587,8 @@
         "url": "https://github.com/elastic/elasticsearch",
         "description": "Free and Open Source, Distributed, RESTful Search Engine",
         "language": "Java",
-        "stars": 79067,
-        "starsToday": 71
+        "stars": 79136,
+        "starsToday": 18
       },
       {
         "id": "github-107c59ea99edb84c",
@@ -597,10 +597,10 @@
         "url": "https://github.com/nodejs/node",
         "description": "Node.js JavaScript runtime ✨🐢🚀✨",
         "language": "JavaScript",
-        "stars": 123722,
-        "starsToday": 79
+        "stars": 123767,
+        "starsToday": 45
       }
     ],
-    "updatedAt": "2026-12-08T20:28:36.501Z"
+    "updatedAt": "2026-12-09T05:48:15.122Z"
   }
 }
