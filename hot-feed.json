@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-09T14:49:30.842Z",
+  "generatedAt": "2026-12-09T21:01:31.486Z",
   "intelligence": {
-    "updatedAt": "2026-12-09T14:49:30.842Z",
+    "updatedAt": "2026-12-09T21:01:31.486Z",
     "items": [
       {
         "id": "cn-item-68c4a898fb843e53",
@@ -26,45 +26,45 @@
         "signal": "已遭利用 · 整改期限 2026-12-10"
       },
       {
-        "id": "ai-openai-ed1489c8631c87b3",
+        "id": "ai-openai-9aaa3714ce73d712",
         "category": "ai",
-        "title": "Scaling a coordinated response to critical vulnerabilities",
-        "url": "https://openai.com/index/vulnerability-response-with-ai",
+        "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+        "url": "https://openai.com/index/violence-interventions-in-chatgpt",
         "source": "OpenAI",
-        "publishedAt": "2026-12-08T18:00:00.000Z",
-        "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+        "publishedAt": "2026-12-09T18:00:00.000Z",
+        "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50818064",
+        "id": "hn-50826306",
         "category": "dev",
-        "title": "Anneal – Formal verification for Rust programs in Lean 4",
-        "url": "https://github.com/google/anneal",
+        "title": "The internet needs new locks. Don't let NSA pick them",
+        "url": "https://soghoian.net/blog/internet-needs-new-locks/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-09T03:30:24.000Z",
+        "publishedAt": "2026-12-09T18:16:47.000Z",
         "badge": "HN",
-        "signal": "543 分 · 156 评论"
+        "signal": "339 分 · 95 评论"
       },
       {
-        "id": "cn-it-1d982a9216913bd9",
+        "id": "cn-it-b6860ffdee240865",
         "category": "cn",
-        "title": "Nothing Phone (3) 手机新增隔空投送支持，可与苹果 iPhone 等设备互传文件",
-        "url": "https://www.ithome.com/1/039/536.htm",
+        "title": "华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试，有望近期再推“136”版本更新",
+        "url": "https://www.ithome.com/1/039/550.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-09T14:48:22.000Z",
-        "summary": "IT之家 12 月 9 日消息，Nothing 近日在官方社区确认，Nothing Phone (3) 手机现已获得隔空投送互联功能，软件更新计划从今天（12 月 9 日）开始陆续推送。 IT之家了解到，Nothing Phone (3) 如今可以和苹果 iPhone、iPad 和 Mac 双向传输文件，无需任何第三方应用程序。只要接收文件的苹果设备将隔空投送权限设置为“所有人，10 分钟”，用户就可以直接通过安卓系统的 Quick Share 分享照片、视频和其他文件。 …",
+        "publishedAt": "2026-12-09T15:59:09.000Z",
+        "summary": "IT之家 12 月 9 日消息，开源鸿蒙官网显示，华为 Mate 90 系列手机通过 OpenHarmony 7.0 Release 兼容性测试。 相关页面显示，此次通过认证的华为 Mate 90 / 90 Pro / 90 Pro Max 典藏版 / 90 RS 手机的软件版本号为“7.0.0.136”， 暗示系列机型下次更新将推送“136”版本 。 据IT之家此前报道， 华为 Mate 90 系列手机已开启鸿蒙 HarmonyOS 7.0.0.130 SP10 版本升级…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-vwcw-r26r-22cc",
+        "id": "github-advisory-ghsa-45f2-5q3r-xgg6",
         "category": "security",
-        "title": "Delegated django CMS administrators can take over superuser accounts",
-        "url": "https://github.com/advisories/GHSA-vwcw-r26r-22cc",
+        "title": "ZITADEL: Unauthenticated account takeover via passkey enrollment on Login V1 and Login V2",
+        "url": "https://github.com/advisories/GHSA-45f2-5q3r-xgg6",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-09T00:46:30.000Z",
-        "summary": "## Summary When the CMS permission system is enabled (`CMS_PERMISSION = True`), a staff user who has been delegated user management rights can change the password of a **superuser** account through the \"Users (page)\" admin, and then log in…",
-        "badge": "GHSA-VWCW-R26R-22CC",
-        "signal": "HIGH · CVSS 7.2"
+        "publishedAt": "2026-12-09T19:50:49.000Z",
+        "summary": "### Summary ZITADEL’s hosted login UIs allowed an unauthenticated attacker who knows only a victim’s login name to register an attacker-controlled passkey (or other authenticator) on the victim’s account, then complete login as that user. …",
+        "badge": "CVE-2026-110796",
+        "signal": "CRITICAL · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-bc6025967d0f52e6",
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1263454",
+        "id": "v2ex-1263460",
         "category": "dev",
-        "title": "GLM Coding Plan V2 杭州补贴半价升级 Max？",
-        "url": "https://www.v2ex.com/t/1263454",
+        "title": "警告：请不要安装 Win11 的安全更新 KB5135566",
+        "url": "https://www.v2ex.com/t/1263460",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-09T14:42:44.000Z",
-        "summary": "GLM Coding Plan V2 现在是 Pro ，有没有必要升级 Max，主要是补贴马上结束了，有没有需要账号的？ 出个价格也可以卖。 Max 只需要半价，官网原价是 7 折，半价大概 4.9-5.1 折的样子 佬们说说看法？ 虽然知道 GLM 并不怎么好，有点耍猴，但如果和国内模型比的话，还算凑合。",
+        "publishedAt": "2026-12-09T15:27:49.000Z",
+        "summary": "我大概在 21 点多点点时候装了这个补丁，重启登录进去后桌面灰屏、卡死。 具体症状：登录转圈时间长，然后进到灰屏桌面没有图标什么都没，最开始还能用快捷键打开任务管理器，但很快就会未响应； 趁还能操作的时候试着重启 explorer.exe，进程能结束，但点“运行新任务”完全无效，判断运行功能已经没了，紧接着任务管理器未响应，强制关掉后快捷键失效。 开机自启的 Clash 虽然能弹出窗口，但过几秒也会跟着未响应。 强制重启了 3 次都是一样，推断不是偶发情况。能进入桌面打开任…",
         "badge": "程序员",
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7717299498141322778",
+        "id": "cn-toutiao-7717268189817684531",
         "category": "cn",
-        "title": "纽约被捅77刀女工儿子不相信妈妈去世",
-        "url": "https://www.toutiao.com/trending/7717299498141322778/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717299498141322778%22%2C%22hot_board_impr_id%22%3A%22202612092249308AFFD793CE216947C344%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BA%BD%E7%BA%A6%E8%A2%AB%E6%8D%8577%E5%88%80%E5%A5%B3%E5%B7%A5%E5%84%BF%E5%AD%90%E4%B8%8D%E7%9B%B8%E4%BF%A1%E5%A6%88%E5%A6%88%E5%8E%BB%E4%B8%96%22%7D&rank=&style_id=40132&topic_id=7717299498141322778",
+        "title": "评论员：中国已拿回钓鱼岛实际控制权",
+        "url": "https://www.toutiao.com/trending/7717268189817684531/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717268189817684531%22%2C%22hot_board_impr_id%22%3A%2220261210050131DE41AFC5298E2DA089C6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%84%E8%AE%BA%E5%91%98%EF%BC%9A%E4%B8%AD%E5%9B%BD%E5%B7%B2%E6%8B%BF%E5%9B%9E%E9%92%93%E9%B1%BC%E5%B2%9B%E5%AE%9E%E9%99%85%E6%8E%A7%E5%88%B6%E6%9D%83%22%7D&rank=&style_id=40132&topic_id=7717268189817684531",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "34,548,370 热度"
+        "signal": "38,502,216 热度"
       },
       {
         "id": "cisa-kev-cve-2026-139934",
@@ -107,23 +107,23 @@
         "signal": "已遭利用 · 整改期限 2026-12-07"
       },
       {
-        "id": "ai-hugging-face-39b148bd8d8c4167",
+        "id": "ai-hugging-face-28093f77227eb7cb",
         "category": "ai",
-        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
-        "url": "https://huggingface.co/blog/recall-eval",
+        "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+        "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-09T00:00:00.000Z",
+        "publishedAt": "2026-12-09T19:14:53.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50818663",
+        "id": "hn-50825254",
         "category": "dev",
-        "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
-        "url": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+        "title": "HashiCorp has identified unauthorized access to HCP Terraform",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844",
         "source": "Hacker News",
-        "publishedAt": "2026-12-09T05:08:06.000Z",
+        "publishedAt": "2026-12-09T17:01:47.000Z",
         "badge": "HN",
-        "signal": "293 分 · 135 评论"
+        "signal": "228 分 · 60 评论"
       },
       {
         "id": "cn-item-842fb56f3cb0ddd2",
@@ -136,45 +136,45 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-79vf-xh44-8cpm",
+        "id": "github-advisory-ghsa-738m-7888-jfv8",
         "category": "security",
-        "title": "django CMS allows staff users to disclose restricted plugin content via an unscoped parent lookup",
-        "url": "https://github.com/advisories/GHSA-79vf-xh44-8cpm",
+        "title": "ZITADEL: Unauthenticated Account Pre-Hijacking via Forged External Identity Provider Callback in Login V1",
+        "url": "https://github.com/advisories/GHSA-738m-7888-jfv8",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-09T00:34:22.000Z",
-        "summary": "### Summary A staff user with permission to edit a single placeholder can read the rendered content of any plugin in the installation, including plugins on pages and in clipboards they have no permission for. The same request also creates …",
-        "badge": "GHSA-79VF-XH44-8CPM",
-        "signal": "HIGH · CVSS 7.1"
+        "publishedAt": "2026-12-09T19:50:36.000Z",
+        "summary": "### Summary ZITADEL’s hosted **Login V1** UI allowed an unauthenticated attacker to create a user account bound to an arbitrary external identity provider (IdP) identity without completing authentication at that IdP. By submitting forged i…",
+        "badge": "CVE-2026-110801",
+        "signal": "CRITICAL · CVSS 9.1"
       },
       {
-        "id": "ai-openai-6e720a665ec56d08",
+        "id": "ai-openai-8e6b1c07d0ac437b",
         "category": "ai",
-        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+        "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+        "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
         "source": "OpenAI",
-        "publishedAt": "2026-12-08T08:00:00.000Z",
-        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+        "publishedAt": "2026-12-09T16:00:00.000Z",
+        "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1263453",
+        "id": "v2ex-1263456",
         "category": "dev",
-        "title": "AI 写完的代码你会给它加注释吗？加了注释对 AI 有影响吗？",
-        "url": "https://www.v2ex.com/t/1263453",
+        "title": "今天的反重力咋回事？一直这样！当前会话未挂载本地文件系统读写与终端执行工具",
+        "url": "https://www.v2ex.com/t/1263456",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-09T14:38:29.000Z",
-        "summary": "就是现在我们都知道 AI 是会写很多的代码。但是写很多代码之后，我们有时候就是作为一个程序员，他可能会更加的关注这个代码的实现逻辑是什么样的，然后最近在写代码的时候，其实功能都有了，但是我就是想去看一下它到底怎么去实现这个功能的，然后我发现我必须要去加代码才能去帮助我辅助我去理解这个东西，就是好奇大家在用 AI web coding。的时候会去。呃，加代码吧，然后如果说加了代码的话，对这个 AI 后面写代码会有影响吗？比如说可能加一些自己理解错误的代码，然后 AI 可能就顺…",
+        "publishedAt": "2026-12-09T14:59:32.000Z",
+        "summary": "今天的反重力咋回事？一直这样！！ 当前会话未挂载本地文件系统读写与终端执行工具，因此我无法直接读取剩余后端源码、修改 /Users/xxx/Documents/ByteCode/code/xxx 中的代码或执行 mvn test / mvn package。基于 message.txt 中已检索到的仓库代码，以下整理了可直接落地的实现映射与关键缺口，供你在具备本地文件/终端权限的会话中继续执行。",
         "badge": "程序员",
         "signal": "0 回复"
       },
       {
-        "id": "cn-it-c86347bd4de51423",
+        "id": "cn-it-5a88ed033c277ac7",
         "category": "cn",
-        "title": "罗福莉公开 MiMiMo 技术：7000 亿参数模型仅增加 0.74% 参数量，小米 MiMo-V3 开源前还有更多基础研究成果发布",
-        "url": "https://www.ithome.com/1/039/535.htm",
+        "title": "Unity 中国与吉利汽车共建联合研究中心，探索 AI 座舱千人千面生成式 UI",
+        "url": "https://www.ithome.com/1/039/549.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-09T14:45:45.000Z",
-        "summary": "IT之家 12 月 9 日消息，小米 MiMo 大模型负责人罗福莉今日发文，介绍了即将应用于 MiMo-V3 的全新 MiMiMo 技术。 该技术基于 HySparse2 架构，通过循环执行部分模型层，并让两次执行共享部分参数，在增加计算深度的同时控制参数规模。 罗福莉还表示，在 MiMo-V3 开源发布之前，小米团队还将公布更多基础研究成果。IT之家后续将保持关注。 根据小米团队于当地时间 12 月 8 日发布在 arXiv 上的论文《Scaling Looped Lan…",
+        "publishedAt": "2026-12-09T15:53:20.000Z",
+        "summary": "IT之家 12 月 9 日消息，Unity 中国与吉利汽车研究院（宁波）有限公司共建的“ 吉利汽车 | Unity 中国联合研究中心 ”于 12 月 4 日在上海正式签约成立。 研究中心聚焦下一代人机交互范式与空间智能体领域，开展前瞻研究、关键技术攻关与工程验证，设三大合作方向： AI 座舱交互新范式 ：面向 AI 原生座舱（AIOS）演进趋势，围绕“人找服务”到“服务找人”的零层级交互变革，共建空间智能体架构、智能体记忆驱动的千人千面生成式 UI、超级 Launcher …",
         "badge": "IT之家"
       },
       {
@@ -198,54 +198,54 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50810966",
+        "id": "hn-50823377",
         "category": "dev",
-        "title": "Nano Banana 3",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+        "title": "Theta – A foundation model trained on neural network weights directly",
+        "url": "https://weightspacelabs.ai/theta/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T17:03:55.000Z",
+        "publishedAt": "2026-12-09T14:59:58.000Z",
         "badge": "HN",
-        "signal": "1179 分 · 542 评论"
+        "signal": "400 分 · 146 评论"
       },
       {
-        "id": "cn-toutiao-7717241906559991851",
+        "id": "cn-toutiao-7717225967739011110",
         "category": "cn",
-        "title": "中纪委连打三“虎”",
-        "url": "https://www.toutiao.com/trending/7717241906559991851/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717241906559991851%22%2C%22hot_board_impr_id%22%3A%22202612092249308AFFD793CE216947C344%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%89%E2%80%9C%E8%99%8E%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7717241906559991851",
+        "title": "“22亿巨贪”杨有林被执行死刑",
+        "url": "https://www.toutiao.com/trending/7717225967739011110/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717225967739011110%22%2C%22hot_board_impr_id%22%3A%2220261210050131DE41AFC5298E2DA089C6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%22%7D&rank=&style_id=40132&topic_id=7717225967739011110",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "31,260,658 热度"
+        "signal": "34,838,246 热度"
       },
       {
-        "id": "github-advisory-ghsa-qmhq-mh7j-xr7c",
+        "id": "github-advisory-ghsa-r2vf-x7cg-3g52",
         "category": "security",
-        "title": "MongoDB Node.js driver SRV validation can redirect database traffic outside the expected domain",
-        "url": "https://github.com/advisories/GHSA-qmhq-mh7j-xr7c",
+        "title": "Enclave: Protection Mechanism Failure in @enclave-vm/core",
+        "url": "https://github.com/advisories/GHSA-r2vf-x7cg-3g52",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T23:20:41.000Z",
-        "summary": "### Impact Users of `mongodb+srv://` are susceptible to a crafted SRV record (specifically its `target`) that would redirect their traffic through an attacker-controlled host. TLS does not mitigate this: the driver verifies the certificate…",
-        "badge": "CVE-2026-126837",
+        "publishedAt": "2026-12-09T19:38:10.000Z",
+        "summary": "### Summary Two weaknesses in the code: 1. Object property access is not sanitized properly (see `c` and `F` variable declarations) 2. Proxy access is limited by depth of 10, which can be bypassed by accessing Function.prototype.bind many …",
+        "badge": "CVE-2026-103934",
         "signal": "CRITICAL · CVSS 0.0"
       },
       {
-        "id": "ai-hugging-face-4816f202c85eefc0",
+        "id": "ai-hugging-face-43db9794c5546acd",
         "category": "ai",
-        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-        "url": "https://huggingface.co/blog/allenai/specter3",
+        "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+        "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-08T20:06:21.000Z",
+        "publishedAt": "2026-12-09T17:04:49.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1263444",
+        "id": "v2ex-1263454",
         "category": "dev",
-        "title": "反重力也二验了",
-        "url": "https://www.v2ex.com/t/1263444",
+        "title": "GLM Coding Plan V2 杭州补贴半价升级 Max？",
+        "url": "https://www.v2ex.com/t/1263454",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-09T13:11:32.000Z",
-        "summary": "大家都是怎么解决的",
+        "publishedAt": "2026-12-09T14:42:44.000Z",
+        "summary": "GLM Coding Plan V2 现在是 Pro ，有没有必要升级 Max，主要是补贴马上结束了，有没有需要账号的？ 出个价格也可以卖。 Max 只需要半价，官网原价是 7 折，半价大概 4.9-5.1 折的样子 佬们说说看法？ 虽然知道 GLM 并不怎么好，有点耍猴，但如果和国内模型比的话，还算凑合。",
         "badge": "程序员",
-        "signal": "6 回复"
+        "signal": "0 回复"
       },
       {
         "id": "cn-item-69d02c860ca54376",
@@ -269,45 +269,45 @@
         "signal": "已遭利用 · 整改期限 2026-12-07"
       },
       {
-        "id": "ai-openai-9d9823e93f22dcd6",
+        "id": "ai-openai-ed1489c8631c87b3",
         "category": "ai",
-        "title": "Millennium expands access to OpenAI models and expertise",
-        "url": "https://openai.com/index/millennium-expands-openai-access",
+        "title": "Scaling a coordinated response to critical vulnerabilities",
+        "url": "https://openai.com/index/vulnerability-response-with-ai",
         "source": "OpenAI",
-        "publishedAt": "2026-12-08T05:00:00.000Z",
-        "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+        "publishedAt": "2026-12-08T18:00:00.000Z",
+        "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50780575",
+        "id": "hn-50826406",
         "category": "dev",
-        "title": "The 10 Levels of Shader Math",
-        "url": "https://fragcoord.xyz/t/tf1bv2g5",
+        "title": "Proofs for Free",
+        "url": "https://elm-lang.org/news/proofs-for-free",
         "source": "Hacker News",
-        "publishedAt": "2026-12-06T03:20:29.000Z",
+        "publishedAt": "2026-12-09T18:22:51.000Z",
         "badge": "HN",
-        "signal": "192 分 · 40 评论"
+        "signal": "92 分 · 24 评论"
       },
       {
-        "id": "cn-it-1f402a55c348c33d",
+        "id": "cn-it-c57967ab16b0966f",
         "category": "cn",
-        "title": "派拉蒙真人游改电影《刺猬索尼克 4》首曝正式预告，北美 2027 年 3 月 19 日上映",
-        "url": "https://www.ithome.com/1/039/534.htm",
+        "title": "华为智选车产品总监彭磊宣布享界 G9 冲进 50 万级 SUV 销量前三，将推“开门红”版本升级",
+        "url": "https://www.ithome.com/1/039/548.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-09T14:33:38.000Z",
-        "summary": "IT之家 12 月 9 日消息，派拉蒙真人游改电影《刺猬索尼克 4》今日首曝正式预告。 艾咪高能空降 索尼克 VS 机械索尼克 蛋头博士这一次又有什么阴谋 索尼克宇宙的跨时空之战，即将打响 作为派拉蒙影业游戏改编真人电影系列的第四部， 《刺猬索尼克 4》已定档 2027 年 3 月 19 日在北美上映 ，由杰夫 · 福勒继续执导，金 · 凯瑞等原班卡司回归，并加入全新角色阵容。该系列前三部作品累计票房已突破 12.173 亿美元 （IT之家注：现汇率约合 81.38 亿元人…",
+        "publishedAt": "2026-12-09T15:52:09.000Z",
+        "summary": "IT之家 12 月 9 日消息，华为智选车产品总监（享界系列）彭磊今日发文宣布， 享界 G9 成为 50 万以上不分能源形式 SUV 的 TOP3 。 彭磊分享的销量数据显示，在该销量榜中，问界 M9 以 8548 台位列第一、蔚来 ES9 则以 6406 台位居第二。 鸿蒙智行享界 G9 位列第三，销量为 6084 台 。 IT之家注意到， 彭磊还预告享界 G9 将推出“开门红”版本 （根据过往推送经验来看，预计会在新年前后发布）。另外， 他透露该车 12 月第一周交付了…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-77w5-j825-v4qm",
+        "id": "github-advisory-ghsa-gr6h-4wpf-xp52",
         "category": "security",
-        "title": "MongoDB Node.js driver timeout can expose other users’ database replies",
-        "url": "https://github.com/advisories/GHSA-77w5-j825-v4qm",
+        "title": "Apollo Router: Stack overflow (DoS) in query planner via duplicate `@defer` labels",
+        "url": "https://github.com/advisories/GHSA-gr6h-4wpf-xp52",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T23:19:11.000Z",
-        "summary": "### Impact Applications that set `timeoutMS` (the experimental Client-Side Operation Timeout feature) are affected. If a write uses almost all of its `timeoutMS` budget on a slow link to the database, the driver throws `MongoOperationTimeo…",
-        "badge": "CVE-2026-119179",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-09T19:37:09.000Z",
+        "summary": "### Impact This is a denial-of-service vulnerability. It does not permit unauthorized access to data, does not allow modification of data, and does not permit code execution. When an operation contains two nested `@defer` inline fragments …",
+        "badge": "CVE-2026-102287",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-google-deepmind-8865f1872d6a4d13",
@@ -320,15 +320,15 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1263430",
+        "id": "v2ex-1263453",
         "category": "dev",
-        "title": "Google Colab AI Pro 套餐如何分配到 G4/A100 GPU?",
-        "url": "https://www.v2ex.com/t/1263430",
+        "title": "AI 写完的代码你会给它加注释吗？加了注释对 AI 有影响吗？",
+        "url": "https://www.v2ex.com/t/1263453",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-09T11:13:55.000Z",
-        "summary": "开了 Google AI pro 套餐，每月有大概 200 计算点数。理论上 A100 大概能用 30-40 小时左右。 最近跑任务，总是分配不到 G4/A100 GPU。账号是澳大利亚账号。 请问大佬们一般有哪些办法？",
+        "publishedAt": "2026-12-09T14:38:29.000Z",
+        "summary": "就是现在我们都知道 AI 是会写很多的代码。但是写很多代码之后，我们有时候就是作为一个程序员，他可能会更加的关注这个代码的实现逻辑是什么样的，然后最近在写代码的时候，其实功能都有了，但是我就是想去看一下它到底怎么去实现这个功能的，然后我发现我必须要去加代码才能去帮助我辅助我去理解这个东西，就是好奇大家在用 AI web coding。的时候会去。呃，加代码吧，然后如果说加了代码的话，对这个 AI 后面写代码会有影响吗？比如说可能加一些自己理解错误的代码，然后 AI 可能就顺…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "6 回复"
       },
       {
         "id": "cn-toutiao-7717234013974511642",
@@ -337,7 +337,7 @@
         "url": "https://www.toutiao.com/article/7717234185823453706",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "28,285,813 热度"
+        "signal": "31,522,948 热度"
       },
       {
         "id": "cisa-kev-cve-2026-87887",
@@ -351,23 +351,23 @@
         "signal": "已遭利用 · 整改期限 2026-12-17"
       },
       {
-        "id": "ai-hugging-face-21baa3a3dd6fd4ff",
+        "id": "ai-hugging-face-39b148bd8d8c4167",
         "category": "ai",
-        "title": "Post-quantum SSH on the Hub",
-        "url": "https://huggingface.co/blog/ssh-post-quantum",
+        "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+        "url": "https://huggingface.co/blog/recall-eval",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-08T00:00:00.000Z",
+        "publishedAt": "2026-12-09T00:00:00.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50783705",
+        "id": "hn-50827884",
         "category": "dev",
-        "title": "Moon Bounce Elint: The monitoring of Soviet radars by way of the moon [pdf]",
-        "url": "https://www.cia.gov/resources/csi/static/Moon-Bounce-Elint.pdf",
+        "title": "LibreOffice downloads and donations surge as Europe grows wary of US tech",
+        "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394",
         "source": "Hacker News",
-        "publishedAt": "2026-12-06T13:36:30.000Z",
+        "publishedAt": "2026-12-09T19:55:07.000Z",
         "badge": "HN",
-        "signal": "33 分 · 6 评论"
+        "signal": "105 分 · 13 评论"
       },
       {
         "id": "cn-item-3cc4263eea2026cc",
@@ -380,45 +380,45 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-783c-g97w-mq7q",
+        "id": "github-advisory-ghsa-m5q4-q9rr-m3vr",
         "category": "security",
-        "title": "d9 webhook flow error responses can expose sensitive data",
-        "url": "https://github.com/advisories/GHSA-783c-g97w-mq7q",
+        "title": "Apollo Router Demand Control Vulnerable to Cost-Limit Bypass via Negative and Oversized List Sizes",
+        "url": "https://github.com/advisories/GHSA-m5q4-q9rr-m3vr",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T23:16:34.000Z",
-        "summary": "> Port of upstream GHSA-fm3h-p9wm-h74h (CVE-2025-30353). d9 inherits the vulnerable code from Directus 9. Fixed in d9 by #400, released in `@wbce-d9/api` 12.5.11. ### Describe the Bug In Directus, when a **Flow** with the \"_Webhook_\" trigg…",
-        "badge": "GHSA-783C-G97W-MQ7Q",
-        "signal": "HIGH · CVSS 8.6"
+        "publishedAt": "2026-12-09T19:36:25.000Z",
+        "summary": "## Summary A vulnerability in Apollo Router allowed certain operations to bypass configured demand control cost limits. A client-supplied `@listSize` slicing argument provided as a negative value — and, separately, a configured list size e…",
+        "badge": "CVE-2026-102285",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-openai-4f74d0be62886077",
+        "id": "ai-openai-6e720a665ec56d08",
         "category": "ai",
-        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+        "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+        "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
         "source": "OpenAI",
-        "publishedAt": "2026-12-05T09:00:00.000Z",
-        "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+        "publishedAt": "2026-12-08T08:00:00.000Z",
+        "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1263424",
+        "id": "v2ex-1263444",
         "category": "dev",
-        "title": "google 中国区账号订阅了 gemini，但是登陆不了 antigravity，怎么退款",
-        "url": "https://www.v2ex.com/t/1263424",
+        "title": "反重力也二验了",
+        "url": "https://www.v2ex.com/t/1263444",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-09T09:54:00.000Z",
-        "summary": "如题，提前感谢 v 友",
+        "publishedAt": "2026-12-09T13:11:32.000Z",
+        "summary": "大家都是怎么解决的",
         "badge": "程序员",
-        "signal": "5 回复"
+        "signal": "8 回复"
       },
       {
-        "id": "cn-it-b6685280f5ed2173",
+        "id": "cn-it-17e130951e622299",
         "category": "cn",
-        "title": "三星再投广告，嘲讽苹果 iPhone Duo“内屏出线”",
-        "url": "https://www.ithome.com/1/039/533.htm",
+        "title": "《异环》移动端将实装高通骁龙 Lumen 实时全局光照技术：1.6 版本 12 月 17 日上线，iQOO 16 与 Pad Ultra 首发",
+        "url": "https://www.ithome.com/1/039/547.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-09T14:31:39.000Z",
-        "summary": "IT之家 12 月 9 日消息，据科技媒体 Android Headlines 今天报道，三星在印尼市场投放了一段宣传视频，暗中嘲讽苹果 iPhone Duo 折叠手机的内屏故障。 IT之家了解到，视频中 Galaxy Z Fold 8 和 iPhone Duo 并排放在一起，场景看起来像是某种音乐会或类似活动的场地。两部手机都被放在观众席，不断进行折叠和展开操作。 接着，Galaxy Z Fold 8 一直能正常折叠， 而 iPhone Duo 却遇上了内屏出线的情况 。…",
+        "publishedAt": "2026-12-09T15:42:16.000Z",
+        "summary": "IT之家 12 月 9 日消息，在今日举行的《异环》1.6 版本前瞻节目上，官方宣布移动端 Lumen 实时全局光照将于 12 月 17 日随 1.6 版本“绯愿的终幕曲”正式在高通骁龙平台实装。 iQOO 官方随后发文，宣布 iQOO 16 与 iQOO Pad Ultra 将独家首发支持这一特性。 Lumen 是虚幻引擎 5 面向 PC 与主机的高端全局光照系统，能让光线在物体表面实时反射、传播并随场景变化响应，是消除画面“布景感”的关键渲染能力。 iQOO 16 与 …",
         "badge": "IT之家"
       },
       {
@@ -443,52 +443,52 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50809071",
+        "id": "hn-50827147",
         "category": "dev",
-        "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-        "url": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+        "title": "GPUI Has Its Own Repository",
+        "url": "https://zed.dev/blog/gpui-own-repository",
         "source": "Hacker News",
-        "publishedAt": "2026-12-08T14:48:53.000Z",
+        "publishedAt": "2026-12-09T19:05:35.000Z",
         "badge": "HN",
-        "signal": "972 分 · 617 评论"
+        "signal": "34 分 · 9 评论"
       },
       {
-        "id": "cn-toutiao-7717225967739011110",
+        "id": "cn-toutiao-7717150419612778537",
         "category": "cn",
-        "title": "“22亿巨贪”杨有林被执行死刑",
-        "url": "https://www.toutiao.com/trending/7717225967739011110/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717225967739011110%22%2C%22hot_board_impr_id%22%3A%22202612092249308AFFD793CE216947C344%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E2%80%9C22%E4%BA%BF%E5%B7%A8%E8%B4%AA%E2%80%9D%E6%9D%A8%E6%9C%89%E6%9E%97%E8%A2%AB%E6%89%A7%E8%A1%8C%E6%AD%BB%E5%88%91%22%7D&rank=&style_id=40132&topic_id=7717225967739011110",
+        "title": "顺丰回应货到付款事件",
+        "url": "https://www.toutiao.com/trending/7717150419612778537/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717150419612778537%22%2C%22hot_board_impr_id%22%3A%2220261210050131DE41AFC5298E2DA089C6%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A1%BA%E4%B8%B0%E5%9B%9E%E5%BA%94%E8%B4%A7%E5%88%B0%E4%BB%98%E6%AC%BE%E4%BA%8B%E4%BB%B6%22%7D&rank=&style_id=40132&topic_id=7717150419612778537",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "25,594,062 热度"
+        "signal": "28,523,143 热度"
       },
       {
-        "id": "github-advisory-ghsa-68x5-h4fj-7x4j",
+        "id": "github-advisory-ghsa-6mpw-63xj-mghh",
         "category": "security",
-        "title": "Syliud PayPal Plugin: Access token leak and SSRF via unauthenticated PayPal refund webhook",
-        "url": "https://github.com/advisories/GHSA-68x5-h4fj-7x4j",
+        "title": "Enclave: Sandbox Escape - return-value sanitizer leaks host callback via Proxy .map()",
+        "url": "https://github.com/advisories/GHSA-6mpw-63xj-mghh",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-08T21:19:35.000Z",
-        "summary": "### Impact An unauthenticated attacker could leak a store's PayPal OAuth 2.0 access token and use the server as an SSRF proxy. The refund webhook endpoint (`POST /paypal-webhook/api/`, route `sylius_paypal_webhook_refund_order`) did not ve…",
-        "badge": "CVE-2026-97388",
-        "signal": "HIGH · CVSS 8.2"
+        "publishedAt": "2026-12-09T19:28:04.000Z",
+        "summary": "### Summary https://github.com/agentfront/enclave/blob/05915178eec54180dbb96079f31f074b3168d49f/libs/core/src/value-sanitizer.ts#L158-L165 `sanitizeValue`, in its array branch, calls `.map()` with a host callback on an untrusted return val…",
+        "badge": "CVE-2026-85283",
+        "signal": "CRITICAL · CVSS 10.0"
       },
       {
-        "id": "ai-hugging-face-d46886757902f8d6",
+        "id": "ai-hugging-face-4816f202c85eefc0",
         "category": "ai",
-        "title": "Harness Adapters for All, Now!",
-        "url": "https://huggingface.co/blog/harness-adapters-for-all",
+        "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+        "url": "https://huggingface.co/blog/allenai/specter3",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-07T00:00:00.000Z",
+        "publishedAt": "2026-12-08T20:06:21.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1263422",
+        "id": "v2ex-1263430",
         "category": "dev",
-        "title": "宇树 G1 自定义运控与官方运控完美切换",
-        "url": "https://www.v2ex.com/t/1263422",
+        "title": "Google Colab AI Pro 套餐如何分配到 G4/A100 GPU?",
+        "url": "https://www.v2ex.com/t/1263430",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-09T09:46:25.000Z",
-        "summary": "ai_sport 是 G1 的原厂运动控制服务， rt/user_lowcmd 是用户控制路径的 DDS 主题。接管需要通过 RPC 切换 FSM 和控制权；向主题发帧不等于取得控制权，RPC 返回成功也不等于 FSM 已到位。 项目： https://github.com/xxjwxc/g1-relay 。接管层使用 C++17，内置 GR00T ONNX 适配。 1. 名称与职责 名称 职责 ai_sport 原厂运动控制服务，实现站立、行走及部分内部 FSM 行为 L…",
+        "publishedAt": "2026-12-09T11:13:55.000Z",
+        "summary": "开了 Google AI pro 套餐，每月有大概 200 计算点数。理论上 A100 大概能用 30-40 小时左右。 最近跑任务，总是分配不到 G4/A100 GPU。账号是澳大利亚账号。 请问大佬们一般有哪些办法？",
         "badge": "程序员",
         "signal": "0 回复"
       }
@@ -501,106 +501,106 @@
     },
     "items": [
       {
-        "id": "github-c68b4f26713a0266",
-        "rank": 1,
-        "name": "ChromeDevTools/chrome-devtools-mcp",
-        "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
-        "description": "Chrome DevTools for coding agents",
-        "language": "TypeScript",
-        "stars": 62709,
-        "starsToday": 577
-      },
-      {
         "id": "github-b049be2401d02689",
-        "rank": 2,
+        "rank": 1,
         "name": "magnitudedev/magnitude",
         "url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stars": 14215,
+        "stars": 14606,
         "starsToday": 1585
       },
       {
         "id": "github-4b1493b9bc88c2a2",
-        "rank": 3,
+        "rank": 2,
         "name": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 9591,
+        "stars": 9821,
         "starsToday": 602
       },
       {
         "id": "github-5ba4a50d51e91832",
-        "rank": 4,
+        "rank": 3,
         "name": "unslothai/unsloth",
         "url": "https://github.com/unslothai/unsloth",
         "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
         "language": "Python",
-        "stars": 82733,
+        "stars": 82816,
         "starsToday": 344
       },
       {
         "id": "github-599b56d55dda88af",
-        "rank": 5,
+        "rank": 4,
         "name": "hindsightai/hindsight",
         "url": "https://github.com/hindsightai/hindsight",
         "description": "Hindsight: Agent Memory That Learns",
         "language": "Python",
-        "stars": 67018,
+        "stars": 68272,
         "starsToday": 1563
       },
       {
         "id": "github-757bb2aa982fbfd2",
-        "rank": 6,
+        "rank": 5,
         "name": "ruvnet/ruflo",
         "url": "https://github.com/ruvnet/ruflo",
         "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
         "language": "TypeScript",
-        "stars": 83669,
+        "stars": 83756,
         "starsToday": 470
       },
       {
         "id": "github-c0524b8a4609ea7c",
-        "rank": 7,
+        "rank": 6,
         "name": "mksglu/context-mode",
         "url": "https://github.com/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stars": 35262,
-        "starsToday": 117
+        "stars": 35339,
+        "starsToday": 175
       },
       {
         "id": "github-9a143b986e6381e5",
-        "rank": 8,
+        "rank": 7,
         "name": "PurpleDoubleD/locally-uncensored",
         "url": "https://github.com/PurpleDoubleD/locally-uncensored",
         "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
         "language": "TypeScript",
-        "stars": 5905,
+        "stars": 6193,
         "starsToday": 463
       },
       {
         "id": "github-a0bb01e8647a7340",
-        "rank": 9,
+        "rank": 8,
         "name": "langbot-app/LangBot",
         "url": "https://github.com/langbot-app/LangBot",
         "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
         "language": "Python",
-        "stars": 20372,
-        "starsToday": 282
+        "stars": 20541,
+        "starsToday": 387
       },
       {
         "id": "github-5cc10aa8e8cfe66e",
-        "rank": 10,
+        "rank": 9,
         "name": "ethanplusai/sellbird",
         "url": "https://github.com/ethanplusai/sellbird",
         "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
         "language": "Python",
-        "stars": 9469,
+        "stars": 9678,
         "starsToday": 241
+      },
+      {
+        "id": "github-1fb89ee3df449ccb",
+        "rank": 10,
+        "name": "rancher/rancher",
+        "url": "https://github.com/rancher/rancher",
+        "description": "Complete container management platform",
+        "language": "Go",
+        "stars": 26353,
+        "starsToday": 168
       }
     ],
-    "updatedAt": "2026-12-09T14:49:30.842Z"
+    "updatedAt": "2026-12-09T21:01:31.486Z"
   }
 }
