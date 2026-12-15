@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-14T17:23:50.178Z",
+  "generatedAt": "2026-12-15T05:10:24.065Z",
   "intelligence": {
-    "updatedAt": "2026-12-14T17:23:50.178Z",
+    "updatedAt": "2026-12-15T05:10:24.065Z",
     "items": [
       {
-        "id": "cn-item-daa5f8e2195a7b36",
+        "id": "cn-item-9eab340740b73e1e",
         "category": "cn",
-        "title": "美媒：多国领导人陆续抵达G20峰会主会场",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748676.shtml",
+        "title": "“涨”潮来袭！电脑、手机、游戏机，全球大涨价！",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748759.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-14T15:08:02.000Z",
-        "summary": "中新网12月14日电 据美国有线电视新闻网(CNN)及美联社报道，当地时间14日，多国领导人陆续抵达位于美国佛罗里达州迈阿密的特朗普多拉尔高尔夫俱乐部，参加G20峰会。",
+        "publishedAt": "2026-12-15T03:21:16.000Z",
+        "summary": "AI算力建设热潮之下，全球芯片产业资源分配正在发生明显倾斜。大量产能优先供给AI服务器芯片，传统存储芯片供给随之收紧，涨价效应顺着产业链层层传递，终端消费者、消费电子厂商、车企都在承接由此带来的成本压力。",
         "badge": "中新网要闻"
       },
       {
@@ -32,39 +32,39 @@
         "url": "https://openai.com/index/norad-tracks-santa-2026",
         "source": "OpenAI",
         "publishedAt": "2026-12-14T20:00:00.000Z",
-        "summary": "Explore three holiday activities from OpenAI and NORAD in ChatGPT. Design an elf outfit, turn a toy idea into a coloring page, or create a holiday story.",
+        "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50889013",
+        "id": "hn-50899404",
         "category": "dev",
-        "title": "DeepSeek-v4.1-Flash-1214",
-        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+        "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-14T12:40:17.000Z",
+        "publishedAt": "2026-12-15T00:41:50.000Z",
         "badge": "HN",
-        "signal": "1180 分 · 551 评论"
+        "signal": "330 分 · 150 评论"
       },
       {
-        "id": "cn-it-cc006d0372cbb4e0",
+        "id": "cn-it-780bab704fcfd159",
         "category": "cn",
-        "title": "程序员问答平台 Stack Overflow CEO 否认自家平台正在消亡，称已为 AI 打造专属编程社区",
-        "url": "https://www.ithome.com/1/041/811.htm",
+        "title": "加拿大推出免费国民 AI“通识课”，帮助民众理解和使用人工智能",
+        "url": "https://www.ithome.com/1/041/978.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-14T15:43:42.000Z",
-        "summary": "IT之家 12 月 14 日消息，程序员问答平台 Stack Overflow CEO Prashanth Chandrasekar 今日接受 The Verge 采访， 他认为有关 Stack Overflow 正在走向消亡的观点被严重夸大 。 这名 CEO 表示，Stack Overflow 正在从传统编程问答网站，转型为面向开发者、企业和 AI 系统的知识基础设施。 同时，Stack Overflow 已面向 AI 智能体打造 Stack Overflow for A…",
+        "publishedAt": "2026-12-15T04:36:24.000Z",
+        "summary": "IT之家 12 月 15 日消息，加拿大政府当地时间 14 日宣布推出共计 6 章的 英法双语免费国民 AI“通识课” ，旨在帮助民众理解和使用人工智能。 IT之家了解到，这项课程是加拿大国家人工智能素养计划的一部分。该计划由加拿大政府与阿尔伯塔机器智能研究所 (Amii) 共同启动，得到了 1,300 万加元 （IT之家注：现汇率约合 6,046.7 万元人民币） 的联邦资金支持。Amii 也是课程的开发方。 这一 AI“通识课” 无需学习者具备任何技术背景知识 。其涵盖…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-v5f6-vr9p-5pr6",
+        "id": "github-advisory-ghsa-2mw9-3rwf-qwcg",
         "category": "security",
-        "title": "Convex Auth v1: Account takeover with phone sign-in",
-        "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+        "title": "tedious: Infinite Loop in OutgoingMessageStream via ENVCHANGE PACKET_SIZE",
+        "url": "https://github.com/advisories/GHSA-2mw9-3rwf-qwcg",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-14T16:22:22.000Z",
-        "summary": "### Summary In `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider. Convex rolled out a temporary server-side fix to all Convex cloud deployment…",
-        "badge": "GHSA-V5F6-VR9P-5PR6",
-        "signal": "CRITICAL · CVSS 0.0"
+        "publishedAt": "2026-12-14T22:07:23.000Z",
+        "summary": "### Summary The client accepts a server-sent ENVCHANGE PACKET_SIZE value without validating it. `OutgoingMessageStream._write()` computes the payload length as `packetSize - 8`. With a packet size of 8 the length is 0, so `slice(0, 0)` and…",
+        "badge": "CVE-2026-150442",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-34c9d7b5e73b0d86",
@@ -77,24 +77,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1264696",
+        "id": "v2ex-1264805",
         "category": "dev",
-        "title": "感觉被 token 绑架了😭😭😭",
-        "url": "https://www.v2ex.com/t/1264696",
+        "title": "🍻，我的开源项目被阮一峰老师的科技爱好者周刊选中了！",
+        "url": "https://www.v2ex.com/t/1264805",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-14T15:38:37.000Z",
-        "summary": "公司有提供 gpt、claude、cursor 订阅账号，个人因为做 saas 有买 100 刀的 gpt 账号 现在上班下班都想着烧 token，要用完 上班的时候对着 gpt、claude 窗口不停的输出（敲键盘） 下班的时候公司电脑开着，自己电脑开着，切换脑子烧 token（支付公司，自己的项目也接入了公司的支付产品） 老们有没有这种感觉，被 token 绑架，有时候感觉很痛苦",
+        "publishedAt": "2026-12-15T04:12:25.000Z",
+        "summary": "周刊地址： https://www.ruanyifeng.com/blog/2026/12/weekly-issue-423.html 项目地址： https://github.com/zwyyy456/gitstride GitStride（迹程） 是一款开源（MIT）的原生 GitHub Projects 客户端，基于 Swift 6 与 Apple 原生框架开发，支持 macOS 14+ 和 iOS 17+。感兴趣的可以看看，觉得有用的话，欢迎点个✨。 常驻菜单栏 +…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7719129340735210022",
+        "id": "cn-toutiao-7717972688152874550",
         "category": "cn",
-        "title": "金价大跌 有人3万多买金饰",
-        "url": "https://www.toutiao.com/trending/7719129340735210022/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719129340735210022%22%2C%22hot_board_impr_id%22%3A%222026121501234945DE8E77C52585C0B17E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E4%BB%B7%E5%A4%A7%E8%B7%8C+%E6%9C%89%E4%BA%BA3%E4%B8%87%E5%A4%9A%E4%B9%B0%E9%87%91%E9%A5%B0%22%7D&rank=&style_id=40132&topic_id=7719129340735210022",
+        "title": "习近平抵达海湖庄园",
+        "url": "https://www.toutiao.com/article/7719353417663037987",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "70,740,539 热度"
+        "signal": "33,924,091 热度"
       },
       {
         "id": "cisa-kev-cve-2026-136858",
@@ -108,74 +108,73 @@
         "signal": "已遭利用 · 整改期限 2026-12-13"
       },
       {
-        "id": "ai-hugging-face-3b891474f1ec041d",
+        "id": "ai-hugging-face-227cc7531f91ba32",
         "category": "ai",
-        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
-        "url": "https://huggingface.co/blog/training-swarms-part-2",
+        "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+        "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "publishedAt": "2026-12-14T21:49:44.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50888574",
+        "id": "hn-50895017",
         "category": "dev",
-        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-        "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-14T11:52:31.000Z",
+        "publishedAt": "2026-12-14T19:02:44.000Z",
         "badge": "HN",
-        "signal": "1290 分 · 195 评论"
+        "signal": "1227 分 · 1082 评论"
       },
       {
-        "id": "cn-item-e823cda0cc419f3e",
+        "id": "cn-item-55c4577b383e1bb0",
         "category": "cn",
-        "title": "菲律宾海关查获该局史上最大毒品案 缴获1.12吨冰毒",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748657.shtml",
+        "title": "旅韩双胞胎大熊猫今日启程回国 爱宝乐园举行欢送仪式",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748855.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-14T13:59:43.000Z",
-        "summary": "中新网马尼拉12月14日电 菲律宾海关局14日表示，执法部门近日在马尼拉国际集装箱港查获约1.12吨被当地人称作“沙雾”的冰毒，估值约76亿比索(约合1.2亿美元)，创该局历史上毒品查获数量新高。",
+        "publishedAt": "2026-12-15T03:15:02.000Z",
+        "summary": "韩国爱宝乐园15日为2023年7月在韩国出生的双胞胎大熊猫姐妹“睿宝”和“辉宝”举行欢送仪式，送别这对陪伴了韩国民众1258天的熊猫姐妹，祝愿它们开启新的幸福生活。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-8294-qrgq-r2pw",
+        "id": "github-advisory-ghsa-27g4-8gfp-mm2j",
         "category": "security",
-        "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
-        "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+        "title": "parse-nested-form-data vulnerable to denial of service via large array indices",
+        "url": "https://github.com/advisories/GHSA-27g4-8gfp-mm2j",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-14T16:20:54.000Z",
-        "summary": "### Summary **Convex strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.** `@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthen…",
-        "badge": "GHSA-8294-QRGQ-R2PW",
-        "signal": "CRITICAL · CVSS 0.0"
+        "publishedAt": "2026-12-14T18:05:20.000Z",
+        "summary": "### Impact A single form field with a large array index in its name, such as `a[100000000]`, blocks the JavaScript event loop while `parseFormData` runs. The time grows with the index: about 1.4 s for `a[10000000]`, about 14 s for `a[10000…",
+        "badge": "CVE-2026-150447",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-openai-c530ccf1893932c2",
+        "id": "ai-google-deepmind-6aa30f785d4a7dc8",
         "category": "ai",
-        "title": "Introducing GPT‑6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra",
-        "source": "OpenAI",
-        "publishedAt": "2026-12-11T19:00:00.000Z",
-        "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-        "badge": "OpenAI"
+        "title": "Accurate, robust transcription for real-world audio",
+        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-10T17:06:40.000Z",
+        "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1264694",
+        "id": "v2ex-1264803",
         "category": "dev",
-        "title": "看到一篇很不错的文章，分享给大家",
-        "url": "https://www.v2ex.com/t/1264694",
+        "title": "150 万行 Rust 开源新数据库 WodenBase, 50MB, 完全兼容 MySQL, 超高性能与大量 AI 特性",
+        "url": "https://www.v2ex.com/t/1264803",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-14T15:34:58.000Z",
-        "summary": "https://bcantrill.dtrace.org/2015/09/03/software-immaculate-fetid-and-grimy/ 作者是 0xide 的 CTO、Sun Microsystem 的内核工程师。他是我所敬仰的系统工程师之一。",
+        "publishedAt": "2026-12-15T04:09:02.000Z",
+        "summary": "之前介绍过 MyDB 预览版，得到大家很多反馈，非常感谢。 经过几周的完善，增加了 30+特性，解决了 1000+issue，已经有业务在生产系统上验证通过了。 这次发布正式版本，产品名字使用 WodenBase，安装包 50MB，性能秒杀 MySQL，TPC-H 测试是 MySQL 的 20 倍，无索引场景最高提升了 6000 倍。 用 Rust 写的开源数据库 WodenBase，采用 Apache 2.0 协议。 github 开源地址： https://github…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "8 回复"
       },
       {
-        "id": "cn-it-ab73315753a6e9ff",
+        "id": "cn-it-04dd3bc746713f49",
         "category": "cn",
-        "title": "美亚数据：英特尔“Arrow Lake”处理器 11 月销量环比大涨 578.9%",
-        "url": "https://www.ithome.com/1/041/810.htm",
+        "title": "探索用钻石攻克 AI 芯片散热难题，初创公司 Kara 完成 820 万美元种子轮融资",
+        "url": "https://www.ithome.com/1/041/977.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-14T15:39:07.000Z",
-        "summary": "IT之家 12 月 14 日消息，据科技媒体 TechPower Up 今天报道，英特尔“Arrow Lake”和“Arrow Lake Refresh”处理器在美国亚马逊销量环比大幅增长， 从 10 月的 950 颗跃升至 11 月的 6450 颗 。 据悉，此次增长主要得益于 Arrow Lake Refresh，其中酷睿 Ultra 7 270K Plus 售出 4000 颗，酷睿 Ultra 5 250K Plus 售出 1000 颗。初代 Arrow Lake 的…",
+        "publishedAt": "2026-12-15T04:30:26.000Z",
+        "summary": "IT之家 12 月 15 日消息，钻石的导热能力约为铜的五倍，是地球上 导热性能最出色 的材料之一。但高昂的成本和苛刻的制造工艺，使钻石始终难以稳定生产出符合要求的产品，因而一直不具备在数据中心大规模应用的现实条件。 当地时间 14 日，据外媒 TechCrunch 报道，Y Combinator 孵化的初创公司 Kara 正试图打破这一局面。 Kara 完成了 820 万美元 （IT之家注：现汇率约合 5,495.4 万元人民币） 种子轮融资，计划将钻石用于 AI 芯片散…",
         "badge": "IT之家"
       },
       {
@@ -190,72 +189,73 @@
         "signal": "已遭利用 · 整改期限 2026-12-13"
       },
       {
-        "id": "ai-google-deepmind-6aa30f785d4a7dc8",
+        "id": "ai-hugging-face-3b891474f1ec041d",
         "category": "ai",
-        "title": "Accurate, robust transcription for real-world audio",
-        "url": "https://deepmind.google/blog/accurate-robust-transcription-for-real-world-audio/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-12-10T17:06:40.000Z",
-        "badge": "Google DeepMind"
-      },
-      {
-        "id": "hn-50891222",
-        "category": "dev",
-        "title": "Service Degradation on Microsoft 365",
-        "url": "https://status.cloud.microsoft/#2026-12-14",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-14T15:21:29.000Z",
-        "badge": "HN",
-        "signal": "115 分 · 45 评论"
-      },
-      {
-        "id": "cn-toutiao-7718616244030590527",
-        "category": "cn",
-        "title": "美方称特朗普没时间与高市早苗会谈",
-        "url": "https://www.toutiao.com/trending/7718616244030590527/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718616244030590527%22%2C%22hot_board_impr_id%22%3A%222026121501234945DE8E77C52585C0B17E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E6%96%B9%E7%A7%B0%E7%89%B9%E6%9C%97%E6%99%AE%E6%B2%A1%E6%97%B6%E9%97%B4%E4%B8%8E%E9%AB%98%E5%B8%82%E6%97%A9%E8%8B%97%E4%BC%9A%E8%B0%88%22%7D&rank=&style_id=40132&topic_id=7718616244030590527",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "64,008,687 热度"
-      },
-      {
-        "id": "github-advisory-ghsa-x7w9-v9f4-288p",
-        "category": "security",
-        "title": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
-        "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-14T16:17:11.000Z",
-        "summary": "## Summary **Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.** Before `convex@1.41.0`, the Convex CLI started every local deployment …",
-        "badge": "GHSA-X7W9-V9F4-288P",
-        "signal": "HIGH · CVSS 0.0"
-      },
-      {
-        "id": "ai-hugging-face-5232e4b68b587092",
-        "category": "ai",
-        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-        "url": "https://huggingface.co/blog/hf-s3ream",
+        "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+        "url": "https://huggingface.co/blog/training-swarms-part-2",
         "source": "Hugging Face",
         "publishedAt": "2026-12-11T00:00:00.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1264692",
+        "id": "hn-50889013",
         "category": "dev",
-        "title": "远程线上办公（岗位长期稳定） 高级 Web 前端开发工程师（Nuxt 方向） 薪资范围 30-50k",
-        "url": "https://www.v2ex.com/t/1264692",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-14T15:30:06.000Z",
-        "summary": "远程 高级 Web 前端开发工程师（Nuxt 方向） 薪资范围 30-50k [职位描述] 我们正在寻找一位经验丰富、技术扎实的高级 Web 前端开发工程师，主导公司核心 Web 产品的架构设计与性能优化工作。你将深度参与基于 Vue 3 与 Nuxt 生态的前端工程建设，打造高性能、高可用且具备优秀用户体验的现代化 Web 应用。 [岗位职责] 核心架构与开发：负责公司核心 Web 应用、门户官网及业务增长落地页的架构设计与开发，主导基于 Nuxt 3 / Nuxt 4（…",
-        "badge": "程序员",
-        "signal": "0 回复"
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-14T12:40:17.000Z",
+        "badge": "HN",
+        "signal": "1992 分 · 859 评论"
       },
       {
-        "id": "cn-item-ac6d714b53e86a3e",
+        "id": "cn-toutiao-7719351221202750986",
         "category": "cn",
-        "title": "节日期间实施3次停火 俄罗斯国防部公布停火安排",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748654.shtml",
+        "title": "特朗普亲自安排G20晚宴座次",
+        "url": "https://www.toutiao.com/trending/7719351221202750986/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719351221202750986%22%2C%22hot_board_impr_id%22%3A%2220261215131023B15D2594D91747707C5D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E4%BA%B2%E8%87%AA%E5%AE%89%E6%8E%92G20%E6%99%9A%E5%AE%B4%E5%BA%A7%E6%AC%A1%22%7D&rank=&style_id=40132&topic_id=7719351221202750986",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "30,695,787 热度"
+      },
+      {
+        "id": "github-advisory-ghsa-v5f6-vr9p-5pr6",
+        "category": "security",
+        "title": "Convex Auth v1: Account takeover with phone sign-in",
+        "url": "https://github.com/advisories/GHSA-v5f6-vr9p-5pr6",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-14T16:22:22.000Z",
+        "summary": "### Summary In `@convex-dev/auth` before 0.0.99, an unauthenticated attacker can take over existing user accounts in apps that use a phone (SMS) sign-in provider. Convex rolled out a temporary server-side fix to all Convex cloud deployment…",
+        "badge": "GHSA-V5F6-VR9P-5PR6",
+        "signal": "CRITICAL · CVSS 0.0"
+      },
+      {
+        "id": "ai-openai-07658956d3a44794",
+        "category": "ai",
+        "title": "Is insurance the answer?",
+        "url": "https://openai.com/index/is-insurance-the-answer",
+        "source": "OpenAI",
+        "publishedAt": "2026-12-14T18:00:00.000Z",
+        "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+        "badge": "OpenAI"
+      },
+      {
+        "id": "v2ex-1264782",
+        "category": "dev",
+        "title": "Manus 还能去么",
+        "url": "https://www.v2ex.com/t/1264782",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-15T03:28:45.000Z",
+        "summary": "收到 Manus 的面试邀约（其实我的水平大概率过不了） 这家之前一阵子爆火后来收购风波后，就没听到过多少消息了，我以为没了呢。。",
+        "badge": "程序员",
+        "signal": "4 回复"
+      },
+      {
+        "id": "cn-item-6b28e93096675cfc",
+        "category": "cn",
+        "title": "“海牛Ⅲ号”刷新世界纪录 我国全海深钻探装备研制取得新突破",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-15/10748838.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-14T13:50:42.000Z",
-        "summary": "中新网12月14日电 当地时间14日，俄罗斯国防部在社交媒体上发布消息称，自2026年12月24日至2027年1月8日期间，将在特别军事行动交火线上停火3次，每次持续2天。",
+        "publishedAt": "2026-12-15T03:07:08.000Z",
+        "summary": "记者从湖南科技大学获悉，在国家重点研发计划“深海和极地关键技术与装备”重点专项支持下，由湖南科技大学牵头，联合中天科技海缆股份有限公司和中国船舶集团有限公司第七〇四研究所研发的世界首套全海深海底取芯钻机系统——“海牛Ⅲ号”圆满完成海上试验任务。",
         "badge": "中新网要闻"
       },
       {
@@ -270,47 +270,6 @@
         "signal": "已遭利用 · 整改期限 2026-12-24"
       },
       {
-        "id": "ai-openai-e81222d1930030d5",
-        "category": "ai",
-        "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-        "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-        "source": "OpenAI",
-        "publishedAt": "2026-12-11T00:00:00.000Z",
-        "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
-        "badge": "OpenAI"
-      },
-      {
-        "id": "hn-50889233",
-        "category": "dev",
-        "title": "HashiCorp HCP Terraform is still down after the weekend",
-        "url": "https://status.hashicorp.com",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-14T12:58:59.000Z",
-        "badge": "HN",
-        "signal": "271 分 · 165 评论"
-      },
-      {
-        "id": "cn-it-075d1ae7a3c38d3a",
-        "category": "cn",
-        "title": "同德推出旗下首款迷你主机：RTX Spark N1X 芯片",
-        "url": "https://www.ithome.com/1/041/809.htm",
-        "source": "IT之家",
-        "publishedAt": "2026-12-14T15:18:58.000Z",
-        "summary": "IT之家 12 月 14 日消息，同德（Palit）今日发布旗下首款迷你主机。该产品采用英伟达 RTX Spark 芯片，预装 Windows 11 操作系统，面向开发者、内容创作者、游戏玩家及 AI 爱好者。 据IT之家了解， 这款迷你主机搭载英伟达 RTX Spark N1X 超级芯片 ，集成 20 核英伟达 Grace CPU 和 Blackwell 架构的 RTX GPU。FP4 AI 算力最高可达 1 PFLOPS（每秒 1000 万亿次浮点运算），拥有最高 12…",
-        "badge": "IT之家"
-      },
-      {
-        "id": "github-advisory-ghsa-579h-4cfp-fh53",
-        "category": "security",
-        "title": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
-        "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-14T16:11:20.000Z",
-        "summary": "### Impact An unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data. ### Patches Upgrading to v0.0.96 closes the attack vector with no …",
-        "badge": "GHSA-579H-4CFP-FH53",
-        "signal": "HIGH · CVSS 7.5"
-      },
-      {
         "id": "ai-google-deepmind-454c1a6080b4d980",
         "category": "ai",
         "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
@@ -321,24 +280,64 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1264686",
+        "id": "hn-50854178",
         "category": "dev",
-        "title": "还是应该爱惜自己的时间啊，自费上班，不亏，其实是赚了",
-        "url": "https://www.v2ex.com/t/1264686",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-14T14:39:39.000Z",
-        "summary": "公司一毛 token 钱都不肯掏，之前借助 magpie 免费薅 9 个 modelscope+9 个 autoclaw+9 个 minimax 账号跑公司的雕花任务。限流、撞墙，高峰期等模型响应等几分钟。干活奇慢无比，我还得费心盯着。 今天想通了，就拿我自己掏钱买的 token 来干公司的活。每月 100 块不到，实现不用带脑子上班，还有比这值得的投资吗？甚至还意外发现，公司的雕花任务竟然连 deepseek v4.1 flash 都不需要，hy4 flash 就能胜任了…",
-        "badge": "程序员",
-        "signal": "3 回复"
+        "title": "How to get P-384 certificates from Let's Encrypt",
+        "url": "https://sslboard.com/blog/p384-certificates-lets-encrypt.md/",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-11T15:14:40.000Z",
+        "badge": "HN",
+        "signal": "49 分 · 22 评论"
       },
       {
-        "id": "cn-toutiao-7718821708921126931",
+        "id": "cn-it-80c766dd13f84f47",
         "category": "cn",
-        "title": "迈阿密迎来G20峰会时刻",
-        "url": "https://www.toutiao.com/article/7719044488500363810",
+        "title": "CDPR 揭秘 Lady Gaga 饰演的《巫师 4》反派角色：足智多谋，并非吸血鬼",
+        "url": "https://www.ithome.com/1/041/976.htm",
+        "source": "IT之家",
+        "publishedAt": "2026-12-15T04:22:24.000Z",
+        "summary": "IT之家 12 月 15 日消息，在 2026 年游戏大奖（The Game Awards 2026）上，《巫师 4》引发的轰动甚至超出了预期。虽然外界几乎已经确信该游戏会亮相颁奖典礼，但开发商 CD Projekt Red 成功保密，没有提前泄露 Lady Gaga 重磅登场、饰演新反派奥蕾莉亚 · 范德霍夫（Aurelia Vanderhoff）的消息 《巫师 4》游戏总监塞巴斯蒂安 · 卡伦巴（Sebastian Kalemba）在接受《Variety》采访时证实，奥…",
+        "badge": "IT之家"
+      },
+      {
+        "id": "github-advisory-ghsa-8294-qrgq-r2pw",
+        "category": "security",
+        "title": "Convex Auth v1: Password brute force bypassing the sign-in rate limit",
+        "url": "https://github.com/advisories/GHSA-8294-qrgq-r2pw",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-14T16:20:54.000Z",
+        "summary": "### Summary **Convex strongly recommends Convex Auth v1 users to update to `@convex-dev/auth@0.0.99` or later.** `@convex-dev/auth` up to 0.0.98 does not apply its failed sign-in rate limit to every path that checks a password. An unauthen…",
+        "badge": "GHSA-8294-QRGQ-R2PW",
+        "signal": "CRITICAL · CVSS 0.0"
+      },
+      {
+        "id": "ai-hugging-face-5232e4b68b587092",
+        "category": "ai",
+        "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+        "url": "https://huggingface.co/blog/hf-s3ream",
+        "source": "Hugging Face",
+        "publishedAt": "2026-12-11T00:00:00.000Z",
+        "badge": "Hugging Face"
+      },
+      {
+        "id": "v2ex-1264768",
+        "category": "dev",
+        "title": "AI 时代已经没有人关注软件质量了吗？",
+        "url": "https://www.v2ex.com/t/1264768",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-15T03:00:13.000Z",
+        "summary": "听说 RSCode 使用 rust 重构，性能非常好， 我下载最新版试了一下， 打开目录直接闪退 😂",
+        "badge": "程序员",
+        "signal": "24 回复"
+      },
+      {
+        "id": "cn-toutiao-7719213349547983386",
+        "category": "cn",
+        "title": "中国与贸发会议联合发布报告",
+        "url": "https://www.toutiao.com/article/7719232928999359010",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "57,917,455 热度"
+        "signal": "27,774,696 热度"
       },
       {
         "id": "cisa-kev-cve-2026-105519",
@@ -352,74 +351,74 @@
         "signal": "已遭利用 · 整改期限 2026-12-13"
       },
       {
-        "id": "ai-hugging-face-413991a54afca56a",
+        "id": "ai-openai-062ab09e0119b326",
         "category": "ai",
-        "title": "The Open Data Behind Nemotron Models",
-        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-        "source": "Hugging Face",
-        "publishedAt": "2026-12-10T19:15:09.000Z",
-        "badge": "Hugging Face"
-      },
-      {
-        "id": "hn-50891230",
-        "category": "dev",
-        "title": "Algorithmic Wage Experiments Destabilize Nursing",
-        "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-14T15:22:01.000Z",
-        "badge": "HN",
-        "signal": "108 分 · 77 评论"
-      },
-      {
-        "id": "cn-item-34e8fd8209f3e8d4",
-        "category": "cn",
-        "title": "日本东京发生火灾致1人死亡 30多辆消防车等赶赴现场",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-14/10748568.shtml",
-        "source": "中新网要闻",
-        "publishedAt": "2026-12-14T12:19:49.000Z",
-        "summary": "中新网12月14日电 据日本广播协会(NHK)报道，当地时间14日，日本东京江户川区一住宅发生火灾，造成1人死亡。",
-        "badge": "中新网要闻"
-      },
-      {
-        "id": "github-advisory-ghsa-qw8j-4xj7-6f28",
-        "category": "security",
-        "title": "convex: DNS rebinding can execute code on a developer’s computer in anonymous mode",
-        "url": "https://github.com/advisories/GHSA-qw8j-4xj7-6f28",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-12T00:40:34.000Z",
-        "summary": "## Summary **Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.** In `convex` 1.41.0 to 1.47.0, the local dashboard that `npx convex dev` serves in anonymous mode (including agent mode) was vulnerable to DNS rebinding. A…",
-        "badge": "GHSA-QW8J-4XJ7-6F28",
-        "signal": "HIGH · CVSS 0.0"
-      },
-      {
-        "id": "ai-openai-41662e5aecd5b067",
-        "category": "ai",
-        "title": "Investing in San Francisco",
-        "url": "https://openai.com/index/investing-in-san-francisco-housing",
+        "title": "Preserving human understanding in the age of superintelligence",
+        "url": "https://openai.com/index/preserving-human-understanding",
         "source": "OpenAI",
-        "publishedAt": "2026-12-10T15:00:00.000Z",
-        "summary": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+        "publishedAt": "2026-12-14T12:00:00.000Z",
+        "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1264684",
+        "id": "hn-50895419",
         "category": "dev",
-        "title": "deepseek1214 版本发布了，还叫 4.1 flash",
-        "url": "https://www.v2ex.com/t/1264684",
+        "title": "Technical Review at Oxide",
+        "url": "https://rfd.shared.oxide.computer/rfd/0801",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-14T19:25:33.000Z",
+        "badge": "HN",
+        "signal": "280 分 · 85 评论"
+      },
+      {
+        "id": "cn-item-49a17389b455fbce",
+        "category": "cn",
+        "title": "自荐信找实习行得通吗？大学生解锁互联网求职新路径",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-15/10748804.shtml",
+        "source": "中新网要闻",
+        "publishedAt": "2026-12-15T02:59:25.000Z",
+        "summary": "最近，一名《VOGUE》编辑晒出自己收到的北京外国语大学学生的实习自荐邮件截图。邮件中，学生主动介绍自己、表达对行业和岗位的兴趣，希望争取实习机会。编辑的回复方式和对这名学生的评价态度引发了巨大争议，相关话题迅速出圈。",
+        "badge": "中新网要闻"
+      },
+      {
+        "id": "github-advisory-ghsa-x7w9-v9f4-288p",
+        "category": "security",
+        "title": "Convex CLI hardcoded local deployment secret enables code execution via malicious websites",
+        "url": "https://github.com/advisories/GHSA-x7w9-v9f4-288p",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-14T16:17:11.000Z",
+        "summary": "## Summary **Fix: in each project that uses a local deployment, update to `convex@1.41.0` or later, then run `npx convex dev` before using the local deployment again.** Before `convex@1.41.0`, the Convex CLI started every local deployment …",
+        "badge": "GHSA-X7W9-V9F4-288P",
+        "signal": "HIGH · CVSS 0.0"
+      },
+      {
+        "id": "ai-google-deepmind-bc6025967d0f52e6",
+        "category": "ai",
+        "title": "Nano Banana 3 brings precise creative control to your images",
+        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-08T14:20:38.000Z",
+        "badge": "Google DeepMind"
+      },
+      {
+        "id": "v2ex-1264759",
+        "category": "dev",
+        "title": "MacMini M4 扩展硬盘有推荐的方案吗？",
+        "url": "https://www.v2ex.com/t/1264759",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-14T14:37:21.000Z",
-        "summary": "用了一下，建模能力大大增强了，梁圣牛逼",
+        "publishedAt": "2026-12-15T02:29:46.000Z",
+        "summary": "之前买的 Mac mini M4 的 256G 的硬盘，安装了 xcode、ios 模拟器、android stdio、安卓模拟器，后来又安装了鸿蒙的模拟器，最近想安装 unity 硬盘已经不够用了。 问了下 gpt Mac mini 雷电 4 接口支持 40Gbps 速率，最大速度也就 3400MB/s。 目前打算买个 M2 固态硬盘再搞个硬盘盒，有没有老哥推荐下用过的靠谱品牌型号。",
         "badge": "程序员",
         "signal": "1 回复"
       },
       {
-        "id": "cn-it-b659799eb92fdf37",
+        "id": "cn-it-f858c45c29bfc12e",
         "category": "cn",
-        "title": "快手可灵视频模型 Kling 4.5 Preview 发布：45 秒直出、新增样片模式，会员抢先体验",
-        "url": "https://www.ithome.com/1/041/808.htm",
+        "title": "联想 AI 主机 P7 明日正式首发：此芯 P1 SoC + 后摩 M50 dNPU",
+        "url": "https://www.ithome.com/1/041/973.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-14T15:11:09.000Z",
-        "summary": "IT之家 12 月 14 日消息，快手可灵 AI 今晚宣布，可灵视频模型 Kling 4.5 Preview 面向会员开放体验，并向部分企业客户与开发者开放 API 接入，同时支持 MCP 和 CLI 调用。 据介绍，Kling 4.5 Preview 的核心亮点如下： 45 秒直出，理解与叙事能力进阶： 一次最长生成 45 秒，铺垫、推进、转折都放得下。理解力也更强：16,000 token 的提示词同时安排镜头顺序、画面特征、人物动作和叙事节奏，也能照着执行；没写到的部…",
+        "publishedAt": "2026-12-15T04:01:07.000Z",
+        "summary": "IT之家 12 月 15 日消息，联想 (Lenovo) 现已宣布， 联想 AI 主机 P7 将于 12 月 16 日在联想官网首发上市 。该迷你主机产品的技术预览版此前已有过销售。 联想 AI 主机 P7 采用异构设计， 结合了此芯 P1 SoC、后摩漫界 M50 dNPU 。前者提供 12 核 CPU、Cortex-A520 GPU、45TOPS NPU；后者则拥有 160 TOPS INT8 算力，配备独立内存。两者相结合，支持 100B 模型本地运行。",
         "badge": "IT之家"
       },
       {
@@ -434,63 +433,54 @@
         "signal": "已遭利用 · 整改期限 2026-12-23"
       },
       {
-        "id": "ai-google-deepmind-bc6025967d0f52e6",
+        "id": "ai-hugging-face-413991a54afca56a",
         "category": "ai",
-        "title": "Nano Banana 3 brings precise creative control to your images",
-        "url": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-12-08T14:20:38.000Z",
-        "badge": "Google DeepMind"
-      },
-      {
-        "id": "hn-50892628",
-        "category": "dev",
-        "title": "Agent Orange Associated with Higher Myelodysplastic Syndromes in Vietnam Vets",
-        "url": "https://news.med.miami.edu/agent-orange-exposure-higher-risk-myelodysplastic-syndromes-vietnam-veterans/",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-14T16:45:03.000Z",
-        "badge": "HN",
-        "signal": "15 分 · 2 评论"
-      },
-      {
-        "id": "cn-toutiao-7719134098505564698",
-        "category": "cn",
-        "title": "G20峰会两只中国媒体包同框",
-        "url": "https://www.toutiao.com/trending/7719134098505564698/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719134098505564698%22%2C%22hot_board_impr_id%22%3A%222026121501234945DE8E77C52585C0B17E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22G20%E5%B3%B0%E4%BC%9A%E4%B8%A4%E5%8F%AA%E4%B8%AD%E5%9B%BD%E5%AA%92%E4%BD%93%E5%8C%85%E5%90%8C%E6%A1%86%22%7D&rank=&style_id=40132&topic_id=7719134098505564698",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "52,405,880 热度"
-      },
-      {
-        "id": "github-advisory-ghsa-p8mc-r577-q897",
-        "category": "security",
-        "title": "convex: Cross-origin exposure of anonymous deployment keys enables local code execution",
-        "url": "https://github.com/advisories/GHSA-p8mc-r577-q897",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-12T00:38:49.000Z",
-        "summary": "## Summary **Fix: update to `convex@1.48.0` or later and restart `npx convex dev`.** From `convex` 1.22.0 to 1.40.0, `npx convex dev` in anonymous mode (including agent mode) started a local HTTP server that returned the URL and admin key …",
-        "badge": "GHSA-P8MC-R577-Q897",
-        "signal": "HIGH · CVSS 0.0"
-      },
-      {
-        "id": "ai-hugging-face-33270ab39ee3c0db",
-        "category": "ai",
-        "title": "Training the next Olmo with Google Cloud TPUs",
-        "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+        "title": "The Open Data Behind Nemotron Models",
+        "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
         "source": "Hugging Face",
-        "publishedAt": "2026-12-10T15:05:52.000Z",
+        "publishedAt": "2026-12-10T19:15:09.000Z",
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1264673",
+        "id": "hn-50899849",
         "category": "dev",
-        "title": "开源个 9MB 单文件 Go+SQLite 多智能体共享记忆引擎 l5mem（支持 MCP、任务队列，压测 100 万条 9.4ms）",
-        "url": "https://www.v2ex.com/t/1264673",
+        "title": "Haiku Activity and Contract Report, November 2026",
+        "url": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-15T01:41:33.000Z",
+        "badge": "HN",
+        "signal": "48 分 · 13 评论"
+      },
+      {
+        "id": "cn-toutiao-7718049842132173362",
+        "category": "cn",
+        "title": "派出所所长跳水破窗搜救落水车辆",
+        "url": "https://www.toutiao.com/trending/7718049842132173362/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227718049842132173362%22%2C%22hot_board_impr_id%22%3A%2220261215131023B15D2594D91747707C5D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B4%BE%E5%87%BA%E6%89%80%E6%89%80%E9%95%BF%E8%B7%B3%E6%B0%B4%E7%A0%B4%E7%AA%97%E6%90%9C%E6%95%91%E8%90%BD%E6%B0%B4%E8%BD%A6%E8%BE%86%22%7D&rank=&style_id=40132&topic_id=7718049842132173362",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "25,131,584 热度"
+      },
+      {
+        "id": "github-advisory-ghsa-579h-4cfp-fh53",
+        "category": "security",
+        "title": "convex-dev/auth: Unauthorized cross-table document modification via caller-controlled IDs",
+        "url": "https://github.com/advisories/GHSA-579h-4cfp-fh53",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-14T16:11:20.000Z",
+        "summary": "### Impact An unauthenticated caller could delete or modify a document in any table by ID. Convex IDs can't be guessed, but are often available within apps that query data. ### Patches Upgrading to v0.0.96 closes the attack vector with no …",
+        "badge": "GHSA-579H-4CFP-FH53",
+        "signal": "HIGH · CVSS 7.5"
+      },
+      {
+        "id": "v2ex-1264756",
+        "category": "dev",
+        "title": "你们的城市有开源项目评定人才认定？",
+        "url": "https://www.v2ex.com/t/1264756",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-14T13:28:10.000Z",
-        "summary": "GitHub： https://github.com/rffanlab/l5mem 最近一直在折腾本地多智能体（手里同时跑着 Hermes 、InfoCollector 、白泽，平时自己还用 Claude ），用久了发现四个特别烦人的痛点： 各说各话 ：每个 Agent 自己记一套上下文，Hermes 知道的事，Claude 和其他脚本完全不知道。 记忆会过时 ：去年的价格、上个月的判断早就失效了，但普通记忆库只会越积越脏，也不敢随便删。 不想部署一大坨重组件 ：个人或小团…",
+        "publishedAt": "2026-12-15T02:21:39.000Z",
+        "summary": "人才认定 500 差了 300…可惜了，你们的城市也有类似的吗？坐标宁波 https://github.com/dromara/fast-request ，IDEA 版 Postman，但是似乎现在用 IDEA 的人少了很多，当时也掀起过一阵波澜 :sweat_smile: 如果同在一个城市，可以帮你举荐",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "8 回复"
       }
     ]
   },
@@ -507,8 +497,8 @@
         "url": "https://github.com/heygen-com/hyperframes",
         "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
         "language": "TypeScript",
-        "stars": 103545,
-        "starsToday": 2731
+        "stars": 104850,
+        "starsToday": 1514
       },
       {
         "id": "github-c0524b8a4609ea7c",
@@ -517,8 +507,8 @@
         "url": "https://github.com/mksglu/context-mode",
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
-        "stars": 40096,
-        "starsToday": 1524
+        "stars": 40517,
+        "starsToday": 1527
       },
       {
         "id": "github-d10ab76383a79114",
@@ -527,8 +517,8 @@
         "url": "https://github.com/abhinavxd/libredesk",
         "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
         "language": "Go",
-        "stars": 4787,
-        "starsToday": 773
+        "stars": 5098,
+        "starsToday": 768
       },
       {
         "id": "github-4793bfd7cc677cb8",
@@ -537,8 +527,8 @@
         "url": "https://github.com/horizon-rust/horizon",
         "description": "Minecraft 26.3 rewritten in Rust.",
         "language": "Rust",
-        "stars": 12599,
-        "starsToday": 131
+        "stars": 13157,
+        "starsToday": 85
       },
       {
         "id": "github-f46db908d399b15c",
@@ -547,8 +537,8 @@
         "url": "https://github.com/openai/skills",
         "description": "Skills Catalog for Codex",
         "language": "Python",
-        "stars": 29744,
-        "starsToday": 185
+        "stars": 29968,
+        "starsToday": 95
       },
       {
         "id": "github-cc418404c0b64cdf",
@@ -557,8 +547,8 @@
         "url": "https://github.com/Alishahryar1/free-claude-code",
         "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
         "language": "Python",
-        "stars": 79833,
-        "starsToday": 500
+        "stars": 80146,
+        "starsToday": 496
       },
       {
         "id": "github-a7cac91a984bf037",
@@ -567,8 +557,8 @@
         "url": "https://github.com/twobirdsfly/Hentai-Park",
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
-        "stars": 14701,
-        "starsToday": 3388
+        "stars": 15607,
+        "starsToday": 3377
       },
       {
         "id": "github-761823802491adf3",
@@ -577,8 +567,8 @@
         "url": "https://github.com/AlexsJones/llmfit",
         "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
-        "stars": 40642,
-        "starsToday": 553
+        "stars": 40858,
+        "starsToday": 547
       },
       {
         "id": "github-57a3b4915f8e4de6",
@@ -587,8 +577,8 @@
         "url": "https://github.com/KeygraphHQ/shannon",
         "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
-        "stars": 53918,
-        "starsToday": 672
+        "stars": 54196,
+        "starsToday": 673
       },
       {
         "id": "github-bfef0c14f46af5da",
@@ -597,10 +587,10 @@
         "url": "https://github.com/NousResearch/hermes-agent",
         "description": "The agent that grows with you",
         "language": "Python",
-        "stars": 272128,
-        "starsToday": 676
+        "stars": 272407,
+        "starsToday": 671
       }
     ],
-    "updatedAt": "2026-12-14T17:23:50.178Z"
+    "updatedAt": "2026-12-15T05:10:24.065Z"
   }
 }
