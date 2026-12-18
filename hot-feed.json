@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T18:55:47.044Z",
+  "generatedAt": "2026-12-18T22:48:40.520Z",
   "intelligence": {
-    "updatedAt": "2026-12-18T18:55:47.044Z",
+    "updatedAt": "2026-12-18T22:48:40.520Z",
     "items": [
       {
         "id": "cn-item-86e1f97846524fa9",
@@ -26,13 +26,13 @@
         "signal": "已遭利用 · 整改期限 2026-12-20"
       },
       {
-        "id": "ai-openai-88243b2551bd3a7b",
+        "id": "ai-openai-88f5bfc0a828ea1a",
         "category": "ai",
-        "title": "How we built Intelligent UI in ChatGPT",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+        "url": "https://openai.com/index/human-oversight-of-ai-research",
         "source": "OpenAI",
-        "publishedAt": "2026-12-18T08:00:00.000Z",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "publishedAt": "2026-12-18T11:30:00.000Z",
+        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
         "badge": "OpenAI"
       },
       {
@@ -43,7 +43,7 @@
         "source": "Hacker News",
         "publishedAt": "2026-12-18T18:06:01.000Z",
         "badge": "HN",
-        "signal": "190 分 · 61 评论"
+        "signal": "729 分 · 226 评论"
       },
       {
         "id": "cn-it-30dd089c7018698e",
@@ -56,15 +56,15 @@
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-w2xj-4v44-6rqr",
+        "id": "github-advisory-ghsa-m257-f4fp-gr9f",
         "category": "security",
-        "title": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-        "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+        "title": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
+        "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T17:58:43.000Z",
-        "summary": "### Overview Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two sep…",
-        "badge": "GHSA-W2XJ-4V44-6RQR",
-        "signal": "HIGH · CVSS 8.8"
+        "publishedAt": "2026-12-18T19:21:17.000Z",
+        "summary": "## Summary The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types includ…",
+        "badge": "CVE-2026-61657",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-google-deepmind-f2fa605e58ec3ccf",
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1265837",
+        "id": "v2ex-1265842",
         "category": "dev",
-        "title": "agent 开发就跟最开始的提示词工程一样搞笑",
-        "url": "https://www.v2ex.com/t/1265837",
+        "title": "牛马开始干活了",
+        "url": "https://www.v2ex.com/t/1265842",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T16:59:58.000Z",
-        "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
+        "publishedAt": "2026-12-18T19:26:11.000Z",
+        "summary": "原图预览",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "0 回复"
       },
       {
         "id": "cn-toutiao-7720606975880970778",
         "category": "cn",
         "title": "中纪委连打两“虎”",
-        "url": "https://www.toutiao.com/trending/7720606975880970778/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720606975880970778%22%2C%22hot_board_impr_id%22%3A%2220261219025546975D5963C1B8A93D3B1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%A4%E2%80%9C%E8%99%8E%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7720606975880970778",
+        "url": "https://www.toutiao.com/trending/7720606975880970778/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720606975880970778%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%A4%E2%80%9C%E8%99%8E%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7720606975880970778",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "8,752,266 热度"
+        "signal": "9,428,835 热度"
       },
       {
         "id": "cisa-kev-cve-2026-154269",
@@ -116,14 +116,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50951237",
+        "id": "hn-50957517",
         "category": "dev",
-        "title": "Long Live Anna's Archive",
-        "url": "https://murugappan.com/long-live-annas-archive/",
+        "title": "Muse Glimmer 30B",
+        "url": "https://dev.meta.ai/models/muse-glimmer",
         "source": "Hacker News",
-        "publishedAt": "2026-12-18T13:33:32.000Z",
+        "publishedAt": "2026-12-18T21:24:54.000Z",
         "badge": "HN",
-        "signal": "897 分 · 244 评论"
+        "signal": "118 分 · 32 评论"
       },
       {
         "id": "cn-item-f8ce1fb032e633f2",
@@ -136,36 +136,36 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-5948-5q78-cvg6",
+        "id": "github-advisory-ghsa-w2xj-4v44-6rqr",
         "category": "security",
-        "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-        "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+        "title": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
+        "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T17:39:45.000Z",
-        "summary": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organ…",
-        "badge": "GHSA-5948-5Q78-CVG6",
-        "signal": "HIGH · CVSS 8.7"
+        "publishedAt": "2026-12-18T17:58:43.000Z",
+        "summary": "### Overview Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two sep…",
+        "badge": "GHSA-W2XJ-4V44-6RQR",
+        "signal": "HIGH · CVSS 8.8"
       },
       {
-        "id": "ai-openai-59a3bc9939b05d6b",
+        "id": "ai-openai-88243b2551bd3a7b",
         "category": "ai",
-        "title": "Introducing GPT-Live-1.2 with full-duplex video",
-        "url": "https://openai.com/index/introducing-gpt-live-1-2",
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
         "source": "OpenAI",
         "publishedAt": "2026-12-18T08:00:00.000Z",
-        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1265817",
+        "id": "v2ex-1265837",
         "category": "dev",
-        "title": "朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示",
-        "url": "https://www.v2ex.com/t/1265817",
+        "title": "agent 开发就跟最开始的提示词工程一样搞笑",
+        "url": "https://www.v2ex.com/t/1265837",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T13:11:27.000Z",
-        "summary": "先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。 一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？微信没有原生接口，翻过几个三方库，又总是担心玩脱——封号、信息泄漏，都有可能。 说到信息泄漏，我突然想起…",
+        "publishedAt": "2026-12-18T16:59:58.000Z",
+        "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "3 回复"
       },
       {
         "id": "cn-it-0a0c9f610f87c13d",
@@ -198,35 +198,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1265785",
+        "id": "hn-50957204",
         "category": "dev",
-        "title": "有没有经常把图片交给大模型，图片多了是不是很慢？",
-        "url": "https://www.v2ex.com/t/1265785",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T10:07:38.000Z",
-        "summary": "有没有经常把图片交给大模型，图片多了是不是很慢？ 我做了个图片本地桥接的功能，用国内轻量模型测试模型单个请求耗时由原来的 10 秒 降了 80% 到 2 秒，这样一个任何很多轮会话可以节省很多时间 项目地址： https://github.com/liliangshan/ai-image-bridge/releases",
-        "badge": "程序员",
-        "signal": "0 回复"
+        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-18T20:56:56.000Z",
+        "badge": "HN",
+        "signal": "100 分 · 22 评论"
       },
       {
         "id": "cn-toutiao-7720642398094626358",
         "category": "cn",
         "title": "日本7.2级强震画面：监控镜头明显晃动",
-        "url": "https://www.toutiao.com/trending/7720642398094626358/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720642398094626358%22%2C%22hot_board_impr_id%22%3A%2220261219025546975D5963C1B8A93D3B1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC7.2%E7%BA%A7%E5%BC%BA%E9%9C%87%E7%94%BB%E9%9D%A2%EF%BC%9A%E7%9B%91%E6%8E%A7%E9%95%9C%E5%A4%B4%E6%98%8E%E6%98%BE%E6%99%83%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7720642398094626358",
+        "url": "https://www.toutiao.com/trending/7720642398094626358/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720642398094626358%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC7.2%E7%BA%A7%E5%BC%BA%E9%9C%87%E7%94%BB%E9%9D%A2%EF%BC%9A%E7%9B%91%E6%8E%A7%E9%95%9C%E5%A4%B4%E6%98%8E%E6%98%BE%E6%99%83%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7720642398094626358",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "7,919,378 热度"
+        "signal": "8,531,563 热度"
       },
       {
-        "id": "github-advisory-ghsa-w8m6-r35w-9xrq",
+        "id": "github-advisory-ghsa-5948-5q78-cvg6",
         "category": "security",
-        "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
-        "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+        "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+        "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T22:23:37.000Z",
-        "summary": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array fro…",
-        "badge": "CVE-2026-59872",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-18T17:39:45.000Z",
+        "summary": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organ…",
+        "badge": "GHSA-5948-5Q78-CVG6",
+        "signal": "HIGH · CVSS 8.7"
       },
       {
         "id": "ai-hugging-face-69748ed582278ac1",
@@ -238,14 +237,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50953587",
+        "id": "v2ex-1265817",
         "category": "dev",
-        "title": "Gemini Helium",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-18T16:33:12.000Z",
-        "badge": "HN",
-        "signal": "324 分 · 279 评论"
+        "title": "朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示",
+        "url": "https://www.v2ex.com/t/1265817",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-18T13:11:27.000Z",
+        "summary": "先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。 一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？微信没有原生接口，翻过几个三方库，又总是担心玩脱——封号、信息泄漏，都有可能。 说到信息泄漏，我突然想起…",
+        "badge": "程序员",
+        "signal": "0 回复"
       },
       {
         "id": "cn-item-a74a282e7299f992",
@@ -269,25 +269,24 @@
         "signal": "已遭利用 · 整改期限 2026-12-19"
       },
       {
-        "id": "ai-openai-d83a856607b58afd",
+        "id": "ai-openai-59a3bc9939b05d6b",
         "category": "ai",
-        "title": "Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
+        "title": "Introducing GPT-Live-1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2",
         "source": "OpenAI",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "publishedAt": "2026-12-18T08:00:00.000Z",
+        "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1265765",
+        "id": "hn-50957123",
         "category": "dev",
-        "title": "大佬们有做过 ios AB 页的吗？A 页原生 APP，B 页嵌入 H5 链接",
-        "url": "https://www.v2ex.com/t/1265765",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T09:25:37.000Z",
-        "summary": "提交审核默认显示 A 页的 APP，用接口开关展示 B 页的 H5 这种方式是主流的避审方式吗？ 公司要做，我毫无头绪，只知道审核很严格 -_-",
-        "badge": "程序员",
-        "signal": "6 回复"
+        "title": "New versions of CockroachDB are going to be closed source",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-18T20:50:26.000Z",
+        "badge": "HN",
+        "signal": "118 分 · 79 评论"
       },
       {
         "id": "cn-it-8f72ad0c6ef45b93",
@@ -300,15 +299,15 @@
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-v8x5-rchq-jr47",
+        "id": "github-advisory-ghsa-w8m6-r35w-9xrq",
         "category": "security",
-        "title": "fulgur denial of service via quadratic style processing",
-        "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
+        "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
+        "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T20:43:17.000Z",
-        "summary": "`fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.6.0 up to (but not including) the patched release, resolving the containing block for absolutely-position…",
-        "badge": "CVE-2026-68540",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-17T22:23:37.000Z",
+        "summary": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array fro…",
+        "badge": "CVE-2026-59872",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-6b2e7b3a5c370fec",
@@ -320,23 +319,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50951711",
+        "id": "v2ex-1265785",
         "category": "dev",
-        "title": "Contabo got pwned. How bad is it? They'd like to know too",
-        "url": "https://chalmovsky.com/posts/contabo",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-18T14:10:45.000Z",
-        "badge": "HN",
-        "signal": "232 分 · 52 评论"
+        "title": "有没有经常把图片交给大模型，图片多了是不是很慢？",
+        "url": "https://www.v2ex.com/t/1265785",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-18T10:07:38.000Z",
+        "summary": "有没有经常把图片交给大模型，图片多了是不是很慢？ 我做了个图片本地桥接的功能，用国内轻量模型测试模型单个请求耗时由原来的 10 秒 降了 80% 到 2 秒，这样一个任何很多轮会话可以节省很多时间 项目地址： https://github.com/liliangshan/ai-image-bridge/releases",
+        "badge": "程序员",
+        "signal": "0 回复"
       },
       {
         "id": "cn-toutiao-7720170047288659497",
         "category": "cn",
         "title": "三张图读懂中央农村工作会议",
-        "url": "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%2220261219025546975D5963C1B8A93D3B1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
+        "url": "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "7,165,750 热度"
+        "signal": "7,719,677 热度"
       },
       {
         "id": "cisa-kev-cve-2024-3157",
@@ -359,15 +359,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1265758",
+        "id": "hn-50956530",
         "category": "dev",
-        "title": "(windows 客户端+web)的 QQ 授权登录 对资质的要求 是否比 微信授权登录 要简单呢？",
-        "url": "https://www.v2ex.com/t/1265758",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T09:17:00.000Z",
-        "summary": "用 QQ 开发者权限，不注册公司，只有国内 icp/公安备案域名 可以吗？",
-        "badge": "程序员",
-        "signal": "1 回复"
+        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+        "url": "https://github.com/V3sr/chonk.cpp",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-18T19:57:18.000Z",
+        "badge": "HN",
+        "signal": "137 分 · 51 评论"
       },
       {
         "id": "cn-item-5a43c4bfa5e6813d",
@@ -380,35 +379,36 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-qc22-rmgc-vg94",
+        "id": "github-advisory-ghsa-x786-6gw9-p85p",
         "category": "security",
-        "title": "MONAILabel: Path traversal in datastore upload endpoints allows arbitrary file write",
-        "url": "https://github.com/advisories/GHSA-qc22-rmgc-vg94",
+        "title": "Node.js: V8's JSON parser has a use-after-free",
+        "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-16T21:47:55.000Z",
-        "summary": "Originally reported by @aws-sec-vdp at https://github.com/Project-MONAI/MONAI/security/advisories/GHSA-cxx7-378q-5622 Solved here (https://github.com/Project-MONAI/MONAILabel/pull/1915) and re-reported to generate CVE in the correct reposi…",
-        "badge": "CVE-2026-133968",
-        "signal": "CRITICAL · CVSS 0.0"
+        "publishedAt": "2026-12-17T21:34:47.000Z",
+        "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::P…",
+        "badge": "CVE-2026-143945",
+        "signal": "CRITICAL · CVSS 9.8"
       },
       {
-        "id": "ai-openai-87588e29dd0215bb",
+        "id": "ai-openai-d83a856607b58afd",
         "category": "ai",
-        "title": "Global post-election report",
-        "url": "https://openai.com/index/global-post-election-report",
+        "title": "Market beyond your means",
+        "url": "https://openai.com/index/market-beyond-your-means",
         "source": "OpenAI",
-        "publishedAt": "2026-12-17T17:00:00.000Z",
-        "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50952346",
+        "id": "v2ex-1265765",
         "category": "dev",
-        "title": "Run Gemma 4 faster on desktop with new LiteRT accelerators",
-        "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-18T14:57:47.000Z",
-        "badge": "HN",
-        "signal": "69 分 · 21 评论"
+        "title": "大佬们有做过 ios AB 页的吗？A 页原生 APP，B 页嵌入 H5 链接",
+        "url": "https://www.v2ex.com/t/1265765",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-18T09:25:37.000Z",
+        "summary": "提交审核默认显示 A 页的 APP，用接口开关展示 B 页的 H5 这种方式是主流的避审方式吗？ 公司要做，我毫无头绪，只知道审核很严格 -_-",
+        "badge": "程序员",
+        "signal": "6 回复"
       },
       {
         "id": "cn-it-a57bd75a8c33cd57",
@@ -441,35 +441,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1265750",
+        "id": "hn-50957839",
         "category": "dev",
-        "title": "手头 Claude Ultra / Google Ultra / ChatGPT 周期末尾常有富余额度，免费帮 V 友的开源项目修 Bug / 提 PR",
-        "url": "https://www.v2ex.com/t/1265750",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T08:58:21.000Z",
-        "summary": "开了 Claude Ultra、Google Ultra 和 ChatGPT 几个订阅，平时重度写代码，但到了每个周期最后几天还是经常用不完，过期清零挺可惜的。 与其浪费，不如把这些富余额度回馈给开源社区。如果你正在维护开源项目，有积压的缺陷、缺单元测试、难定位的 Bug 或者希望做一次深度排查 / Code Review，欢迎直接在回复里留下： GitHub 仓库链接 具体诉求（例如：某个 Issue/Bug 复现方式、想补哪个模块的测试、需要排查什么性能/内存问题等） …",
-        "badge": "程序员",
-        "signal": "16 回复"
+        "title": "Immich v4.0 Release",
+        "url": "https://immich.app/blog/v4.0.0-release",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-18T21:51:46.000Z",
+        "badge": "HN",
+        "signal": "32 分 · 4 评论"
       },
       {
-        "id": "cn-toutiao-7720640268008951334",
+        "id": "cn-toutiao-7720134483324043786",
         "category": "cn",
-        "title": "武汉交警提示：非必要不出门",
-        "url": "https://www.toutiao.com/trending/7720640268008951334/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720640268008951334%22%2C%22hot_board_impr_id%22%3A%2220261219025546975D5963C1B8A93D3B1C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E6%B1%89%E4%BA%A4%E8%AD%A6%E6%8F%90%E7%A4%BA%EF%BC%9A%E9%9D%9E%E5%BF%85%E8%A6%81%E4%B8%8D%E5%87%BA%E9%97%A8%22%7D&rank=&style_id=40132&topic_id=7720640268008951334",
+        "title": "普京与泽连斯基做出罕见政治表态",
+        "url": "https://www.toutiao.com/trending/7720134483324043786/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720134483324043786%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%99%AE%E4%BA%AC%E4%B8%8E%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%81%9A%E5%87%BA%E7%BD%95%E8%A7%81%E6%94%BF%E6%B2%BB%E8%A1%A8%E6%80%81%22%7D&rank=&style_id=40132&topic_id=7720134483324043786",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "6,483,838 热度"
+        "signal": "6,985,053 热度"
       },
       {
-        "id": "github-advisory-ghsa-v267-gpq6-pvhv",
+        "id": "github-advisory-ghsa-v8x5-rchq-jr47",
         "category": "security",
-        "title": "vllm: Oversized images can exhaust server memory and disrupt service",
-        "url": "https://github.com/advisories/GHSA-v267-gpq6-pvhv",
+        "title": "fulgur denial of service via quadratic style processing",
+        "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-16T18:30:48.000Z",
-        "summary": "## Summary The vLLM multimodal image loader can exhaust server memory when it decodes an image with excessive dimensions. Deployments that accept user-supplied images are affected. ## Details The loader opened images with Pillow and procee…",
-        "badge": "CVE-2026-59719",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-17T20:43:17.000Z",
+        "summary": "`fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.6.0 up to (but not including) the patched release, resolving the containing block for absolutely-position…",
+        "badge": "CVE-2026-68540",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-hugging-face-ee706ac258555a12",
@@ -479,6 +478,17 @@
         "source": "Hugging Face",
         "publishedAt": "2026-12-17T17:52:43.000Z",
         "badge": "Hugging Face"
+      },
+      {
+        "id": "v2ex-1265758",
+        "category": "dev",
+        "title": "(windows 客户端+web)的 QQ 授权登录 对资质的要求 是否比 微信授权登录 要简单呢？",
+        "url": "https://www.v2ex.com/t/1265758",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-18T09:17:00.000Z",
+        "summary": "用 QQ 开发者权限，不注册公司，只有国内 icp/公安备案域名 可以吗？",
+        "badge": "程序员",
+        "signal": "1 回复"
       }
     ]
   },
@@ -495,7 +505,7 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 351877,
+        "stars": 351987,
         "starsToday": 1242
       },
       {
@@ -505,7 +515,7 @@
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars": 3740,
+        "stars": 3942,
         "starsToday": 768
       },
       {
@@ -515,7 +525,7 @@
         "url": "https://github.com/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
-        "stars": 11915,
+        "stars": 11967,
         "starsToday": 1117
       },
       {
@@ -525,7 +535,7 @@
         "url": "https://github.com/php/php-src",
         "description": "The PHP Interpreter",
         "language": "C",
-        "stars": 41966,
+        "stars": 41976,
         "starsToday": 41
       },
       {
@@ -535,7 +545,7 @@
         "url": "https://github.com/google-gemini/gemini-skills",
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "stars": 6496,
+        "stars": 6548,
         "starsToday": 711
       },
       {
@@ -545,7 +555,7 @@
         "url": "https://github.com/commaai/openpilot",
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
-        "stars": 65749,
+        "stars": 65814,
         "starsToday": 715
       },
       {
@@ -555,7 +565,7 @@
         "url": "https://github.com/shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
-        "stars": 73340,
+        "stars": 73492,
         "starsToday": 1179
       },
       {
@@ -565,7 +575,7 @@
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 340330,
+        "stars": 340409,
         "starsToday": 715
       },
       {
@@ -575,7 +585,7 @@
         "url": "https://github.com/unitycatalog/unitycatalog",
         "description": "Open, Multi-modal Catalog for Data & AI",
         "language": "Java",
-        "stars": 3890,
+        "stars": 3979,
         "starsToday": 112
       },
       {
@@ -585,10 +595,10 @@
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars": 10437,
+        "stars": 10526,
         "starsToday": 16
       }
     ],
-    "updatedAt": "2026-12-18T18:55:47.044Z"
+    "updatedAt": "2026-12-18T22:48:40.520Z"
   }
 }
