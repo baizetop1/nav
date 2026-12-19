@@ -1,29 +1,29 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-18T22:48:40.520Z",
+  "generatedAt": "2026-12-19T02:12:48.961Z",
   "intelligence": {
-    "updatedAt": "2026-12-18T22:48:40.520Z",
+    "updatedAt": "2026-12-19T02:12:48.961Z",
     "items": [
       {
-        "id": "cn-item-86e1f97846524fa9",
+        "id": "cn-item-84140010f7c58747",
         "category": "cn",
-        "title": "中国官方连打“虎”：张灼华被开除公职、梁潮平被开除党籍",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751324.shtml",
+        "title": "三部门通报尊界V800汽车制动踏板总成支架断裂问题调查情况",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751474.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-18T13:00:55.000Z",
-        "summary": "中新社北京12月18日电 中央纪委国家监委18日通报连打“虎”。其中，湖南省政协原副主席张灼华严重职务违法被开除公职，中国民航局原党组成员、纪检组组长梁潮平严重违纪违法被开除党籍。",
+        "publishedAt": "2026-12-19T01:27:24.000Z",
+        "summary": "中新网12月19日电 据“工信微报”微信公众号消息，针对网络反映的尊界V800汽车制动踏板总成支架断裂问题，2026年10月15日，工业和信息化部、中央网信办、市场监管总局(以下统称三部门)在前期调查工作基础上，成立联合调查组，认真细致开展核查和技术分析论证，形成了调查结论。现通报如下：",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-151754",
+        "id": "cisa-kev-cve-2026-152070",
         "category": "security",
-        "title": "Barracuda Networks Email Security Gateway (ESG)：Barracuda Email Security Gateway OS Command Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-151754",
+        "title": "Acronis Acronis Backup：Acronis Backup Improper Authorization Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Barracuda Email Security Gateway (ESG) contains an OS command injection vulnerability that allows an unauthenticated remote attacker with access to the web interface to execute arbitrary operating system commands. Successful exploitation m…",
-        "badge": "CVE-2026-151754",
-        "signal": "已遭利用 · 整改期限 2026-12-20"
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collectioon that allows for local privilege escalation.",
+        "badge": "CVE-2026-152070",
+        "signal": "已遭利用 · 整改期限 2027-01-01"
       },
       {
         "id": "ai-openai-88f5bfc0a828ea1a",
@@ -36,6 +36,86 @@
         "badge": "OpenAI"
       },
       {
+        "id": "hn-50958822",
+        "category": "dev",
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-18T23:17:24.000Z",
+        "badge": "HN",
+        "signal": "251 分 · 63 评论"
+      },
+      {
+        "id": "cn-it-95f5cf67f9e780b1",
+        "category": "cn",
+        "title": "“尊界 V800 事件”调查结果发布，央视详解如何明确断裂原因是在结构强度设计上",
+        "url": "https://www.ithome.com/1/044/392.htm",
+        "source": "IT之家",
+        "publishedAt": "2026-12-19T01:52:59.000Z",
+        "summary": "IT之家 12 月 19 日消息，据央视新闻报道，日前，国内某平台发布视频，三台尊界 V800 在每小时 100 公里到 0 紧急制动测试中，出现制动踏板支架断裂，迅速引发广泛关注。今天，工业和信息化部、中央网信办、市场监管总局联合成立的调查组公布了此次事件的调查结果。 调查结果显示， 制动踏板“结构强度设计”存在问题，是导致此次断裂的原因 ；同时，制造工艺没有问题，包括环境与老化也不是事件的成因。 央视新闻报道也详细揭秘了如何明确断裂原因是在结构强度设计上。针对本次事件通…",
+        "badge": "IT之家"
+      },
+      {
+        "id": "github-advisory-ghsa-r86g-382c-jjp2",
+        "category": "security",
+        "title": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
+        "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+        "source": "GitHub Advisory",
+        "publishedAt": "2026-12-18T23:13:21.000Z",
+        "summary": "The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces. ### Details The current blacklist includes common private ranges but …",
+        "badge": "CVE-2026-34583",
+        "signal": "HIGH · CVSS 7.5"
+      },
+      {
+        "id": "ai-google-deepmind-f2fa605e58ec3ccf",
+        "category": "ai",
+        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-16T20:03:38.000Z",
+        "badge": "Google DeepMind"
+      },
+      {
+        "id": "v2ex-1265850",
+        "category": "dev",
+        "title": "JEPA 表征王的项目开源了 https://github.com/zju3dv/SADL",
+        "url": "https://www.v2ex.com/t/1265850",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-19T00:57:20.000Z",
+        "summary": "https://github.com/zju3dv/SADL",
+        "badge": "程序员",
+        "signal": "0 回复"
+      },
+      {
+        "id": "cn-toutiao-7719835763316113434",
+        "category": "cn",
+        "title": "尊界刹车踏板断裂原因公布",
+        "url": "https://www.toutiao.com/trending/7719835763316113434/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719835763316113434%22%2C%22hot_board_impr_id%22%3A%22202612191012485A105D42099F37AE1344%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%B0%8A%E7%95%8C%E5%88%B9%E8%BD%A6%E8%B8%8F%E6%9D%BF%E6%96%AD%E8%A3%82%E5%8E%9F%E5%9B%A0%E5%85%AC%E5%B8%83%22%7D&rank=&style_id=40132&topic_id=7719835763316113434",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "10,769,516 热度"
+      },
+      {
+        "id": "cisa-kev-cve-2026-152079",
+        "category": "security",
+        "title": "Acronis Acronis Backup：Acronis Backup OS Command Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
+        "source": "CISA KEV",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
+        "badge": "CVE-2026-152079",
+        "signal": "已遭利用 · 整改期限 2027-01-01"
+      },
+      {
+        "id": "ai-hugging-face-bfb1dfb3f52ab1a9",
+        "category": "ai",
+        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+        "source": "Hugging Face",
+        "publishedAt": "2026-12-18T05:00:13.000Z",
+        "badge": "Hugging Face"
+      },
+      {
         "id": "hn-50955002",
         "category": "dev",
         "title": "Anna's Archive Torrent Swarm Triage",
@@ -43,17 +123,17 @@
         "source": "Hacker News",
         "publishedAt": "2026-12-18T18:06:01.000Z",
         "badge": "HN",
-        "signal": "729 分 · 226 评论"
+        "signal": "893 分 · 278 评论"
       },
       {
-        "id": "cn-it-30dd089c7018698e",
+        "id": "cn-item-da11d78d39d6844e",
         "category": "cn",
-        "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-        "url": "https://www.ithome.com/1/044/345.htm",
-        "source": "IT之家",
-        "publishedAt": "2026-12-18T16:46:18.000Z",
-        "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 Tokens 7.5 美元 （现汇率约合 50.3 元人民币） Gemini Helium 拥有 100 万 Tokens 的上下文窗口。与上一代 Gemini Hydrogen 相…",
-        "badge": "IT之家"
+        "title": "江淮江南等地仍有雨雪冰冻天气 全国大部地区气温持续偏低",
+        "url": "https://www.chinanews.com.cn/sh/2026/12-19/10751471.shtml",
+        "source": "中新网要闻",
+        "publishedAt": "2026-12-19T01:19:29.000Z",
+        "summary": "中新网12月19日电 据中央气象台网站消息，昨日，安徽、湖北、湖南、贵州、陕西等地出现中到大雪，局地暴雪；安徽、浙江、福建等地出现大雨，局地暴雨。预计19日，江淮、江南等地仍有雨雪冰冻天气，安徽、浙江部分地区有强降雪，全国大部气温持续偏低，注意防范对交通运输、城市运行、能源供应、农业生产、人体健康等的不利影响。",
+        "badge": "中新网要闻"
       },
       {
         "id": "github-advisory-ghsa-m257-f4fp-gr9f",
@@ -67,13 +147,14 @@
         "signal": "HIGH · CVSS 7.5"
       },
       {
-        "id": "ai-google-deepmind-f2fa605e58ec3ccf",
+        "id": "ai-openai-88243b2551bd3a7b",
         "category": "ai",
-        "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-        "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-12-16T20:03:38.000Z",
-        "badge": "Google DeepMind"
+        "title": "How we built Intelligent UI in ChatGPT",
+        "url": "https://openai.com/index/how-we-built-intelligent-ui",
+        "source": "OpenAI",
+        "publishedAt": "2026-12-18T08:00:00.000Z",
+        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+        "badge": "OpenAI"
       },
       {
         "id": "v2ex-1265842",
@@ -87,53 +168,53 @@
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7720606975880970778",
+        "id": "cn-it-30dd78257b5ead2d",
         "category": "cn",
-        "title": "中纪委连打两“虎”",
-        "url": "https://www.toutiao.com/trending/7720606975880970778/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720606975880970778%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%AD%E7%BA%AA%E5%A7%94%E8%BF%9E%E6%89%93%E4%B8%A4%E2%80%9C%E8%99%8E%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7720606975880970778",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "9,428,835 热度"
+        "title": "Plus 用户每周 1 小时体验：ChatGPT 语音控电脑功能 Skydive 登陆微软 Win10/Win11",
+        "url": "https://www.ithome.com/1/044/391.htm",
+        "source": "IT之家",
+        "publishedAt": "2026-12-19T01:49:05.000Z",
+        "summary": "IT之家 12 月 19 日消息，@ChatGPT 今天（12 月 19 日）在 X 平台发布推文，宣布扩展 Skydive 语音控制模式， 在 macOS 系统之外，现已支持微软 Windows 10/Windows 11 系统。 OpenAI 于 12 月 14 日推出 Skydive 电脑交互体验，上线初期仅限于苹果 macOS 系统，用户用语音或文字下指令后，它就能在桌面上点击、输入和浏览，速度比 ChatGPT 原有的电脑操作功能快 10 倍以上。 在开放范围上，…",
+        "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-154269",
+        "id": "cisa-kev-cve-2026-146888",
         "category": "security",
-        "title": "Drupal Core：Drupal Core Missing Authorization Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-154269",
+        "title": "Mitel MiCollab：Mitel MiCollab OS Command Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Drupal Core contains a missing authorization vulnerability in the JSON:API component that does not sufficiently enforce access restrictions on certain data and values. An unauthenticated remote attacker could exploit this vulnerability to …",
-        "badge": "CVE-2026-154269",
-        "signal": "已遭利用 · 整改期限 2026-12-20"
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
+        "badge": "CVE-2026-146888",
+        "signal": "已遭利用 · 整改期限 2026-12-21"
       },
       {
-        "id": "ai-hugging-face-bfb1dfb3f52ab1a9",
+        "id": "ai-google-deepmind-ec20092f3711ddfa",
         "category": "ai",
-        "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-        "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-        "source": "Hugging Face",
-        "publishedAt": "2026-12-18T05:00:13.000Z",
-        "badge": "Hugging Face"
+        "title": "Advancing frontier cyber defense with Gemini Titanium",
+        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
+        "source": "Google DeepMind",
+        "publishedAt": "2026-12-16T16:00:35.000Z",
+        "badge": "Google DeepMind"
       },
       {
         "id": "hn-50957517",
         "category": "dev",
-        "title": "Muse Glimmer 30B",
+        "title": "Muse Glimmer 1.5",
         "url": "https://dev.meta.ai/models/muse-glimmer",
         "source": "Hacker News",
         "publishedAt": "2026-12-18T21:24:54.000Z",
         "badge": "HN",
-        "signal": "118 分 · 32 评论"
+        "signal": "319 分 · 97 评论"
       },
       {
-        "id": "cn-item-f8ce1fb032e633f2",
+        "id": "cn-toutiao-7720821416815398438",
         "category": "cn",
-        "title": "今年前11个月全国一般公共预算收入保持平稳增长",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751053.shtml",
-        "source": "中新网要闻",
-        "publishedAt": "2026-12-18T08:07:56.000Z",
-        "summary": "记者从财政部了解到，今年前11个月，全国一般公共预算收入20.96万亿元，同比增长4.5%，保持平稳增长。",
-        "badge": "中新网要闻"
+        "title": "江汽集团致歉",
+        "url": "https://www.toutiao.com/trending/7720821416815398438/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720821416815398438%22%2C%22hot_board_impr_id%22%3A%22202612191012485A105D42099F37AE1344%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B1%9F%E6%B1%BD%E9%9B%86%E5%9B%A2%E8%87%B4%E6%AD%89%22%7D&rank=&style_id=40132&topic_id=7720821416815398438",
+        "source": "今日头条",
+        "badge": "热榜",
+        "signal": "9,744,661 热度"
       },
       {
         "id": "github-advisory-ghsa-w2xj-4v44-6rqr",
@@ -147,14 +228,13 @@
         "signal": "HIGH · CVSS 8.8"
       },
       {
-        "id": "ai-openai-88243b2551bd3a7b",
+        "id": "ai-hugging-face-69748ed582278ac1",
         "category": "ai",
-        "title": "How we built Intelligent UI in ChatGPT",
-        "url": "https://openai.com/index/how-we-built-intelligent-ui",
-        "source": "OpenAI",
-        "publishedAt": "2026-12-18T08:00:00.000Z",
-        "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-        "badge": "OpenAI"
+        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+        "source": "Hugging Face",
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "badge": "Hugging Face"
       },
       {
         "id": "v2ex-1265837",
@@ -165,108 +245,28 @@
         "publishedAt": "2026-12-18T16:59:58.000Z",
         "summary": "RT,大模型发展这么快这种快餐职业真的能长久吗",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "10 回复"
       },
       {
-        "id": "cn-it-0a0c9f610f87c13d",
+        "id": "cn-item-533ea126a8563511",
         "category": "cn",
-        "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
-        "url": "https://www.ithome.com/1/044/344.htm",
-        "source": "IT之家",
-        "publishedAt": "2026-12-18T16:05:11.000Z",
-        "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。 领取链接： 《速速上菜！》 IT之家附《速速上菜！》游戏简介： 快拉上你的“最佳损友”来《速速上菜》开餐厅啦！ 速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以烹饪出一道独一无二又有趣的 Roguelite 菜肴。最多可供四名玩家白手起家打造并经营餐厅，体验包括选择餐盘、购买并放置电器等设备 —— 其中的一些还可被连接起来，帮助您打造超…",
-        "badge": "IT之家"
-      },
-      {
-        "id": "cisa-kev-cve-2026-133146",
-        "category": "security",
-        "title": "Ping Identity PingAM：Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-133146",
-        "source": "CISA KEV",
-        "publishedAt": "2026-12-17T00:00:00.000Z",
-        "summary": "Ping Identity PingAM contains an incomplete list of disallowed inputs vulnerability that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. The issue affects default,…",
-        "badge": "CVE-2026-133146",
-        "signal": "已遭利用 · 整改期限 2026-12-20"
-      },
-      {
-        "id": "ai-google-deepmind-ec20092f3711ddfa",
-        "category": "ai",
-        "title": "Advancing frontier cyber defense with Gemini Titanium",
-        "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/",
-        "source": "Google DeepMind",
-        "publishedAt": "2026-12-16T16:00:35.000Z",
-        "badge": "Google DeepMind"
-      },
-      {
-        "id": "hn-50957204",
-        "category": "dev",
-        "title": "Redis Confirms GitHub Breach: Hijacked Accounts Hit Signing Key",
-        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-18T20:56:56.000Z",
-        "badge": "HN",
-        "signal": "100 分 · 22 评论"
-      },
-      {
-        "id": "cn-toutiao-7720642398094626358",
-        "category": "cn",
-        "title": "日本7.2级强震画面：监控镜头明显晃动",
-        "url": "https://www.toutiao.com/trending/7720642398094626358/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720642398094626358%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%97%A5%E6%9C%AC7.2%E7%BA%A7%E5%BC%BA%E9%9C%87%E7%94%BB%E9%9D%A2%EF%BC%9A%E7%9B%91%E6%8E%A7%E9%95%9C%E5%A4%B4%E6%98%8E%E6%98%BE%E6%99%83%E5%8A%A8%22%7D&rank=&style_id=40132&topic_id=7720642398094626358",
-        "source": "今日头条",
-        "badge": "热榜",
-        "signal": "8,531,563 热度"
-      },
-      {
-        "id": "github-advisory-ghsa-5948-5q78-cvg6",
-        "category": "security",
-        "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-        "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
-        "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T17:39:45.000Z",
-        "summary": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organ…",
-        "badge": "GHSA-5948-5Q78-CVG6",
-        "signal": "HIGH · CVSS 8.7"
-      },
-      {
-        "id": "ai-hugging-face-69748ed582278ac1",
-        "category": "ai",
-        "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-        "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-        "source": "Hugging Face",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "badge": "Hugging Face"
-      },
-      {
-        "id": "v2ex-1265817",
-        "category": "dev",
-        "title": "朋友圈年鉴 skills--把一年的朋友圈，变成一次年终回忆的展示",
-        "url": "https://www.v2ex.com/t/1265817",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-18T13:11:27.000Z",
-        "summary": "先贴仓库地址： https://github.com/rogerzhu/wx-pyq-yearbook-skills 把一年的微信朋友圈变成「年终回忆四件套」： 叙事式 Markdown 总结 · 一月一屏「回忆播放」HTML · 朋友圈可发长图 + 九宫格 · 回忆播放视频。 一到年底，就能看到各大 App 扎堆给用户生成总结报告，我就想：朋友圈能不能也来一份年终总结？微信没有原生接口，翻过几个三方库，又总是担心玩脱——封号、信息泄漏，都有可能。 说到信息泄漏，我突然想起…",
-        "badge": "程序员",
-        "signal": "0 回复"
-      },
-      {
-        "id": "cn-item-a74a282e7299f992",
-        "category": "cn",
-        "title": "王毅将出席世界人工智能合作组织理事会全体会议",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-18/10751039.shtml",
+        "title": "封关一年，中外学者建言海南自贸港提速开放",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751460.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-18T07:54:57.000Z",
-        "summary": "外交部发言人宣布：",
+        "publishedAt": "2026-12-19T00:49:31.000Z",
+        "summary": "中新网海口12月19日电 (记者 王子谦)12月18日，海南自贸港全岛封关运作满一年。一年来，海南从“搭建制度框架”迈入“优化制度、落地见效”新阶段。立足新起点，多位学者建言海南如何提速制度型开放，加快吸引全球优质要素集聚，更好为中国高水平开放探路。",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2022-32793",
+        "id": "cisa-kev-cve-2026-146879",
         "category": "security",
-        "title": "Apple Multiple Products：Apple Multiple Products Out-of-Bounds Write Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2022-32793",
+        "title": "Mitel MiCollab：Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "summary": "Apple iOS, iPadOS, macOS, tvOS, and watchOS contain an out-of-bounds write vulnerability in the GPU Drivers component that may allow an application to disclose kernel memory.",
-        "badge": "CVE-2022-32793",
-        "signal": "已遭利用 · 整改期限 2026-12-19"
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality du…",
+        "badge": "CVE-2026-146879",
+        "signal": "已遭利用 · 整改期限 2026-12-21"
       },
       {
         "id": "ai-openai-59a3bc9939b05d6b",
@@ -279,35 +279,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50957123",
+        "id": "hn-50960160",
         "category": "dev",
-        "title": "New versions of CockroachDB are going to be closed source",
-        "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+        "title": "Muse Video 2",
+        "url": "https://dev.meta.ai/models/muse-video",
         "source": "Hacker News",
-        "publishedAt": "2026-12-18T20:50:26.000Z",
+        "publishedAt": "2026-12-19T01:23:13.000Z",
         "badge": "HN",
-        "signal": "118 分 · 79 评论"
+        "signal": "29 分 · 13 评论"
       },
       {
-        "id": "cn-it-8f72ad0c6ef45b93",
+        "id": "cn-it-3512efe9bc72599e",
         "category": "cn",
-        "title": "华为鸿蒙 HarmonyOS 7.0.0（API 26.0.0/1）设备量占比突破 90%",
-        "url": "https://www.ithome.com/1/044/343.htm",
+        "title": "HMD Solo 2 工程机外观谍照曝光：紫光展锐 T7250 + 8GB RAM",
+        "url": "https://www.ithome.com/1/044/390.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-18T16:01:03.000Z",
-        "summary": "IT之家 12 月 19 日消息，华为开发者官网昨日更新了存量设备 API 版本使用数量参考（数据约 15 天进行一次更新，开发者可根据占比来为应用合理定义需要兼容的 API 版本）。 截至 2026 年 12 月 16 日，HarmonyOS 设备各 API 版本使用量占比如下： HarmonyOS 版本 API 版本 设备量占比 7.0.0 包含 26.0.0 及 26.0.1 90.19% 6.1.0 6.1.1(24) 5.61% 6.1.0 6.1.0(23) 2…",
+        "publishedAt": "2026-12-19T01:45:15.000Z",
+        "summary": "IT之家 12 月 19 日消息，消息源 Evan Blass 现已曝光了 HMD Solo 2（HMD G55/TA-1771）手机工程机外观谍照，并展示了该机部分规格信息。 这款手机采用略带圆润的塑料边框，机身正面采用居中的挖孔屏设计，匹配 13Mp 自拍摄像头，屏幕下方的下巴相当宽，以 2026 年的标准来看十分明显。 该机背面采用类似 iPhone Air 的药丸状相机凸起设计，使用 48Mp 主摄 + 2Mp 辅助摄像头，模组内还集成了一个圆形通知指示氛围灯。 规…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-w8m6-r35w-9xrq",
+        "id": "github-advisory-ghsa-5948-5q78-cvg6",
         "category": "security",
-        "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
-        "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+        "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
+        "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T22:23:37.000Z",
-        "summary": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array fro…",
-        "badge": "CVE-2026-59872",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-18T17:39:45.000Z",
+        "summary": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organ…",
+        "badge": "GHSA-5948-5Q78-CVG6",
+        "signal": "HIGH · CVSS 8.7"
       },
       {
         "id": "ai-google-deepmind-6b2e7b3a5c370fec",
@@ -330,24 +330,24 @@
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7720170047288659497",
+        "id": "cn-toutiao-7719729215951732772",
         "category": "cn",
-        "title": "三张图读懂中央农村工作会议",
-        "url": "https://www.toutiao.com/trending/7720170047288659497/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720170047288659497%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%89%E5%BC%A0%E5%9B%BE%E8%AF%BB%E6%87%82%E4%B8%AD%E5%A4%AE%E5%86%9C%E6%9D%91%E5%B7%A5%E4%BD%9C%E4%BC%9A%E8%AE%AE%22%7D&rank=&style_id=40132&topic_id=7720170047288659497",
+        "title": "2027年“三农”工作怎么干",
+        "url": "https://www.toutiao.com/article/7720698803765985832",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "7,719,677 热度"
+        "signal": "8,817,334 热度"
       },
       {
-        "id": "cisa-kev-cve-2024-3157",
+        "id": "cisa-kev-cve-2026-146868",
         "category": "security",
-        "title": "Google Chromium：Google Chromium Out-of-Bounds Write Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2024-3157",
+        "title": "Mitel MiCollab and MiVoice：Mitel MiCollab and MiVoice Unrestricted Upload of File with Dangerous Type Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146868",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "summary": "Google Chromium contains an out-of-bounds write vulnerability in the Compositing component that may allow a remote attacker who has compromised the GPU process to potentially perform a sandbox escape via specific UI gestures. This vulnerab…",
-        "badge": "CVE-2024-3157",
-        "signal": "已遭利用 · 整改期限 2026-12-30"
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Mitel MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) contain an unrestricted upload of file with dangerous type vulnerability in the MiCollab Client Service component that could allow an authenticated remote attacker to…",
+        "badge": "CVE-2026-146868",
+        "signal": "已遭利用 · 整改期限 2026-12-21"
       },
       {
         "id": "ai-hugging-face-26040c66e29ca444",
@@ -359,44 +359,44 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50956530",
+        "id": "hn-50960211",
         "category": "dev",
-        "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
-        "url": "https://github.com/V3sr/chonk.cpp",
+        "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+        "url": "https://weirdware.io/aurora/cyberpunk-performance.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-18T19:57:18.000Z",
+        "publishedAt": "2026-12-19T01:31:44.000Z",
         "badge": "HN",
-        "signal": "137 分 · 51 评论"
+        "signal": "26 分 · 13 评论"
       },
       {
-        "id": "cn-item-5a43c4bfa5e6813d",
+        "id": "cn-item-ef830206cc3ff121",
         "category": "cn",
-        "title": "中国四川盆地首个亿吨级页岩油田诞生",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-18/10751000.shtml",
+        "title": "“剧宿”火了！住酒店还能当演员？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-19/10751454.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-18T07:27:50.000Z",
-        "summary": "中新社北京12月18日电 (记者 刘亮)记者18日从中国石化获悉，中国石化江汉油田和勘探公司共同提交的复兴油田探明石油地质储量26929.15万吨、探明烃类天然气地质储量1317.4亿立方米、氦气0.3亿立方米顺利通过自然资源部审定。至此，复兴油田已累计探明石油地质储量28939.21万吨、探明天然气地质储量1441.22亿立方米，标志着四川盆地首个亿吨级页岩油田正式诞生。",
+        "publishedAt": "2026-12-19T00:34:38.000Z",
+        "summary": "29年前，电影《甲方乙方》讲述了几名普通人不惜花重金，在“好梦一日游”公司帮助下圆一天角色扮演梦的故事。如今，一种名为“剧宿”的沉浸式文旅新业态在年轻消费群体中迅速走红。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-x786-6gw9-p85p",
+        "id": "github-advisory-ghsa-w8m6-r35w-9xrq",
         "category": "security",
-        "title": "Node.js: V8's JSON parser has a use-after-free",
-        "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+        "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
+        "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T21:34:47.000Z",
-        "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::P…",
-        "badge": "CVE-2026-143945",
-        "signal": "CRITICAL · CVSS 9.8"
+        "publishedAt": "2026-12-17T22:23:37.000Z",
+        "summary": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array fro…",
+        "badge": "CVE-2026-59872",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
-        "id": "ai-openai-d83a856607b58afd",
+        "id": "ai-openai-5bd559d3620895a8",
         "category": "ai",
-        "title": "Market beyond your means",
-        "url": "https://openai.com/index/market-beyond-your-means",
+        "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+        "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
         "source": "OpenAI",
         "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+        "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
         "badge": "OpenAI"
       },
       {
@@ -411,25 +411,25 @@
         "signal": "6 回复"
       },
       {
-        "id": "cn-it-a57bd75a8c33cd57",
+        "id": "cn-it-48f315e5886c0ae0",
         "category": "cn",
-        "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-        "url": "https://www.ithome.com/1/044/341.htm",
+        "title": "Retroid 官宣 Pocket Flip 3 游戏掌机，转轴结构迎来重新设计",
+        "url": "https://www.ithome.com/1/044/389.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-18T15:16:18.000Z",
-        "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表达与生成效率。 围绕这一模型，B站设计了 面向昇腾 Atlas 800T A2 的原生训练技术方案 ，其自回归基座模型的训练链路覆盖前期数据预处理与后续大规模训练， 各环节均基于…",
+        "publishedAt": "2026-12-19T01:41:07.000Z",
+        "summary": "IT之家 12 月 19 日消息，掌机厂商 Retroid 现已官宣旗下 Pocket Flip 3 游戏掌机，新机主要在转轴结构等细节上进行了重新设计，目前官方尚未公布相应产品具体硬件配置、售价及上市时间。 此次外观设计中比较明显的变化是转轴结构。 Pocket Flip 3 采用了全新的小型化转轴组件 。除此之外，新机的按键及摇杆布局整体上与上一代 Pocket Flip 2 比较接近。 具体来看，该机采用白色机身，配备彩色 ABXY 按键、使用左右对称布局双摇杆，摇杆…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-120017",
+        "id": "cisa-kev-cve-2026-146857",
         "category": "security",
-        "title": "SAP NetWeaver AS ABAP and ABAP Platform：SAP NetWeaver AS ABAP and ABAP Platform Improper Verification of Cryptographic Signature Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-120017",
+        "title": "Mitel MiCollab：Mitel MiCollab SQL Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146857",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-16T00:00:00.000Z",
-        "summary": "SAP NetWeaver AS ABAP and ABAP Platform contain an improper verification of cryptographic signature vulnerability that, under certain configurations, could allow an unauthenticated attacker to bypass authentication and impersonate users, i…",
-        "badge": "CVE-2026-120017",
-        "signal": "已遭利用 · 整改期限 2026-12-19"
+        "publishedAt": "2026-12-18T00:00:00.000Z",
+        "summary": "Mitel MiCollab contains a SQL injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an authenticated remote attacker with administrative privileges to conduct a SQL injection attack due to insuff…",
+        "badge": "CVE-2026-146857",
+        "signal": "已遭利用 · 整改期限 2026-12-21"
       },
       {
         "id": "ai-google-deepmind-eae2e5f8a61966bb",
@@ -441,34 +441,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50957839",
+        "id": "hn-50957204",
         "category": "dev",
-        "title": "Immich v4.0 Release",
-        "url": "https://immich.app/blog/v4.0.0-release",
+        "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+        "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
         "source": "Hacker News",
-        "publishedAt": "2026-12-18T21:51:46.000Z",
+        "publishedAt": "2026-12-18T20:56:56.000Z",
         "badge": "HN",
-        "signal": "32 分 · 4 评论"
+        "signal": "182 分 · 71 评论"
       },
       {
-        "id": "cn-toutiao-7720134483324043786",
+        "id": "cn-toutiao-7720571529016364571",
         "category": "cn",
-        "title": "普京与泽连斯基做出罕见政治表态",
-        "url": "https://www.toutiao.com/trending/7720134483324043786/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720134483324043786%22%2C%22hot_board_impr_id%22%3A%2220261219064840D86813D9FABBF44A5A86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%99%AE%E4%BA%AC%E4%B8%8E%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E5%81%9A%E5%87%BA%E7%BD%95%E8%A7%81%E6%94%BF%E6%B2%BB%E8%A1%A8%E6%80%81%22%7D&rank=&style_id=40132&topic_id=7720134483324043786",
+        "title": "杜特尔特狱中哀叹：那可是我的女儿",
+        "url": "https://www.toutiao.com/trending/7720571529016364571/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720571529016364571%22%2C%22hot_board_impr_id%22%3A%22202612191012485A105D42099F37AE1344%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9D%9C%E7%89%B9%E5%B0%94%E7%89%B9%E7%8B%B1%E4%B8%AD%E5%93%80%E5%8F%B9%EF%BC%9A%E9%82%A3%E5%8F%AF%E6%98%AF%E6%88%91%E7%9A%84%E5%A5%B3%E5%84%BF%22%7D&rank=&style_id=40132&topic_id=7720571529016364571",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "6,985,053 热度"
+        "signal": "7,978,254 热度"
       },
       {
-        "id": "github-advisory-ghsa-v8x5-rchq-jr47",
+        "id": "github-advisory-ghsa-x786-6gw9-p85p",
         "category": "security",
-        "title": "fulgur denial of service via quadratic style processing",
-        "url": "https://github.com/advisories/GHSA-v8x5-rchq-jr47",
+        "title": "Node.js: V8's JSON parser has a use-after-free",
+        "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T20:43:17.000Z",
-        "summary": "`fulgur` converts untrusted HTML/CSS into PDF, commonly on a server that processes input supplied by many tenants. In versions from 0.6.0 up to (but not including) the patched release, resolving the containing block for absolutely-position…",
-        "badge": "CVE-2026-68540",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-17T21:34:47.000Z",
+        "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::P…",
+        "badge": "CVE-2026-143945",
+        "signal": "CRITICAL · CVSS 9.8"
       },
       {
         "id": "ai-hugging-face-ee706ac258555a12",
@@ -505,8 +505,8 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 351987,
-        "starsToday": 1242
+        "stars": 352095,
+        "starsToday": 1243
       },
       {
         "id": "github-516e8e93a225b46f",
@@ -515,8 +515,8 @@
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars": 3942,
-        "starsToday": 768
+        "stars": 4095,
+        "starsToday": 677
       },
       {
         "id": "github-2592f1e12fb863f8",
@@ -525,8 +525,8 @@
         "url": "https://github.com/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
-        "stars": 11967,
-        "starsToday": 1117
+        "stars": 12024,
+        "starsToday": 1136
       },
       {
         "id": "github-b31a8560fdea9b7a",
@@ -535,8 +535,8 @@
         "url": "https://github.com/php/php-src",
         "description": "The PHP Interpreter",
         "language": "C",
-        "stars": 41976,
-        "starsToday": 41
+        "stars": 41992,
+        "starsToday": 24
       },
       {
         "id": "github-86cabd68af842ab3",
@@ -545,8 +545,8 @@
         "url": "https://github.com/google-gemini/gemini-skills",
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "stars": 6548,
-        "starsToday": 711
+        "stars": 6603,
+        "starsToday": 718
       },
       {
         "id": "github-d698ab992f34bd08",
@@ -555,8 +555,8 @@
         "url": "https://github.com/commaai/openpilot",
         "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
         "language": "Python",
-        "stars": 65814,
-        "starsToday": 715
+        "stars": 65856,
+        "starsToday": 719
       },
       {
         "id": "github-8b1b42f4c974847f",
@@ -565,8 +565,8 @@
         "url": "https://github.com/shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
-        "stars": 73492,
-        "starsToday": 1179
+        "stars": 73627,
+        "starsToday": 1184
       },
       {
         "id": "github-4251a228ae407247",
@@ -575,8 +575,8 @@
         "url": "https://github.com/obra/superpowers",
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
-        "stars": 340409,
-        "starsToday": 715
+        "stars": 340473,
+        "starsToday": 712
       },
       {
         "id": "github-58cce18ce6d08548",
@@ -585,8 +585,8 @@
         "url": "https://github.com/unitycatalog/unitycatalog",
         "description": "Open, Multi-modal Catalog for Data & AI",
         "language": "Java",
-        "stars": 3979,
-        "starsToday": 112
+        "stars": 4046,
+        "starsToday": 68
       },
       {
         "id": "github-6e236475dc4f3377",
@@ -595,10 +595,10 @@
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars": 10526,
-        "starsToday": 16
+        "stars": 10594,
+        "starsToday": 24
       }
     ],
-    "updatedAt": "2026-12-18T22:48:40.520Z"
+    "updatedAt": "2026-12-19T02:12:48.961Z"
   }
 }
