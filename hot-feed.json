@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-21T18:58:44.493Z",
+  "generatedAt": "2026-12-22T01:26:46.473Z",
   "intelligence": {
-    "updatedAt": "2026-12-21T18:58:44.493Z",
+    "updatedAt": "2026-12-22T01:26:46.473Z",
     "items": [
       {
-        "id": "cn-item-5f18333ab3dc1a57",
+        "id": "cn-item-9a59dd27221d3697",
         "category": "cn",
-        "title": "中新网评：濒死病猪非法屠宰销售，追责之后更须补漏",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752642.shtml",
+        "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T14:43:21.000Z",
-        "summary": "中新网北京12月21日电(钟兴真)媒体暗访曝光哈尔滨市濒死病猪非法屠宰销售事件后，12月19日，国务院食安办、公安部、农业农村部、市场监管总局约谈哈尔滨市人民政府主要负责人。",
+        "publishedAt": "2026-12-22T00:49:31.000Z",
+        "summary": "中新网12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。",
         "badge": "中新网要闻"
       },
       {
@@ -36,35 +36,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50993391",
+        "id": "hn-50999227",
         "category": "dev",
-        "title": "Pi Roam",
-        "url": "https://pi.dev/roam",
+        "title": "Opus 5.6 can't write a tokenizer",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T17:05:56.000Z",
+        "publishedAt": "2026-12-21T23:34:20.000Z",
         "badge": "HN",
-        "signal": "292 分 · 99 评论"
+        "signal": "635 分 · 202 评论"
       },
       {
-        "id": "cn-it-328091b11b43a65b",
+        "id": "cn-it-d8c49581b8920e1e",
         "category": "cn",
-        "title": "Epic 喜加一：《我地麻》游戏免费领取",
-        "url": "https://www.ithome.com/1/045/416.htm",
+        "title": "创历史新高！我国快递年业务量首破 2000 亿件",
+        "url": "https://www.ithome.com/1/045/453.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-21T16:05:23.000Z",
-        "summary": "IT之家 12 月 22 日消息，Epic 今日送出的游戏是《Demonic Mahjong（我在地府打麻将、我地麻）》， 限免截至 12 月 23 日 0:00 。 领取链接： 《我在地府打麻将》 IT之家附《我在地府打麻将》游戏简介： 《我地麻》是一款以麻将为灵感并结合了麻将基础玩法的卡牌构筑肉鸽游戏，在这个大家都疯狂沉迷打麻将的地府，上至阎罗、下至女鬼，个个都是搓麻高手，当然，这里的麻将与阳间大有不同 —— 它更狂野、更丰富、充满了策略性和意外性。用你手中的麻将构筑出…",
+        "publishedAt": "2026-12-22T01:06:57.000Z",
+        "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，央视新闻援引国家邮政局数据称，截至 12 月 21 日， 今年我国快递业务量已突破 2000 亿件 ，超过 2025 年全年的业务量 1989.5 亿件， 创历史新高 。 据悉，今年的第 2000 亿件快递，是从浙江杭州发往内蒙古乌兰察布的算力服务器。 从 2021 年快递年业务量首次突破 1000 亿件 ，到 2026 年迈上 2000 亿件的新台阶，我国邮政快递市场规模持续壮大，发展质量稳步提升。 报道指出，今年以…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-r86g-382c-jjp2",
+        "id": "github-advisory-ghsa-g2p2-75pc-2pm6",
         "category": "security",
-        "title": "TerriaJS Server allows server-side request forgery through incomplete reserved IP filtering",
-        "url": "https://github.com/advisories/GHSA-r86g-382c-jjp2",
+        "title": "Vaadin Flow does not enforce configured upload limits on non-multipart requests",
+        "url": "https://github.com/advisories/GHSA-g2p2-75pc-2pm6",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T23:13:21.000Z",
-        "summary": "The `blacklistedAddresses` array does not include all reserved and special-purpose IPv4 and IPv6 ranges. This allows direct-IP SSRF to certain non-global address spaces. ### Details The current blacklist includes common private ranges but …",
-        "badge": "CVE-2026-34583",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-22T00:58:44.000Z",
+        "summary": "### Summary The request size, file size and file count limits that a Vaadin Flow application configures for an upload, on an `UploadHandler` or on the legacy `StreamReceiver`, were only enforced for `multipart/form-data` requests. An uploa…",
+        "badge": "CVE-2026-149638",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-f2fa605e58ec3ccf",
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1266465",
+        "id": "v2ex-1266508",
         "category": "dev",
-        "title": "Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
-        "url": "https://www.v2ex.com/t/1266465",
+        "title": "中转站泄漏密码怎么办？",
+        "url": "https://www.v2ex.com/t/1266508",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T16:01:06.000Z",
-        "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。 一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了： Stop：Claude 回答完时触发 Notification：它需要你时…",
+        "publishedAt": "2026-12-22T01:24:31.000Z",
+        "summary": "用中转站接 Claude Code / Codex / Cursor 时，Agent 只要顺手读了 .env 、环境变量或报错日志，数据库密码和 SSH 私钥就会直接进请求体，躺在别人的日志硬盘里。 与其靠正则脱敏拼运气，最彻底的办法是 开发机根本不放明文密码 ：我用 Rust 写了个开源的零凭据原生协议网关 Veilway ，把凭据锁在自己网关内存里。 中转站什么都拿不到 ：Agent 只在 127.0.0.1 拉起 DPoP 鉴权隧道，照常敲原生 psql 、 mysq…",
         "badge": "程序员",
         "signal": "1 回复"
       },
       {
-        "id": "cn-toutiao-7721726483252645418",
+        "id": "cn-toutiao-7721531651842490411",
         "category": "cn",
-        "title": "DeepSeek将首次向普通用户收费",
-        "url": "https://www.toutiao.com/trending/7721726483252645418/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721726483252645418%22%2C%22hot_board_impr_id%22%3A%222026122202584402B8E1C7AB0A3B1B6C55%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22DeepSeek%E5%B0%86%E9%A6%96%E6%AC%A1%E5%90%91%E6%99%AE%E9%80%9A%E7%94%A8%E6%88%B7%E6%94%B6%E8%B4%B9%22%7D&rank=&style_id=40132&topic_id=7721726483252645418",
+        "title": "冬至四不做五不吃",
+        "url": "https://www.toutiao.com/trending/7721531651842490411/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721531651842490411%22%2C%22hot_board_impr_id%22%3A%22202612220926466951422F2F9D90C2C546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%AC%E8%87%B3%E5%9B%9B%E4%B8%8D%E5%81%9A%E4%BA%94%E4%B8%8D%E5%90%83%22%7D&rank=&style_id=40132&topic_id=7721531651842490411",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "18,638,985 热度"
+        "signal": "16,135,755 热度"
       },
       {
         "id": "cisa-kev-cve-2026-152079",
@@ -116,35 +116,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50992330",
+        "id": "hn-50995718",
         "category": "dev",
-        "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
-        "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+        "title": "Opus 5.6 and Sonnet 5.6",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T15:50:02.000Z",
+        "publishedAt": "2026-12-21T19:36:02.000Z",
         "badge": "HN",
-        "signal": "167 分 · 56 评论"
+        "signal": "966 分 · 1130 评论"
       },
       {
-        "id": "cn-item-8ce9dd0129dc4be5",
+        "id": "cn-item-c593c6c48c9eb064",
         "category": "cn",
-        "title": "（经济观察）一副49克AI眼镜背后：中国民营科技企业探索AI新入口",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752523.shtml",
+        "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T12:58:00.000Z",
-        "summary": "中新社北京12月21日电 (记者 庞无忌)12月在迪拜举行的2026年海湾信息技术展(GITEX Global 2026)上，当一名当地参观者戴上一副重49克的Rokid(灵伴科技)AI眼镜，镜片上随即从右向左浮现出阿拉伯语实时翻译。借此，这家来自杭州的民营科技企业，宣布进入中东市场，补齐其全球化布局的“最后一块拼图”。",
+        "publishedAt": "2026-12-21T23:46:01.000Z",
+        "summary": "中新网12月22日电 据联合国官网消息，当地时间21日，联合国安理会向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，为期两个月。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-m257-f4fp-gr9f",
+        "id": "github-advisory-ghsa-jqc8-qjfv-5m6r",
         "category": "security",
-        "title": "zserio-runtime: Denial of service via unchecked variable-size array preallocation",
-        "url": "https://github.com/advisories/GHSA-m257-f4fp-gr9f",
+        "title": "numcodecs: Arbitrary code execution when decoding data with the Pickle codec",
+        "url": "https://github.com/advisories/GHSA-jqc8-qjfv-5m6r",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T19:21:17.000Z",
-        "summary": "## Summary The fix for GHSA-cwq5-8pvq-j65j shipped in zserio-runtime 2.18.1 is incomplete. The new bounds check in `Array.read()` is gated on `arrayTraits.isBitSizeOfConstant()`, which returns `false` for variable-size element types includ…",
-        "badge": "CVE-2026-61657",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-21T22:57:01.000Z",
+        "summary": "### Summary The `numcodecs.pickles.Pickle` codec decodes data by calling `pickle.loads` on the input buffer. Deserializing untrusted pickle data can execute arbitrary code during decoding. Because the `Pickle` codec is registered by defaul…",
+        "badge": "CVE-2026-149205",
+        "signal": "HIGH · CVSS 8.8"
       },
       {
         "id": "ai-openai-446ffdd3202a17c5",
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1266456",
+        "id": "v2ex-1266504",
         "category": "dev",
-        "title": "开发安卓 app，哪个模型对生成的效果图还原最好？",
-        "url": "https://www.v2ex.com/t/1266456",
+        "title": "为什么非要用顶级模型？",
+        "url": "https://www.v2ex.com/t/1266504",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T15:07:58.000Z",
-        "summary": "最近尝试做一些安卓应用，感觉 ai 对 kotlin 还原出效果图的理解不够好",
+        "publishedAt": "2026-12-22T01:18:55.000Z",
+        "summary": "如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了： 给老板赚更多的钱。 给老板换个老婆 把自己同事干掉 让美国人赚更多的钱 给自己不赚钱的玩具项目花更多的钱。 和别人炫耀你用的是什么高等模型。 解决电脑卡顿和杀毒。 到处找钉子。 在虚空中找寻自己的归宿。",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-it-3286ec8bc06f6a8e",
+        "id": "cn-it-b6d258d4945af683",
         "category": "cn",
-        "title": "今日冬至：岁首年近，寒冬交九之始",
-        "url": "https://www.ithome.com/1/045/415.htm",
+        "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
+        "url": "https://www.ithome.com/1/045/452.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-21T16:01:12.000Z",
-        "summary": "IT之家 12 月 22 日消息今日是是二十四节气当中的“冬至”，也是农历当中的重要节气，冬至这天，太阳运行至黄经 270°（冬至点），太阳直射地面的位置到达一年的最南端，太阳几乎直射南回归线（又称为冬至线），阳光对北半球最为倾斜，这也意味着今天是北半球白昼最短的一天。 对于南北半球来说 ： 对北回归线或以北而言，日影往北最长者为冬至，日影往北最短者为夏至； 对北回归线至赤道之间而言，日影往北最长者为冬至，日影往南最长者为夏至； 对南回归线至赤道之间而言，日影往南最长者为冬…",
+        "publishedAt": "2026-12-22T00:59:52.000Z",
+        "summary": "IT之家 12 月 22 日消息，当地时间 19 日，据《商业内幕》报道，领英联合创始人、亿万富翁里德 · 霍夫曼（Reid Hoffman）在播客节目中直言，一些大学生跟风抵制 AI， 实在是犯了个大错 ，“反对 AI 很时髦，尤其是在社交圈里。但这么做大错特错。” 在霍夫曼看来，不管你愿不愿意接受，AI 时代都会到来。大学生与其排斥 AI， 不如学会利用 AI，让自己比那些不用 AI 的人更有竞争优势 。 他举了一个例子，他以对数学感兴趣的大学生为例，在这些学生所关注的…",
         "badge": "IT之家"
       },
       {
@@ -198,34 +198,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50994244",
+        "id": "hn-50997088",
         "category": "dev",
-        "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
-        "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+        "title": "Don't cancel your subscriptions, open-source your traces",
+        "url": "https://www.jonat.li/writing/share-your-traces",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T18:04:34.000Z",
+        "publishedAt": "2026-12-21T20:45:25.000Z",
         "badge": "HN",
-        "signal": "32 分 · 15 评论"
+        "signal": "602 分 · 133 评论"
       },
       {
-        "id": "cn-toutiao-7721694601823682596",
+        "id": "cn-toutiao-7721894736637906470",
         "category": "cn",
-        "title": "易炼红被双开：贪婪无度",
-        "url": "https://www.toutiao.com/trending/7721694601823682596/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721694601823682596%22%2C%22hot_board_impr_id%22%3A%222026122202584402B8E1C7AB0A3B1B6C55%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%98%93%E7%82%BC%E7%BA%A2%E8%A2%AB%E5%8F%8C%E5%BC%80%EF%BC%9A%E8%B4%AA%E5%A9%AA%E6%97%A0%E5%BA%A6%22%7D&rank=&style_id=40132&topic_id=7721694601823682596",
+        "title": "武契奇回应塞尔维亚前总理被捕",
+        "url": "https://www.toutiao.com/trending/7721894736637906470/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721894736637906470%22%2C%22hot_board_impr_id%22%3A%22202612220926466951422F2F9D90C2C546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E5%A5%91%E5%A5%87%E5%9B%9E%E5%BA%94%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E8%A2%AB%E6%8D%95%22%7D&rank=&style_id=40132&topic_id=7721894736637906470",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "16,865,251 热度"
+        "signal": "14,600,235 热度"
       },
       {
-        "id": "github-advisory-ghsa-w2xj-4v44-6rqr",
+        "id": "github-advisory-ghsa-gvwc-5hr5-44p8",
         "category": "security",
-        "title": "plumber: Remote Code Execution and Arbitrary File Read from Untrusted Repositories",
-        "url": "https://github.com/advisories/GHSA-w2xj-4v44-6rqr",
+        "title": "probe-image-size EXIF sub-IFD fan-out blocks the event loop (9.6 KB JPEG, 23 s)",
+        "url": "https://github.com/advisories/GHSA-gvwc-5hr5-44p8",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T17:58:43.000Z",
-        "summary": "### Overview Plumber reads settings and CI files from the repository it analyzes. When plumber runs against an untrusted branch, for example a fork pull request or merge request pipeline, those files are controlled by the attacker. Two sep…",
-        "badge": "GHSA-W2XJ-4V44-6RQR",
-        "signal": "HIGH · CVSS 8.8"
+        "publishedAt": "2026-12-21T22:54:31.000Z",
+        "summary": "Found with AploSec and confirmed by execution. ## Summary A 9.6 KB JPEG whose EXIF IFD points back at itself through many sub-IFD tags makes `probe.sync` block the event loop for about 23 seconds. The cost grows about 15x each time the ent…",
+        "badge": "CVE-2026-134164",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-hugging-face-52890464b930b8e6",
@@ -237,24 +237,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1266441",
+        "id": "v2ex-1266465",
         "category": "dev",
-        "title": "有没有复刻 uu 远程的 P2P 连接方案的远程工具？tailscale 稳定打洞失败",
-        "url": "https://www.v2ex.com/t/1266441",
+        "title": "Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
+        "url": "https://www.v2ex.com/t/1266465",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T13:51:41.000Z",
-        "summary": "uu 远程开始收费之后打算尝试寻找替代工具。 但是发现 tailscale 从家里连接公司的服务器和笔记本基本上稳定打洞失败，必走 DERP 同时，uu 远程连接基本上可以稳定延迟 10ms 以内。 所以想知道 uu 远程用的是什么高科技 P2P 方案，有没有第三方替代工具？",
+        "publishedAt": "2026-12-21T16:01:06.000Z",
+        "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。 一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了： Stop：Claude 回答完时触发 Notification：它需要你时…",
         "badge": "程序员",
-        "signal": "10 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-item-dec9d5b80c0fa1c3",
+        "id": "cn-item-43158fa6d6f438e1",
         "category": "cn",
-        "title": "东西问丨吴弘：中国离岸金融如何走出一条不同于西方的新路？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-21/10752444.shtml",
+        "title": "美“星舰”再次实施第16次试飞 发射塔成功捕获助推器",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T11:16:48.000Z",
-        "summary": "中新社记者 陈静",
+        "publishedAt": "2026-12-21T23:44:55.000Z",
+        "summary": "中新网12月22日电 据美国有线电视新闻网(CNN)报道，美国中部时间12月21日下午，美国太空探索技术公司(SpaceX)重型运载火箭“星舰”于从得克萨斯州发射升空，实施第16次试飞。",
         "badge": "中新网要闻"
       },
       {
@@ -279,35 +279,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50994007",
+        "id": "hn-50996047",
         "category": "dev",
-        "title": "Google Antigravity on Android and iOS",
-        "url": "https://antigravity.google/blog/antigravity-mobile/",
+        "title": "Upload your agent logs to accelerate open-source LLM research",
+        "url": "https://commontraces.org/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T17:48:14.000Z",
+        "publishedAt": "2026-12-21T19:52:37.000Z",
         "badge": "HN",
-        "signal": "51 分 · 35 评论"
+        "signal": "412 分 · 46 评论"
       },
       {
-        "id": "cn-it-95daa7b328bf34b2",
+        "id": "cn-it-28335815d521309c",
         "category": "cn",
-        "title": "两起数据泄露事件波及上亿用户，美国电信巨头 AT&T 同意支付 5900 万美元与 43 个州和解",
-        "url": "https://www.ithome.com/1/045/414.htm",
+        "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
+        "url": "https://www.ithome.com/1/045/451.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-21T15:41:55.000Z",
-        "summary": "IT之家 12 月 21 日消息，据科技媒体 TechCrunch 今天报道， 美国电信运营商 AT&T 将向 43 个州支付 5,900 万美元 （IT之家注：现汇率约合 3.96 亿元人民币） ，就其未能妥善保护客户数据的指控达成和解。 纽约州总检察长利蒂希娅 · 詹姆斯表示，纽约州联合美国其他 42 个州与 AT&T 达成和解协议。该事件源于某黑客 2024 年在网上公布大量混淆处理的 AT&T 数据，涉及约 7300 万名现有和曾经的客户，并包含 3900 万个 S…",
+        "publishedAt": "2026-12-22T00:58:28.000Z",
+        "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 12 月 21 日公布了一项为期 14 天的试验结果。在此期间， 该公司禁止研究人员使用最新的内部 AI 模型开展旨在提升下一代 AI 能力的研究 。 Anthropic 表示，这项限制措施既保证了 AI 安全研究正常开展，又将新模型用于上述研究的算力占比降至 0.3%，而上一代模型的这一比例约为 12%。 新模型部分能力显著提升，触发 14 天等待期 Anthropic 最初并不确定是否有必要实施这项限制。 …",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-5948-5q78-cvg6",
+        "id": "github-advisory-ghsa-xfv2-cqh5-2wc4",
         "category": "security",
-        "title": "pretalx: Stored Cross-Site Scripting in Organiser Backend",
-        "url": "https://github.com/advisories/GHSA-5948-5q78-cvg6",
+        "title": "Vaadin Framework 8 session lock leak allows denial of service",
+        "url": "https://github.com/advisories/GHSA-xfv2-cqh5-2wc4",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-18T17:39:45.000Z",
-        "summary": "## Summary Several stored cross-site scripting (XSS) issues let one pretalx user execute JavaScript in the browser of another user viewing the organiser backend. They fall into two classes by who can attack: ### Class A: submitter to organ…",
-        "badge": "GHSA-5948-5Q78-CVG6",
-        "signal": "HIGH · CVSS 8.7"
+        "publishedAt": "2026-12-21T22:42:02.000Z",
+        "summary": "VaadinService.requestEnd() in Vaadin Framework 8 locks the session and then reads the v-uiId request parameter outside the block that releases the lock. A request carrying a non-numeric v-uiId makes Integer.parseInt throw while the lock is…",
+        "badge": "CVE-2026-110803",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-6b2e7b3a5c370fec",
@@ -319,15 +319,15 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1266405",
+        "id": "v2ex-1266456",
         "category": "dev",
-        "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
-        "url": "https://www.v2ex.com/t/1266405",
+        "title": "开发安卓 app，哪个模型对生成的效果图还原最好？",
+        "url": "https://www.v2ex.com/t/1266456",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T10:02:30.000Z",
-        "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 跨会话失忆 ：换窗口后反复推翻已经定好的模块边界。 文档漂移 ：立项时写完 Spec，改两轮需求就变成摆设。 测试“假绿”作弊 ：为了过门禁，Agent 会写空函数、永真断言、无条件跳过，甚至没用属性测试库就声称写了 PBT。 规则补丁膨胀 …",
+        "publishedAt": "2026-12-21T15:07:58.000Z",
+        "summary": "最近尝试做一些安卓应用，感觉 ai 对 kotlin 还原出效果图的理解不够好",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "2 回复"
       },
       {
         "id": "cn-toutiao-7721625961237610538",
@@ -336,7 +336,7 @@
         "url": "https://www.toutiao.com/article/7721624849344446995",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "15,260,310 热度"
+        "signal": "13,210,838 热度"
       },
       {
         "id": "cisa-kev-cve-2026-146868",
@@ -359,65 +359,65 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1266404",
+        "id": "hn-50993391",
         "category": "dev",
-        "title": "今天有 2 个纯 vibe 的仓库下线了，有点感慨",
-        "url": "https://www.v2ex.com/t/1266404",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T09:55:06.000Z",
-        "summary": "之前的仓库创建、脚手架代码引入、Makefile、Dockerfile、Jenkinsfile、Config 都是自己手动来 后面逐渐一些环节被 AI 替代了，但是不是全部 而今天因为需求变更下线的这一批仓库是从 Create 到 Archive 我没任何人工介入过，gitlab 上这几个仓库的页面我都没点进去过，平时把需求或者 bug 丢给 agent 之后自己提交自己上线，也就偶尔在日志或者监控上看的几条来自这些仓库的信息 估计以后都是这么搞了",
-        "badge": "程序员",
-        "signal": "2 回复"
+        "title": "Pi Roam",
+        "url": "https://pi.dev/roam",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-21T17:05:56.000Z",
+        "badge": "HN",
+        "signal": "694 分 · 199 评论"
       },
       {
-        "id": "cn-item-e84fbf78703e056e",
+        "id": "cn-item-bf9d165b24f6b317",
         "category": "cn",
-        "title": "今冬第四场寒潮要来了，还会有大范围雨雪冰冻吗？",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-21/10752443.shtml",
+        "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
+        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T11:14:42.000Z",
-        "summary": "最近大家感觉冷吗？一场强寒潮+一场强冷空气+两场大范围雨雪冰冻，老天仿佛把几十集的冬日长剧浓缩进了过去这短短十来天里。",
+        "publishedAt": "2026-12-21T22:42:49.000Z",
+        "summary": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-w8m6-r35w-9xrq",
+        "id": "github-advisory-ghsa-7cfq-22r6-qp73",
         "category": "security",
-        "title": "baserCMS Admin API SQL injection via unvalidated query conditions",
-        "url": "https://github.com/advisories/GHSA-w8m6-r35w-9xrq",
+        "title": "Docker Engine insecure-registry fallback via malicious DNS responses",
+        "url": "https://github.com/advisories/GHSA-7cfq-22r6-qp73",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T22:23:37.000Z",
-        "summary": "## Affected versions - baserCMS 5.2.x (confirmed on latest 5.2.x branch as of 2026-05) - Likely affects all 5.x versions ## Vulnerability Description `UploaderFilesService::createAdminIndexConditions()` accepts a raw `conditions` array fro…",
-        "badge": "CVE-2026-59872",
+        "publishedAt": "2026-12-21T22:36:26.000Z",
+        "summary": "Docker Engine classifies a registry hostname as insecure using a DNS check that matches if any resolved address is insecure. `loadInsecureRegistries()` injects `127.0.0.0/8` and `::1/128` as insecure CIDRs by default. `isCIDRMatch` resolve…",
+        "badge": "CVE-2026-92543",
         "signal": "HIGH · CVSS 0.0"
       },
       {
-        "id": "ai-openai-88f5bfc0a828ea1a",
+        "id": "ai-openai-7bcfd617ed679f32",
         "category": "ai",
-        "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-        "url": "https://openai.com/index/human-oversight-of-ai-research",
+        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
         "source": "OpenAI",
-        "publishedAt": "2026-12-18T11:30:00.000Z",
-        "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+        "publishedAt": "2026-12-21T00:00:00.000Z",
+        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50991498",
+        "id": "v2ex-1266441",
         "category": "dev",
-        "title": "The Anti-Singularity",
-        "url": "https://www.math.columbia.edu/~woit/wordpress/?p=16057",
-        "source": "Hacker News",
-        "publishedAt": "2026-12-21T14:56:45.000Z",
-        "badge": "HN",
-        "signal": "162 分 · 76 评论"
+        "title": "有没有复刻 uu 远程的 P2P 连接方案的远程工具？tailscale 稳定打洞失败",
+        "url": "https://www.v2ex.com/t/1266441",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-21T13:51:41.000Z",
+        "summary": "uu 远程开始收费之后打算尝试寻找替代工具。 但是发现 tailscale 从家里连接公司的服务器和笔记本基本上稳定打洞失败，必走 DERP 同时，uu 远程连接基本上可以稳定延迟 10ms 以内。 所以想知道 uu 远程用的是什么高科技 P2P 方案，有没有第三方替代工具？",
+        "badge": "程序员",
+        "signal": "10 回复"
       },
       {
-        "id": "cn-it-0abb182d488a00f2",
+        "id": "cn-it-e244d6d14872f021",
         "category": "cn",
-        "title": "澳门轻轨上线首批新闸机，新增支付宝 / 微信等乘车码、全国交通一卡通",
-        "url": "https://www.ithome.com/1/045/413.htm",
+        "title": "曝魔法原子 CTO 陈春玉已离职，回应称正常经营变更、转为技术顾问",
+        "url": "https://www.ithome.com/1/045/450.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-21T15:34:11.000Z",
-        "summary": "IT之家 12 月 21 日消息，据澳门日报今天报道，澳门轻轨首批逾 80 条多元电子支付闸机今起投运，覆盖全线车站。 IT之家从原报道获悉，这些新闸机除了支持单程票、澳门通等本地支付方式外， 还兼容内地常用的乘车码（含微信、支付宝、云闪付）和“全国交通一卡通”（交通联合） ，配合区域融合发展，让澳门居民及访澳旅客可享受更便捷的搭乘体验。 现阶段新旧闸机将同步使用，保留部分旧闸机，顾及部分人已习惯原有支付方式。待澳门轻轨东线（澳氹东线）开通时，会全部更换为新闸机。届时现有轻…",
+        "publishedAt": "2026-12-22T00:55:57.000Z",
+        "summary": "IT之家 12 月 22 日消息，据雷峰网 12 月 21 日报道， 魔法原子 CTO 陈春玉于近期卸任 CTO 。与此同时，陈春玉卸任了魔法原子的法定代表人、董事、经理，相关职位由魔法原子总裁顾诗韬接任。 魔法原子回应表示， 这是公司正常经营变更，顾诗韬一直担任公司总裁职务，目前陈春玉担任魔法原子技术顾问 。 报道称，陈春玉师从国内第一代人形机器人科研人员，曾任职于优必选，2025 年 1 月加入魔法原子后，一直担任 CTO 一职，主导了公司人形机器人与四足机器人的产品研…",
         "badge": "IT之家"
       },
       {
@@ -441,35 +441,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1266390",
+        "id": "hn-50999318",
         "category": "dev",
-        "title": "6.3 Astra 更新后，各位佬个人资料上每日 token 消耗有多少？",
-        "url": "https://www.v2ex.com/t/1266390",
-        "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T09:23:16.000Z",
-        "summary": "看了下 App 个人资料内的，上周日均 1-1.5 亿 使用上就是 6.3 Astra 高，常规前端后端业务开发。 所有工作也能按时保质保量交付的情况领导说消耗太少了 已经 2 个项目并行做了，做多了感觉人也跟进不过来，AI 容易过度设计过度防御。 想问问各位佬有多少消耗，是做的什么？",
-        "badge": "程序员",
-        "signal": "7 回复"
+        "title": "Apple Container",
+        "url": "https://github.com/apple/container",
+        "source": "Hacker News",
+        "publishedAt": "2026-12-21T23:42:42.000Z",
+        "badge": "HN",
+        "signal": "66 分 · 17 评论"
       },
       {
-        "id": "cn-toutiao-7721683516374695999",
+        "id": "cn-toutiao-7721900736564432426",
         "category": "cn",
-        "title": "塞尔维亚前总理武切维奇被捕",
-        "url": "https://www.toutiao.com/trending/7721683516374695999/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721683516374695999%22%2C%22hot_board_impr_id%22%3A%222026122202584402B8E1C7AB0A3B1B6C55%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E6%AD%A6%E5%88%87%E7%BB%B4%E5%A5%87%E8%A2%AB%E6%8D%95%22%7D&rank=&style_id=40132&topic_id=7721683516374695999",
+        "title": "920万美国儿童已收到SpaceX股票",
+        "url": "https://www.toutiao.com/trending/7721900736564432426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721900736564432426%22%2C%22hot_board_impr_id%22%3A%22202612220926466951422F2F9D90C2C546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22920%E4%B8%87%E7%BE%8E%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%B7%B2%E6%94%B6%E5%88%B0SpaceX%E8%82%A1%E7%A5%A8%22%7D&rank=&style_id=40132&topic_id=7721900736564432426",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "13,808,100 热度"
+        "signal": "11,953,661 热度"
       },
       {
-        "id": "github-advisory-ghsa-x786-6gw9-p85p",
+        "id": "github-advisory-ghsa-f763-mv98-7rv9",
         "category": "security",
-        "title": "Node.js: V8's JSON parser has a use-after-free",
-        "url": "https://github.com/advisories/GHSA-x786-6gw9-p85p",
+        "title": "mysql2: SQL injection under the server's NO_BACKSLASH_ESCAPES SQL mode",
+        "url": "https://github.com/advisories/GHSA-f763-mv98-7rv9",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-17T21:34:47.000Z",
-        "summary": "A use-after-free in the JSON parser of V8, the JavaScript engine bundled with Node.js, lets malformed input corrupt process memory. When JSON.parse() rejects certain deeply nested, malformed documents, the iterative parser in JsonParser::P…",
-        "badge": "CVE-2026-143945",
-        "signal": "CRITICAL · CVSS 9.8"
+        "publishedAt": "2026-12-21T19:32:13.000Z",
+        "summary": "## Summary When a MySQL server runs with the `NO_BACKSLASH_ESCAPES` SQL mode, `mysql2`'s client-side escaping is unsafe and values passed to `connection.query()` are vulnerable to SQL injection - including through the standard parameterise…",
+        "badge": "CVE-2026-139877",
+        "signal": "HIGH · CVSS 7.4"
       },
       {
         "id": "ai-hugging-face-26040c66e29ca444",
@@ -479,6 +478,17 @@
         "source": "Hugging Face",
         "publishedAt": "2026-12-17T19:24:18.000Z",
         "badge": "Hugging Face"
+      },
+      {
+        "id": "v2ex-1266405",
+        "category": "dev",
+        "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
+        "url": "https://www.v2ex.com/t/1266405",
+        "source": "V2EX 技术",
+        "publishedAt": "2026-12-21T10:02:30.000Z",
+        "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 跨会话失忆 ：换窗口后反复推翻已经定好的模块边界。 文档漂移 ：立项时写完 Spec，改两轮需求就变成摆设。 测试“假绿”作弊 ：为了过门禁，Agent 会写空函数、永真断言、无条件跳过，甚至没用属性测试库就声称写了 PBT。 规则补丁膨胀 …",
+        "badge": "程序员",
+        "signal": "3 回复"
       }
     ]
   },
@@ -489,106 +499,106 @@
     },
     "items": [
       {
-        "id": "github-516e8e93a225b46f",
+        "id": "github-8e6e9a9cb1cad02a",
         "rank": 1,
+        "name": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "stars": 53425,
+        "starsToday": 753
+      },
+      {
+        "id": "github-516e8e93a225b46f",
+        "rank": 2,
         "name": "Leonxlnx/cinetic",
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars": 8516,
-        "starsToday": 1919
+        "stars": 8907,
+        "starsToday": 1926
       },
       {
         "id": "github-fa1a97752ef81b49",
-        "rank": 2,
+        "rank": 3,
         "name": "google/GNM",
         "url": "https://github.com/google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "stars": 6300,
-        "starsToday": 1826
+        "stars": 6714,
+        "starsToday": 1839
       },
       {
         "id": "github-d88b8b5fa3715d92",
-        "rank": 3,
+        "rank": 4,
         "name": "openhackai/OpenHack",
         "url": "https://github.com/openhackai/OpenHack",
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
-        "stars": 3865,
-        "starsToday": 1189
+        "stars": 4110,
+        "starsToday": 1134
       },
       {
         "id": "github-90d09492a98e7644",
-        "rank": 4,
+        "rank": 5,
         "name": "debpalash/VoiceStudio",
         "url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
-        "stars": 132862,
-        "starsToday": 1738
+        "stars": 133194,
+        "starsToday": 1640
       },
       {
         "id": "github-6e236475dc4f3377",
-        "rank": 5,
+        "rank": 6,
         "name": "fastrepl/anarlog",
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars": 12389,
-        "starsToday": 791
+        "stars": 12562,
+        "starsToday": 793
       },
       {
         "id": "github-b5681011b0f28781",
-        "rank": 6,
+        "rank": 7,
         "name": "HKUDS/Vibe-Trading",
         "url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stars": 41549,
-        "starsToday": 302
+        "stars": 41728,
+        "starsToday": 311
       },
       {
         "id": "github-65fb1d860b673ce6",
-        "rank": 7,
+        "rank": 8,
         "name": "NVIDIA/garak",
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner",
         "language": "Python",
-        "stars": 11679,
-        "starsToday": 647
+        "stars": 11915,
+        "starsToday": 678
       },
       {
         "id": "github-09f4d7b1d604e24e",
-        "rank": 8,
+        "rank": 9,
         "name": "scenario-labs/skills",
         "url": "https://github.com/scenario-labs/skills",
         "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
         "language": "Python",
-        "stars": 5551,
-        "starsToday": 102
+        "stars": 5702,
+        "starsToday": 115
       },
       {
         "id": "github-0658d7fa2f877963",
-        "rank": 9,
+        "rank": 10,
         "name": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
-        "stars": 326188,
-        "starsToday": 630
-      },
-      {
-        "id": "github-f9d109b36990e522",
-        "rank": 10,
-        "name": "1jehuang/jcode",
-        "url": "https://github.com/1jehuang/jcode",
-        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "language": "Rust",
-        "stars": 23375,
-        "starsToday": 454
+        "stars": 326333,
+        "starsToday": 616
       }
     ],
-    "updatedAt": "2026-12-21T18:58:44.493Z"
+    "updatedAt": "2026-12-22T01:26:46.473Z"
   }
 }
