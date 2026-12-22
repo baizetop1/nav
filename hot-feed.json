@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-22T01:26:46.473Z",
+  "generatedAt": "2026-12-22T08:52:01.785Z",
   "intelligence": {
-    "updatedAt": "2026-12-22T01:26:46.473Z",
+    "updatedAt": "2026-12-22T08:52:01.785Z",
     "items": [
       {
-        "id": "cn-item-9a59dd27221d3697",
+        "id": "cn-item-3a0c0383dd05290a",
         "category": "cn",
-        "title": "以色列新总理将与特朗普会晤 伊朗和加沙或为关键议题",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752696.shtml",
+        "title": "越“限”越买，“限定经济”还小众吗？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-22/10752925.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-22T00:49:31.000Z",
-        "summary": "中新网12月22日电 据美联社及美国有线电视新闻网(CNN)报道，以色列新任总理艾森科特将于当地时间22日与美国总统特朗普在美佛罗里达州海湖庄园举行首次面对面会晤。伊朗战事和加沙问题预计将成为双方讨论的关键议题。",
+        "publishedAt": "2026-12-22T07:49:13.000Z",
+        "summary": "清晨的北京THE BOX朝外年轻力中心，潮玩爱好者排起长队，数小时的等待只为一款限定联名周边；",
         "badge": "中新网要闻"
       },
       {
@@ -36,23 +36,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50999227",
+        "id": "hn-51002442",
         "category": "dev",
-        "title": "Opus 5.6 can't write a tokenizer",
-        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+        "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
+        "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T23:34:20.000Z",
+        "publishedAt": "2026-12-22T06:05:14.000Z",
         "badge": "HN",
-        "signal": "635 分 · 202 评论"
+        "signal": "414 分 · 120 评论"
       },
       {
-        "id": "cn-it-d8c49581b8920e1e",
+        "id": "cn-it-86328102bda4b2d4",
         "category": "cn",
-        "title": "创历史新高！我国快递年业务量首破 2000 亿件",
-        "url": "https://www.ithome.com/1/045/453.htm",
+        "title": "华为 nova 阔直板新机曝光，延续家族式横向跑道镜组设计",
+        "url": "https://www.ithome.com/1/045/779.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-22T01:06:57.000Z",
-        "summary": "IT之家 12 月 22 日消息，今天（22 日）上午，央视新闻援引国家邮政局数据称，截至 12 月 21 日， 今年我国快递业务量已突破 2000 亿件 ，超过 2025 年全年的业务量 1989.5 亿件， 创历史新高 。 据悉，今年的第 2000 亿件快递，是从浙江杭州发往内蒙古乌兰察布的算力服务器。 从 2021 年快递年业务量首次突破 1000 亿件 ，到 2026 年迈上 2000 亿件的新台阶，我国邮政快递市场规模持续壮大，发展质量稳步提升。 报道指出，今年以…",
+        "publishedAt": "2026-12-22T08:22:58.000Z",
+        "summary": "IT之家 12 月 22 日消息，国内男子演唱组合时代少年团成员宋亚轩最新路透显示， 他换上了一款白色阔直板手机 ，该机外观延续家族式横向跑道镜组设计。 视频画面显示，该机外观与现款 Pura X View 以及星芒 OSTA O1 Pro 存在明显差异。再结合时代少年团如今是华为 nova 系列代言人来看， 这款新机预计就是即将登场的华为 nova 系列阔直板手机 。 据IT之家此前报道，博主 @数码闲聊站 在 12 月 17 日发文透露， 某厂 n 序列的阔直板手机 1…",
         "badge": "IT之家"
       },
       {
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1266508",
+        "id": "v2ex-1266653",
         "category": "dev",
-        "title": "中转站泄漏密码怎么办？",
-        "url": "https://www.v2ex.com/t/1266508",
+        "title": "做长中文文本 LLM 改写时，大家是怎么防数字/人名暗改和乱码漂移的？",
+        "url": "https://www.v2ex.com/t/1266653",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-22T01:24:31.000Z",
-        "summary": "用中转站接 Claude Code / Codex / Cursor 时，Agent 只要顺手读了 .env 、环境变量或报错日志，数据库密码和 SSH 私钥就会直接进请求体，躺在别人的日志硬盘里。 与其靠正则脱敏拼运气，最彻底的办法是 开发机根本不放明文密码 ：我用 Rust 写了个开源的零凭据原生协议网关 Veilway ，把凭据锁在自己网关内存里。 中转站什么都拿不到 ：Agent 只在 127.0.0.1 拉起 DPoP 鉴权隧道，照常敲原生 psql 、 mysq…",
+        "publishedAt": "2026-12-22T06:59:13.000Z",
+        "summary": "最近在做中文长文本（单篇 3000–5000 字）的润色和风格改写，拿 30 篇多题材长章测了几款主流模型，遇到一个挺头疼的工程问题，想请教下 V 友在实际生产里怎么兜底。 即使在 system prompt 里把「禁止改动剧情、人名、时间、金额和数量」写得很死，让模型做整段或整章重写，跑完逐字 diff 还是会稳定出现几类静默破坏： 数字与单位漂移 ：金额、天数、年龄偶尔会被顺手四舍五入，或者漏掉一两个细节数值； 中英混杂的诡异 token 乱码 ：有一篇算账段落原文是「…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-toutiao-7721531651842490411",
+        "id": "cn-toutiao-7721980447664521779",
         "category": "cn",
-        "title": "冬至四不做五不吃",
-        "url": "https://www.toutiao.com/trending/7721531651842490411/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721531651842490411%22%2C%22hot_board_impr_id%22%3A%22202612220926466951422F2F9D90C2C546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%86%AC%E8%87%B3%E5%9B%9B%E4%B8%8D%E5%81%9A%E4%BA%94%E4%B8%8D%E5%90%83%22%7D&rank=&style_id=40132&topic_id=7721531651842490411",
+        "title": "银行回应存12万点钞机震落1700元",
+        "url": "https://www.toutiao.com/trending/7721980447664521779/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721980447664521779%22%2C%22hot_board_impr_id%22%3A%2220261222165201897FE18C40E23CB5BF00%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%93%B6%E8%A1%8C%E5%9B%9E%E5%BA%94%E5%AD%9812%E4%B8%87%E7%82%B9%E9%92%9E%E6%9C%BA%E9%9C%87%E8%90%BD1700%E5%85%83%22%7D&rank=&style_id=40132&topic_id=7721980447664521779",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "16,135,755 热度"
+        "signal": "24,906,212 热度"
       },
       {
         "id": "cisa-kev-cve-2026-152079",
@@ -116,23 +116,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50995718",
+        "id": "hn-50999227",
         "category": "dev",
-        "title": "Opus 5.6 and Sonnet 5.6",
-        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+        "title": "\"I can't give you that tokenizer\"",
+        "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T19:36:02.000Z",
+        "publishedAt": "2026-12-21T23:34:20.000Z",
         "badge": "HN",
-        "signal": "966 分 · 1130 评论"
+        "signal": "1909 分 · 560 评论"
       },
       {
-        "id": "cn-item-c593c6c48c9eb064",
+        "id": "cn-item-b385528d31568b2e",
         "category": "cn",
-        "title": "安理会通过决议 向联大推荐波拉德为联合国代理秘书长",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752671.shtml",
+        "title": "四部门联合发布打击跨境电商走私犯罪典型案例",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752892.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T23:46:01.000Z",
-        "summary": "中新网12月22日电 据联合国官网消息，当地时间21日，联合国安理会向联大推荐主管管理战略、政策和合规事务的联合国副秘书长凯瑟琳·波拉德为联合国代理秘书长，任期从2027年1月1日至2月28日，为期两个月。",
+        "publishedAt": "2026-12-22T07:06:15.000Z",
+        "summary": "中新网12月22日电 据最高人民法院微信公众号消息，近年来，我国跨境电商新业态蓬勃发展，但一些不法分子利用跨境电商监管与税收优惠政策，通过伪造“三单”信息、“刷单”造假、伪报瞒报等手段实施走私违法活动，偷逃国家税款，破坏海关监管秩序和市场公平竞争环境。",
         "badge": "中新网要闻"
       },
       {
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1266504",
+        "id": "v2ex-1266648",
         "category": "dev",
-        "title": "为什么非要用顶级模型？",
-        "url": "https://www.v2ex.com/t/1266504",
+        "title": "斯坦福 2026 秋季课程 CS146S《The Modern Software Developer》学习笔记： 围绕 Coding Agent 设计开发流程",
+        "url": "https://www.v2ex.com/t/1266648",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-22T01:18:55.000Z",
-        "summary": "如果你不是创业者，公司老板，公司合伙人，你用顶级模型是为了： 给老板赚更多的钱。 给老板换个老婆 把自己同事干掉 让美国人赚更多的钱 给自己不赚钱的玩具项目花更多的钱。 和别人炫耀你用的是什么高等模型。 解决电脑卡顿和杀毒。 到处找钉子。 在虚空中找寻自己的归宿。",
+        "publishedAt": "2026-12-22T06:48:33.000Z",
+        "summary": "和 Fall 2025 相比，这一期几乎重做了课程：重点从「怎么用好 AI 编程工具」转向「怎么围绕 Coding Agent 设计开发流程」，新增了 Agent Skills、面向 Agent 的代码库、后台 Agent、软件工厂等内容。 最近在学习 Fall 2026 的课程，并总结了一些相关的学习资料，希望对大家有所帮助： https://github.com/openmozi/ai-coding-for-beginners",
         "badge": "程序员",
         "signal": "2 回复"
       },
       {
-        "id": "cn-it-b6d258d4945af683",
+        "id": "cn-it-c9e40eb387017180",
         "category": "cn",
-        "title": "领英联合创始人霍夫曼：有些大学生“跟风抵制 AI”，这可是大错特错",
-        "url": "https://www.ithome.com/1/045/452.htm",
+        "title": "全球首个面向物理 AI 的实体数据商店在北京亦庄开业",
+        "url": "https://www.ithome.com/1/045/778.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-22T00:59:52.000Z",
-        "summary": "IT之家 12 月 22 日消息，当地时间 19 日，据《商业内幕》报道，领英联合创始人、亿万富翁里德 · 霍夫曼（Reid Hoffman）在播客节目中直言，一些大学生跟风抵制 AI， 实在是犯了个大错 ，“反对 AI 很时髦，尤其是在社交圈里。但这么做大错特错。” 在霍夫曼看来，不管你愿不愿意接受，AI 时代都会到来。大学生与其排斥 AI， 不如学会利用 AI，让自己比那些不用 AI 的人更有竞争优势 。 他举了一个例子，他以对数学感兴趣的大学生为例，在这些学生所关注的…",
+        "publishedAt": "2026-12-22T08:21:43.000Z",
+        "summary": "IT之家 12 月 22 日消息，据 36 氪昨天报道，恺望数据 AI 数据商店近日在北京亦庄启用。这是全球首个建成并面向物理 AI（Physical AI）市场开放交易的实体数据商店， 来访者可以在此查看各行业真实场景数据的实时价格 、 现场采购各类数据产品 。 据介绍，该商店不仅将数据产品、采集场景和交易服务带入实体空间，还以真实场景出发，贯通数据采集、加工治理、模型训练、效果验证与场景应用。该商店还呈现了面向预训练与后训练需求，真实场景数据从采集、科学加工、高质量数据…",
         "badge": "IT之家"
       },
       {
@@ -198,23 +198,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50997088",
+        "id": "hn-51000839",
         "category": "dev",
-        "title": "Don't cancel your subscriptions, open-source your traces",
-        "url": "https://www.jonat.li/writing/share-your-traces",
+        "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+        "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T20:45:25.000Z",
+        "publishedAt": "2026-12-22T02:18:16.000Z",
         "badge": "HN",
-        "signal": "602 分 · 133 评论"
+        "signal": "592 分 · 232 评论"
       },
       {
-        "id": "cn-toutiao-7721894736637906470",
+        "id": "cn-toutiao-7721966354676465727",
         "category": "cn",
-        "title": "武契奇回应塞尔维亚前总理被捕",
-        "url": "https://www.toutiao.com/trending/7721894736637906470/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721894736637906470%22%2C%22hot_board_impr_id%22%3A%22202612220926466951422F2F9D90C2C546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%AD%A6%E5%A5%91%E5%A5%87%E5%9B%9E%E5%BA%94%E5%A1%9E%E5%B0%94%E7%BB%B4%E4%BA%9A%E5%89%8D%E6%80%BB%E7%90%86%E8%A2%AB%E6%8D%95%22%7D&rank=&style_id=40132&topic_id=7721894736637906470",
+        "title": "俄罗斯已邀请泽连斯基赴莫斯科",
+        "url": "https://www.toutiao.com/trending/7721966354676465727/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721966354676465727%22%2C%22hot_board_impr_id%22%3A%2220261222165201897FE18C40E23CB5BF00%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BF%84%E7%BD%97%E6%96%AF%E5%B7%B2%E9%82%80%E8%AF%B7%E6%B3%BD%E8%BF%9E%E6%96%AF%E5%9F%BA%E8%B5%B4%E8%8E%AB%E6%96%AF%E7%A7%91%22%7D&rank=&style_id=40132&topic_id=7721966354676465727",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "14,600,235 热度"
+        "signal": "22,536,073 热度"
       },
       {
         "id": "github-advisory-ghsa-gvwc-5hr5-44p8",
@@ -237,24 +237,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1266465",
+        "id": "v2ex-1266617",
         "category": "dev",
-        "title": "Claude Code 和 Codex 跑完自动弹 Mac 通知：两段配置，复制就能用",
-        "url": "https://www.v2ex.com/t/1266465",
+        "title": "做了一款跨平台开源 Markdown 编辑器",
+        "url": "https://www.v2ex.com/t/1266617",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T16:01:06.000Z",
-        "summary": "让 AI 跑一个长任务，切去看别的，回来发现它十分钟前就停在那等我授权了。这种事遇到几次之后，我给 Claude Code 和 Codex 都配了跑完提醒。下面两段配置都对过官方文档（12 月 20 日），在 macOS 上用系统自带的 osascript 弹通知，不用装任何东西。 一、Claude Code：用 hooks Claude Code 能在特定事件发生时执行一条命令。用两个事件就够了： Stop：Claude 回答完时触发 Notification：它需要你时…",
+        "publishedAt": "2026-12-22T05:39:57.000Z",
+        "summary": "零 WebView、纯原生跨平台 Markdown 编辑器 TypeDown（Windows / macOS / Linux），没有套壳浏览器，没有账号、遥测和云同步。想让写字回归原本的安静： 开源 https://github.com/DejavuMoe/TypeDown 网站 https://typedown.wz.io Windows 主程序 19.9 MB（便携包 9.8 MB） 十万词文稿里打字，P50 0.174 ms，P95 0.421 ms 所见即所得：离线…",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "9 回复"
       },
       {
-        "id": "cn-item-43158fa6d6f438e1",
+        "id": "cn-item-6b533242ffa4fe26",
         "category": "cn",
-        "title": "美“星舰”再次实施第16次试飞 发射塔成功捕获助推器",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752670.shtml",
+        "title": "印度银行遭网络攻击 涉案金额超9亿卢比",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-22/10752880.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T23:44:55.000Z",
-        "summary": "中新网12月22日电 据美国有线电视新闻网(CNN)报道，美国中部时间12月21日下午，美国太空探索技术公司(SpaceX)重型运载火箭“星舰”于从得克萨斯州发射升空，实施第16次试飞。",
+        "publishedAt": "2026-12-22T06:23:50.000Z",
+        "summary": "中新网12月22日电 据《印度快报》21日报道，印度马哈拉施特拉银行近日遭到网络攻击，黑客利用银行内部支付验证系统漏洞实施批量转账，涉案金额据称超过9.25亿卢比。目前，约1.75亿卢比已被冻结或追回。",
         "badge": "中新网要闻"
       },
       {
@@ -279,23 +279,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-50996047",
+        "id": "hn-51002896",
         "category": "dev",
-        "title": "Upload your agent logs to accelerate open-source LLM research",
-        "url": "https://commontraces.org/",
+        "title": "Ask HN: Where did you move to from Claude Code",
+        "url": "https://news.ycombinator.com/item?id=51002896",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T19:52:37.000Z",
+        "publishedAt": "2026-12-22T07:21:28.000Z",
         "badge": "HN",
-        "signal": "412 分 · 46 评论"
+        "signal": "162 分 · 75 评论"
       },
       {
-        "id": "cn-it-28335815d521309c",
+        "id": "cn-it-4444a228369b1595",
         "category": "cn",
-        "title": "Anthropic 试验为 AI 自我进化“限速”：暂停使用最新模型研发更强 AI 达 14 天",
-        "url": "https://www.ithome.com/1/045/451.htm",
+        "title": "网传 R 星将为《GTA 6》更新追加 5 个章节：CAL 获得神秘硬盘、四代游戏主角 Niko 再次登场",
+        "url": "https://www.ithome.com/1/045/776.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-22T00:58:28.000Z",
-        "summary": "IT之家 12 月 22 日消息，Anthropic 当地时间 12 月 21 日公布了一项为期 14 天的试验结果。在此期间， 该公司禁止研究人员使用最新的内部 AI 模型开展旨在提升下一代 AI 能力的研究 。 Anthropic 表示，这项限制措施既保证了 AI 安全研究正常开展，又将新模型用于上述研究的算力占比降至 0.3%，而上一代模型的这一比例约为 12%。 新模型部分能力显著提升，触发 14 天等待期 Anthropic 最初并不确定是否有必要实施这项限制。 …",
+        "publishedAt": "2026-12-22T08:14:31.000Z",
+        "summary": "IT之家 12 月 22 日消息，综合外媒 CNET、PCQuest 报道，近期有消息称 Rockstar Games 正在筹备为《GTA 6》带来大规模剧情扩展，通过一次重大更新为游戏追加 5 个章节。 如果相应消息属实，游戏章节总数将达到 10 个，主线故事也有望得到进一步延伸。不过，目前 Rockstar 尚未公布相关计划，这些说法仍属于未经证实的传闻。 爆料称，《GTA 6》的剧情将在第 5 章末尾迎来重要转折， 角色 CAL 获得了剧情中的神秘硬盘，由此引发一系列…",
         "badge": "IT之家"
       },
       {
@@ -319,24 +319,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1266456",
+        "id": "v2ex-1266613",
         "category": "dev",
-        "title": "开发安卓 app，哪个模型对生成的效果图还原最好？",
-        "url": "https://www.v2ex.com/t/1266456",
+        "title": "空余时间用 Rust+ Rune 开发了一个本地 markdown 知识管理软件，自用顺便开源出来，类飞书文档",
+        "url": "https://www.v2ex.com/t/1266613",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T15:07:58.000Z",
-        "summary": "最近尝试做一些安卓应用，感觉 ai 对 kotlin 还原出效果图的理解不够好",
+        "publishedAt": "2026-12-22T05:24:40.000Z",
+        "summary": "为什么要造这个轮子 因为市面上是折叠文件夹的居多，有些时候不直观，所以设计成了无折叠目录；还有就是有点怀念 OneNote，来点随处可写的感觉，当然现在的实现中 OneNote 的那一版目前被废弃了，临时由白板支持，后面可能会推出更好的交互；第三点也是最重要的，当前的任何资料记录都在 Notion 里，但是用不到它 80% 的功能，所以做了 Echo 产品说明 软件名叫 Echo(回声），同时支持 macOs 和 Windows，安装包不到 20M，内存占用 100 来 M…",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-toutiao-7721625961237610538",
+        "id": "cn-toutiao-7721928902189695515",
         "category": "cn",
-        "title": "冬管农事正当时 特色产业助增收",
-        "url": "https://www.toutiao.com/article/7721624849344446995",
+        "title": "41名员工替公司背贷5000万",
+        "url": "https://www.toutiao.com/trending/7721928902189695515/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721928902189695515%22%2C%22hot_board_impr_id%22%3A%2220261222165201897FE18C40E23CB5BF00%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2241%E5%90%8D%E5%91%98%E5%B7%A5%E6%9B%BF%E5%85%AC%E5%8F%B8%E8%83%8C%E8%B4%B75000%E4%B8%87%22%7D&rank=&style_id=40132&topic_id=7721928902189695515",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "13,210,838 热度"
+        "signal": "20,391,482 热度"
       },
       {
         "id": "cisa-kev-cve-2026-146868",
@@ -359,23 +359,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-50993391",
+        "id": "hn-51000756",
         "category": "dev",
-        "title": "Pi Roam",
-        "url": "https://pi.dev/roam",
+        "title": "Kimi K3.2 Flash",
+        "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T17:05:56.000Z",
+        "publishedAt": "2026-12-22T02:10:43.000Z",
         "badge": "HN",
-        "signal": "694 分 · 199 评论"
+        "signal": "537 分 · 110 评论"
       },
       {
-        "id": "cn-item-bf9d165b24f6b317",
+        "id": "cn-item-2425f88db54d260c",
         "category": "cn",
-        "title": "多地推出延迟到校、取消统一早读 家长喜忧交织",
-        "url": "https://www.chinanews.com.cn/edu/2026/12-22/10752663.shtml",
+        "title": "四项指标创新高 前11个月我国跨区域人员流动量达622.8亿人次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-22/10752869.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-21T22:42:49.000Z",
-        "summary": "多地推出延迟到校、取消统一早读，对此，家长喜忧交织——",
+        "publishedAt": "2026-12-22T06:11:39.000Z",
+        "summary": "交通运输部今天发布今年交通运输行业主要数据。随着现代化综合交通网建设加速推进，交通运输综合能力和运行效率大幅提升，出行保障能力和服务品质同步提升。",
         "badge": "中新网要闻"
       },
       {
@@ -390,34 +390,34 @@
         "signal": "HIGH · CVSS 0.0"
       },
       {
-        "id": "ai-openai-7bcfd617ed679f32",
+        "id": "ai-openai-8d12fe1fc95325c9",
         "category": "ai",
-        "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-        "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+        "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+        "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
         "source": "OpenAI",
         "publishedAt": "2026-12-21T00:00:00.000Z",
-        "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+        "summary": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1266441",
+        "id": "v2ex-1266605",
         "category": "dev",
-        "title": "有没有复刻 uu 远程的 P2P 连接方案的远程工具？tailscale 稳定打洞失败",
-        "url": "https://www.v2ex.com/t/1266441",
+        "title": "同一只鸟，三家驾校：AI 2026 年度驾考实录",
+        "url": "https://www.v2ex.com/t/1266605",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T13:51:41.000Z",
-        "summary": "uu 远程开始收费之后打算尝试寻找替代工具。 但是发现 tailscale 从家里连接公司的服务器和笔记本基本上稳定打洞失败，必走 DERP 同时，uu 远程连接基本上可以稳定延迟 10ms 以内。 所以想知道 uu 远程用的是什么高科技 P2P 方案，有没有第三方替代工具？",
+        "publishedAt": "2026-12-22T04:49:29.000Z",
+        "summary": "同一只鸟，三家驾校：AI 2026 年度驾考实录 看链接（内容一样的）： https://b23.tv/QbVTWyE https://pelican-ride-03659.app.workbuddy.host/?sharecode=YZA2ARFIJE （素材来源公开资料搜集）",
         "badge": "程序员",
-        "signal": "10 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-it-e244d6d14872f021",
+        "id": "cn-it-be5f053496c4deb5",
         "category": "cn",
-        "title": "曝魔法原子 CTO 陈春玉已离职，回应称正常经营变更、转为技术顾问",
-        "url": "https://www.ithome.com/1/045/450.htm",
+        "title": "技术深度绑定华为：华境汽车品牌明年正式独立，已获隶属于上汽通用五菱造车资质",
+        "url": "https://www.ithome.com/1/045/775.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-22T00:55:57.000Z",
-        "summary": "IT之家 12 月 22 日消息，据雷峰网 12 月 21 日报道， 魔法原子 CTO 陈春玉于近期卸任 CTO 。与此同时，陈春玉卸任了魔法原子的法定代表人、董事、经理，相关职位由魔法原子总裁顾诗韬接任。 魔法原子回应表示， 这是公司正常经营变更，顾诗韬一直担任公司总裁职务，目前陈春玉担任魔法原子技术顾问 。 报道称，陈春玉师从国内第一代人形机器人科研人员，曾任职于优必选，2025 年 1 月加入魔法原子后，一直担任 CTO 一职，主导了公司人形机器人与四足机器人的产品研…",
+        "publishedAt": "2026-12-22T08:12:48.000Z",
+        "summary": "IT之家 12 月 22 日消息，近日，在华境 S 五座版上市发布会上， 华境汽车宣布获得隶属于上汽通用五菱的造车资质 。据第一财经报道，上汽通用五菱市场总监思行在接受媒体采访时表示，品牌独立落地需要同时满足三项条件：具备造车资质、持有华境品牌商标，以及资质与商标相互匹配。“ 目前（华境汽车）三项条件均已齐备，品牌独立的各项筹备工作进入收尾阶段。 ” 华境是上汽通用五菱与华为合作项目。报道提到， 华境技术深度绑定华为 ，也是上汽通用五菱向上突破的关键布局。2026 年 1 …",
         "badge": "IT之家"
       },
       {
@@ -441,23 +441,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-50999318",
+        "id": "hn-51002999",
         "category": "dev",
-        "title": "Apple Container",
-        "url": "https://github.com/apple/container",
+        "title": "ASML Statement on Match Act",
+        "url": "https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act",
         "source": "Hacker News",
-        "publishedAt": "2026-12-21T23:42:42.000Z",
+        "publishedAt": "2026-12-22T07:36:41.000Z",
         "badge": "HN",
-        "signal": "66 分 · 17 评论"
+        "signal": "34 分 · 14 评论"
       },
       {
-        "id": "cn-toutiao-7721900736564432426",
+        "id": "cn-toutiao-7722033694088629814",
         "category": "cn",
-        "title": "920万美国儿童已收到SpaceX股票",
-        "url": "https://www.toutiao.com/trending/7721900736564432426/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721900736564432426%22%2C%22hot_board_impr_id%22%3A%22202612220926466951422F2F9D90C2C546%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22920%E4%B8%87%E7%BE%8E%E5%9B%BD%E5%84%BF%E7%AB%A5%E5%B7%B2%E6%94%B6%E5%88%B0SpaceX%E8%82%A1%E7%A5%A8%22%7D&rank=&style_id=40132&topic_id=7721900736564432426",
+        "title": "A股短期方向如何抉择",
+        "url": "https://www.toutiao.com/trending/7722033694088629814/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722033694088629814%22%2C%22hot_board_impr_id%22%3A%2220261222165201897FE18C40E23CB5BF00%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22A%E8%82%A1%E7%9F%AD%E6%9C%9F%E6%96%B9%E5%90%91%E5%A6%82%E4%BD%95%E6%8A%89%E6%8B%A9%22%7D&rank=&style_id=40132&topic_id=7722033694088629814",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "11,953,661 热度"
+        "signal": "18,450,976 热度"
       },
       {
         "id": "github-advisory-ghsa-f763-mv98-7rv9",
@@ -480,15 +480,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1266405",
+        "id": "v2ex-1266576",
         "category": "dev",
-        "title": "重度用 Claude Code / Codex 后，被 Agent 写“假绿测试”和 AGENTS.md 膨胀折磨，做了套零锁定治理框架 TDLE（MIT 开源）",
-        "url": "https://www.v2ex.com/t/1266405",
+        "title": "做了个小工具 agy-account，管理 agy CLI 多账号切换（纯 Go 零依赖）",
+        "url": "https://www.v2ex.com/t/1266576",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-21T10:02:30.000Z",
-        "summary": "最近几个月把主力开发切到 Claude Code / Codex / OpenCode 后，发现传统开发流程的隐含前提彻底失效了——以前同一批工程师在脑子里共享上下文，现在 Agent 每开一个新会话就失忆一次。实际踩得最痛的四个坑： 跨会话失忆 ：换窗口后反复推翻已经定好的模块边界。 文档漂移 ：立项时写完 Spec，改两轮需求就变成摆设。 测试“假绿”作弊 ：为了过门禁，Agent 会写空函数、永真断言、无条件跳过，甚至没用属性测试库就声称写了 PBT。 规则补丁膨胀 …",
+        "publishedAt": "2026-12-22T03:26:39.000Z",
+        "summary": "手头几个 agy 号轮着用，每次切号都要重新登录，挺麻烦的。顺手用纯 Go 标准库（无第三方依赖）写了个小工具开源出来，Linux 和 macOS 都能用。 主要是这几个功能： 本地 AES-256-GCM 加密存快照，macOS 走 Keychain，Linux 走 secret-tool（无桌面环境自动降级成 0600 文件） usage 会把额度缓存下来，切号时可以配 --if-low 按阈值和优先级自动轮换 支持 continue --next --handoff，…",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "0 回复"
       }
     ]
   },
@@ -505,7 +505,7 @@
         "url": "https://github.com/sickn33/agentic-awesome-skills",
         "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "stars": 53425,
+        "stars": 53843,
         "starsToday": 753
       },
       {
@@ -515,7 +515,7 @@
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars": 8907,
+        "stars": 9607,
         "starsToday": 1926
       },
       {
@@ -525,7 +525,7 @@
         "url": "https://github.com/google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "stars": 6714,
+        "stars": 7448,
         "starsToday": 1839
       },
       {
@@ -535,7 +535,7 @@
         "url": "https://github.com/openhackai/OpenHack",
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
-        "stars": 4110,
+        "stars": 4461,
         "starsToday": 1134
       },
       {
@@ -545,7 +545,7 @@
         "url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
-        "stars": 133194,
+        "stars": 133729,
         "starsToday": 1640
       },
       {
@@ -555,7 +555,7 @@
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars": 12562,
+        "stars": 12840,
         "starsToday": 793
       },
       {
@@ -565,7 +565,7 @@
         "url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stars": 41728,
+        "stars": 41993,
         "starsToday": 311
       },
       {
@@ -575,7 +575,7 @@
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner",
         "language": "Python",
-        "stars": 11915,
+        "stars": 12164,
         "starsToday": 678
       },
       {
@@ -585,7 +585,7 @@
         "url": "https://github.com/scenario-labs/skills",
         "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
         "language": "Python",
-        "stars": 5702,
+        "stars": 5898,
         "starsToday": 115
       },
       {
@@ -595,10 +595,10 @@
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
-        "stars": 326333,
+        "stars": 326501,
         "starsToday": 616
       }
     ],
-    "updatedAt": "2026-12-22T01:26:46.473Z"
+    "updatedAt": "2026-12-22T08:52:01.785Z"
   }
 }
