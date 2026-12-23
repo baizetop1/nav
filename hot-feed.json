@@ -1,29 +1,28 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-23T17:18:49.800Z",
+  "generatedAt": "2026-12-23T22:57:47.296Z",
   "intelligence": {
-    "updatedAt": "2026-12-23T17:18:49.800Z",
+    "updatedAt": "2026-12-23T22:57:47.296Z",
     "items": [
       {
-        "id": "cn-item-d1d07cb14aca7085",
+        "id": "cn-item-1b41511f01464478",
         "category": "cn",
-        "title": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
+        "title": "盘点2026时尚消费：六成受访青年期待“科技国潮”",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753856.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-23T14:00:42.000Z",
-        "summary": "中新社北京12月23日电 (记者 王恩博)记者23日自中国国家发改委获悉，国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目，预计总投资1931亿元人民币，计划引入民间资本268亿元人民币。",
+        "publishedAt": "2026-12-23T22:46:35.000Z",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-138442",
+        "id": "cisa-kev-cve-2026-156442",
         "category": "security",
-        "title": "ServiceNow ServiceNow AI Platform：ServiceNow AI Platform Unsafe Reflection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+        "title": "Quantum CatDV：Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary c…",
-        "badge": "CVE-2026-138442",
-        "signal": "已遭利用 · 整改期限 2026-12-25"
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+        "badge": "CVE-2026-156442",
+        "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
         "id": "ai-openai-7c825765ca7384c2",
@@ -36,35 +35,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51022963",
+        "id": "hn-51025885",
         "category": "dev",
-        "title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
-        "url": "https://github.com/erfanzar/inferrex",
+        "title": "Shellvetica",
+        "url": "https://eieio.games/shellvetica/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-23T13:43:24.000Z",
+        "publishedAt": "2026-12-23T17:13:48.000Z",
         "badge": "HN",
-        "signal": "197 分 · 45 评论"
+        "signal": "808 分 · 118 评论"
       },
       {
-        "id": "cn-it-4ae3868e17a8b46e",
+        "id": "cn-it-f74ba4a4c619840f",
         "category": "cn",
-        "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
-        "url": "https://www.ithome.com/1/046/607.htm",
+        "title": "OpenAI ChatGPT AI 应用明年 1 月 15 日起不再支持 Intel Mac",
+        "url": "https://www.ithome.com/1/046/611.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-23T16:25:56.000Z",
-        "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景 。 今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯 QClaw 产品中心相关业务和部分团队，将调整至云产品…",
+        "publishedAt": "2026-12-23T22:51:15.000Z",
+        "summary": "IT之家 12 月 24 日消息，OpenAI 宣布将于 2027 年 1 月 15 日开始， 旗下 ChatGPT 应用和多款 Codex 工具将停止支持 Intel 芯片的 Mac 设备。 在 12 月 18 日发布的 ChatGPT 官方版本说明中，OpenAI 针对 Intel Mac 用户发布重要通知，IT之家翻译如下： 对基于英特尔处理器的 Mac 电脑的支持将于 2027 年 1 月 15 日结束 2027 年 1 月 15 日开始，OpenAI 将停止对基于…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-4pqj-3c56-5fqq",
+        "id": "github-advisory-ghsa-wm65-64rq-rh8r",
         "category": "security",
-        "title": "OpenClaw : Workspace dotenv files could override provider credentials",
-        "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
+        "title": "WsgiDAV: Intermediate-symlink escape bypasses FilesystemProvider containment",
+        "url": "https://github.com/advisories/GHSA-wm65-64rq-rh8r",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-22T22:46:54.000Z",
-        "summary": "### Summary Workspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary. This adviso…",
-        "badge": "CVE-2026-59261",
-        "signal": "HIGH · CVSS 7.1"
+        "publishedAt": "2026-12-23T22:00:01.000Z",
+        "summary": "WsgiDAV is a generic and extendable WebDAV server based on WSGI. Prior to 4.3.5, FilesystemProvider in wsgidav/fs_dav_provider.py performs a lexical root-containment check with os.path.abspath and, when follow_symlinks is false, checks onl…",
+        "badge": "CVE-2026-55560",
+        "signal": "HIGH · CVSS 7.4"
       },
       {
         "id": "ai-google-deepmind-3df0162a4f68cdb9",
@@ -88,24 +87,24 @@
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7722472849290756646",
+        "id": "cn-toutiao-7721670567514079282",
         "category": "cn",
-        "title": "人民日报：“经济寒冬论”是流感病毒",
-        "url": "https://www.toutiao.com/trending/7722472849290756646/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722472849290756646%22%2C%22hot_board_impr_id%22%3A%2220261224011849D0D3425C4354591380BE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E6%B0%91%E6%97%A5%E6%8A%A5%EF%BC%9A%E2%80%9C%E7%BB%8F%E6%B5%8E%E5%AF%92%E5%86%AC%E8%AE%BA%E2%80%9D%E6%98%AF%E6%B5%81%E6%84%9F%E7%97%85%E6%AF%92%22%7D&rank=&style_id=40132&topic_id=7722472849290756646",
+        "title": "上海：打车改革阵痛期请大家谅解",
+        "url": "https://www.toutiao.com/trending/7721670567514079282/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721670567514079282%22%2C%22hot_board_impr_id%22%3A%22202612240657467B3FAFE5EA4B508968B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%8A%E6%B5%B7%EF%BC%9A%E6%89%93%E8%BD%A6%E6%94%B9%E9%9D%A9%E9%98%B5%E7%97%9B%E6%9C%9F%E8%AF%B7%E5%A4%A7%E5%AE%B6%E8%B0%85%E8%A7%A3%22%7D&rank=&style_id=40132&topic_id=7721670567514079282",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "10,141,648 热度"
+        "signal": "11,155,241 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-145459",
+        "id": "cisa-kev-cve-2026-156441",
         "category": "security",
-        "title": "Apple iOS and iPadOS：Apple iOS and iPadOS SQL Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
+        "title": "Quantum CatDV：Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-        "badge": "CVE-2026-145459",
-        "signal": "已遭利用 · 整改期限 2026-12-25"
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authentica…",
+        "badge": "CVE-2026-156441",
+        "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
         "id": "ai-hugging-face-67626c11204e8ab4",
@@ -117,35 +116,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51025260",
+        "id": "hn-50999769",
         "category": "dev",
-        "title": "Beating optimized CUDA with ordinary Rust",
-        "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+        "title": "We are entering the software singularity",
+        "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-23T16:29:20.000Z",
+        "publishedAt": "2026-12-22T00:22:44.000Z",
         "badge": "HN",
-        "signal": "43 分 · 3 评论"
+        "signal": "159 分 · 213 评论"
       },
       {
-        "id": "cn-item-b2af14bac06523bc",
+        "id": "cn-item-3651e2c2f465d201",
         "category": "cn",
-        "title": "大熊猫“明浜”迎20岁生日 中日“粉丝”相聚庆生",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753719.shtml",
+        "title": "“AI+消费”多点开花，打开市场增长新空间",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753853.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-23T11:56:46.000Z",
-        "summary": "中新社广西柳州12月23日电 (林馨)旅日归国大熊猫“明浜”23日在广西柳州市动物园迎来20周岁生日。来自中国与日本的大熊猫“粉丝”冒雨相聚，为这只象征中日联合繁育研究成果的大熊猫庆生。",
+        "publishedAt": "2026-12-23T22:25:28.000Z",
+        "summary": "智能好物激发商品消费热情，技术赋能推动服务迭代升级",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-crg9-c62w-j2p5",
+        "id": "github-advisory-ghsa-4pqj-3c56-5fqq",
         "category": "security",
-        "title": "OpenClaw : OpenShell filesystem mutations could race path validation",
-        "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
+        "title": "OpenClaw : Workspace dotenv files could override provider credentials",
+        "url": "https://github.com/advisories/GHSA-4pqj-3c56-5fqq",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-22T22:46:23.000Z",
-        "summary": "### Summary OpenShell filesystem mutations could race path validation. In affected versions, `remove`, `mkdir`, or `rename` could act on a different filesystem target after OpenClaw completed its sandbox path-safety check. This advisory is…",
-        "badge": "CVE-2026-100597",
-        "signal": "HIGH · CVSS 7.8"
+        "publishedAt": "2026-12-22T22:46:54.000Z",
+        "summary": "### Summary Workspace dotenv files could override provider credentials. In affected versions, a lower-trust caller or configured input path could expose data or credentials that should have remained within the trusted boundary. This adviso…",
+        "badge": "CVE-2026-59261",
+        "signal": "HIGH · CVSS 7.1"
       },
       {
         "id": "ai-openai-485b3725f878d0a2",
@@ -169,25 +168,25 @@
         "signal": "14 回复"
       },
       {
-        "id": "cn-it-ddacad3fc263e494",
+        "id": "cn-it-e0e027f0d101af25",
         "category": "cn",
-        "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
-        "url": "https://www.ithome.com/1/046/606.htm",
+        "title": "特斯拉首辆私人版 Cybercab 交付：无方向盘，新车自己开到家",
+        "url": "https://www.ithome.com/1/046/610.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-23T16:13:41.000Z",
-        "summary": "IT之家 12 月 24 日消息，博主 @鹏鹏君驾到 分享了一个华为鸿蒙 HarmonyOS 系统的小彩蛋 ——“遥遥领先”Emoji 表情。他表示：“ 听说上面的表情，只有鸿蒙手机才能看到。 ” IT之家注意到，从网页端查看博主的微博确实无法看见这一表情， 不过搭载鸿蒙系统的手机上却可以正常显示 （安卓 / iOS 端也无法正常显示，安卓显示为空白，iOS 显示“？”）。 IT之家注：Emoji 表情符号系统最初由栗田穰崇创作，采用 12×12 像素设计。2010 年 1…",
+        "publishedAt": "2026-12-23T22:49:57.000Z",
+        "summary": "IT之家 12 月 24 日消息，美国当地时间 12 月 23 日，特斯拉 CEO 埃隆 · 马斯克（Elon Musk）在 X 平台转发了一段新车交付视频，宣布特斯拉首次向外部客户交付 Cybercab 无人驾驶汽车。随后他又补充道：“当然，它是自己开过去交付的。” 这辆金色 Cybercab 的车主是美国得克萨斯州奥斯汀市的房地产经纪人、当地特斯拉车主俱乐部创始人马特 · 霍尔姆（Matt Holm）。这也是他拥有的第十辆特斯拉汽车。 霍尔姆在 X 平台发布了一系列视频…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-152070",
+        "id": "cisa-kev-cve-2026-125615",
         "category": "security",
-        "title": "Acronis Acronis Backup：Acronis Backup Improper Authorization Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
+        "title": "Six Apart Movable Type：Six Apart Movable Type OS Command Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Acronis Backup plugin for cPanel & WHM contains an improper authorization vulnerability in the system log collection that allows for local privilege escalation.",
-        "badge": "CVE-2026-152070",
-        "signal": "已遭利用 · 整改期限 2027-01-01"
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+        "badge": "CVE-2026-125615",
+        "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
         "id": "ai-google-deepmind-f2fa605e58ec3ccf",
@@ -199,34 +198,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51019938",
+        "id": "hn-51026332",
         "category": "dev",
-        "title": "Tell HN: Claude Is Stopping My Everything",
-        "url": "https://news.ycombinator.com/item?id=51019938",
+        "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-23T08:07:08.000Z",
+        "publishedAt": "2026-12-23T17:46:50.000Z",
         "badge": "HN",
-        "signal": "1301 分 · 553 评论"
+        "signal": "288 分 · 142 评论"
       },
       {
-        "id": "cn-toutiao-7722484031362698794",
+        "id": "cn-toutiao-7722437134095613994",
         "category": "cn",
-        "title": "美国对华芯片禁令日本为何反对",
-        "url": "https://www.toutiao.com/trending/7722484031362698794/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722484031362698794%22%2C%22hot_board_impr_id%22%3A%2220261224011849D0D3425C4354591380BE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E5%AF%B9%E5%8D%8E%E8%8A%AF%E7%89%87%E7%A6%81%E4%BB%A4%E6%97%A5%E6%9C%AC%E4%B8%BA%E4%BD%95%E5%8F%8D%E5%AF%B9%22%7D&rank=&style_id=40132&topic_id=7722484031362698794",
+        "title": "胡衡华被双开：搞家族式腐败",
+        "url": "https://www.toutiao.com/trending/7722437134095613994/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722437134095613994%22%2C%22hot_board_impr_id%22%3A%22202612240657467B3FAFE5EA4B508968B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%83%A1%E8%A1%A1%E5%8D%8E%E8%A2%AB%E5%8F%8C%E5%BC%80%EF%BC%9A%E6%90%9E%E5%AE%B6%E6%97%8F%E5%BC%8F%E8%85%90%E8%B4%A5%22%7D&rank=&style_id=40132&topic_id=7722437134095613994",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "9,176,543 热度"
+        "signal": "10,093,679 热度"
       },
       {
-        "id": "github-advisory-ghsa-8xxh-v4vc-qvm4",
+        "id": "github-advisory-ghsa-crg9-c62w-j2p5",
         "category": "security",
-        "title": "OpenClaw : Cron tool could accept mixed-case command payloads",
-        "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
+        "title": "OpenClaw : OpenShell filesystem mutations could race path validation",
+        "url": "https://github.com/advisories/GHSA-crg9-c62w-j2p5",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-22T22:45:16.000Z",
-        "summary": "### Summary Cron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job. This advisory is scoped to cron jobs …",
-        "badge": "CVE-2026-100580",
-        "signal": "HIGH · CVSS 8.8"
+        "publishedAt": "2026-12-22T22:46:23.000Z",
+        "summary": "### Summary OpenShell filesystem mutations could race path validation. In affected versions, `remove`, `mkdir`, or `rename` could act on a different filesystem target after OpenClaw completed its sandbox path-safety check. This advisory is…",
+        "badge": "CVE-2026-100597",
+        "signal": "HIGH · CVSS 7.8"
       },
       {
         "id": "ai-hugging-face-52890464b930b8e6",
@@ -246,28 +245,28 @@
         "publishedAt": "2026-12-23T12:50:22.000Z",
         "summary": "ai 时代软件更追求的是定制化，可能一个软件只适合一个人使用，以后那种提高工作效率，不带核心功能的软件就没有开源的必要了，这类东西以后分享的更应该是整体思路，不要抱有幻想，更别觉得自己开发出来的东西能有几万人使用，付费率 100%，没有 ai 的时候都做不到的",
         "badge": "程序员",
-        "signal": "19 回复"
+        "signal": "20 回复"
       },
       {
-        "id": "cn-item-0480484b41279e84",
+        "id": "cn-item-25ce38a87f97d984",
         "category": "cn",
-        "title": "（经济观察）中国割草机器人“种草”全球 智能技术助企业出海",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753721.shtml",
+        "title": "真相来了丨个头大的都是催大的吗？关于草莓的最新消费提示",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-24/10753852.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-23T11:54:18.000Z",
-        "summary": "中新社北京12月23日电 (邸子瀛)中国无边界割草机器人正加速“种草”全球，愈加得到海外市场青睐。智能技术对产品性能的支撑，渐成中国产品出海的优势所在。",
+        "publishedAt": "2026-12-23T22:17:01.000Z",
+        "summary": "当下正是草莓大量上市的时节，一些关于草莓的传言又开始“重出江湖”。比如：草莓的个头大是因为使用了膨大素；空心草莓是打药造成的等等。这些关于草莓的传言都是真的吗？",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-152079",
+        "id": "cisa-kev-cve-2026-144980",
         "category": "security",
-        "title": "Acronis Acronis Backup：Acronis Backup OS Command Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
+        "title": "Six Apart Movable Type：Six Apart Movable Type Observable Discrepancy Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Acronis Backup plugin for cPanel & WHM contains an OS command injection vulnerability that allows for local privilege escalation.",
-        "badge": "CVE-2026-152079",
-        "signal": "已遭利用 · 整改期限 2027-01-01"
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
+        "badge": "CVE-2026-144980",
+        "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
         "id": "ai-openai-bcb138e2775990be",
@@ -280,35 +279,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51022690",
+        "id": "hn-51028154",
         "category": "dev",
-        "title": "Undocumented Hacker News Features",
-        "url": "https://github.com/minimaxir/hacker-news-undocumented",
+        "title": "Reverse-engineering a tiny 1980s chip that plays Christmas tunes (2021)",
+        "url": "http://www.righto.com/2021/12/reverse-engineering-tiny-1980s-chip.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-23T13:18:34.000Z",
+        "publishedAt": "2026-12-23T20:02:11.000Z",
         "badge": "HN",
-        "signal": "363 分 · 105 评论"
+        "signal": "100 分 · 23 评论"
       },
       {
-        "id": "cn-it-239ecc3ad8ec81e1",
+        "id": "cn-it-c3b3c8777c49a656",
         "category": "cn",
-        "title": "Epic 喜加一：《Fortune Seller》游戏免费领取",
-        "url": "https://www.ithome.com/1/046/605.htm",
+        "title": "微软改造 Win11 驱动生态：把安全软件“请出”系统核心，以后电脑更难黑屏了",
+        "url": "https://www.ithome.com/1/046/609.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-23T16:05:22.000Z",
-        "summary": "IT之家 12 月 24 日消息，Epic 今日送出的游戏是《Fortune Seller》， 限免截至 12 月 25 日 0:00 。 领取链接： 《Fortune Seller》 IT之家附《Fortune Seller》游戏简介： 以古物为筹码，售卖命运 欢迎来到 《Fortune Seller》，这款风格诡谲黑暗的 Roguelike 游戏，讲述经营古董小店的故事。在这里每一笔交易都可能是你的最后一单，你的时日所剩无几。 你继承了一间落满灰尘的小店，还有堆积如山的…",
+        "publishedAt": "2026-12-23T22:44:10.000Z",
+        "summary": "IT之家 12 月 24 日消息，微软于 12 月 21 日发布驱动质量计划（DQI）年终更新报告，回顾了 2026 年第四季度 Windows 驱动生态的最新进展。 IT之家援引博文介绍，微软表示现行的发展策略主要聚焦 2 个方面， 其一是让更多安全防护脱离内核运行，其二是提高驱动的准入和认证门槛。 在让更多安全防护脱离内核运行方面，微软于 11 月 17 日发布 Windows 端点安全平台（WESP），通过用户模式接口开放文件系统、进程、注册表和对象管理器等关键信号，…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-4wvr-f35r-f8w4",
+        "id": "github-advisory-ghsa-8xxh-v4vc-qvm4",
         "category": "security",
-        "title": "OpenClaw : message.action could trust spoofed requester provenance",
-        "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
+        "title": "OpenClaw : Cron tool could accept mixed-case command payloads",
+        "url": "https://github.com/advisories/GHSA-8xxh-v4vc-qvm4",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-22T22:44:44.000Z",
-        "summary": "### Summary `message.action` could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks. This adv…",
-        "badge": "CVE-2026-100579",
-        "signal": "HIGH · CVSS 7.6"
+        "publishedAt": "2026-12-22T22:45:16.000Z",
+        "summary": "### Summary Cron tool could accept mixed-case command payloads. In affected versions, a mixed-case payload kind could pass the agent-facing shell-execution guard and later normalize into a command job. This advisory is scoped to cron jobs …",
+        "badge": "CVE-2026-100580",
+        "signal": "HIGH · CVSS 8.8"
       },
       {
         "id": "ai-google-deepmind-ec20092f3711ddfa",
@@ -328,7 +327,7 @@
         "publishedAt": "2026-12-23T10:34:48.000Z",
         "summary": "GPT 历代模型的迭代速度",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "1 回复"
       },
       {
         "id": "cn-toutiao-7722478307593453619",
@@ -337,18 +336,18 @@
         "url": "https://www.toutiao.com/article/7722410767881962047",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "8,303,279 热度"
+        "signal": "9,133,139 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-146888",
+        "id": "cisa-kev-cve-2026-138442",
         "category": "security",
-        "title": "Mitel MiCollab：Mitel MiCollab OS Command Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
+        "title": "ServiceNow ServiceNow AI Platform：ServiceNow AI Platform Unsafe Reflection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Mitel MiCollab contains an OS command injection vulnerability that could allow an unauthenticated remote attacker to execute arbitrary commands on the affected system due to insufficient validation of attacker-controlled input.",
-        "badge": "CVE-2026-146888",
-        "signal": "已遭利用 · 整改期限 2026-12-21"
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary c…",
+        "badge": "CVE-2026-138442",
+        "signal": "已遭利用 · 整改期限 2026-12-25"
       },
       {
         "id": "ai-hugging-face-69748ed582278ac1",
@@ -360,35 +359,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51022703",
+        "id": "hn-51028780",
         "category": "dev",
-        "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
-        "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+        "title": "Paged Out Issue #10 [pdf]",
+        "url": "https://pagedout.institute/download/PagedOut_010.pdf",
         "source": "Hacker News",
-        "publishedAt": "2026-12-23T13:19:20.000Z",
+        "publishedAt": "2026-12-23T20:57:30.000Z",
         "badge": "HN",
-        "signal": "330 分 · 110 评论"
+        "signal": "79 分 · 7 评论"
       },
       {
-        "id": "cn-item-df9ac838d667d942",
+        "id": "cn-item-d1d07cb14aca7085",
         "category": "cn",
-        "title": "关于荆州市公安县丹水河污染问题调查处理情况的通报",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-23/10753723.shtml",
+        "title": "国家发改委向民企推介46个投资项目 涉水利铁路等行业",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-23/10753791.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-23T11:45:43.000Z",
-        "summary": "近日，媒体报道反映湖北公安经济开发区青吉工业园部分企业违法排污造成丹水河污染相关问题，湖北省委、省政府高度重视，成立由省纪委监委、省生态环境厅、省公安厅、荆州市政府等单位组成的联合调查组，对有关问题依法依规进行提级调查，根据调查情况对相关单位和人员严肃追责问责。",
+        "publishedAt": "2026-12-23T14:00:42.000Z",
+        "summary": "中新社北京12月23日电 (记者 王恩博)记者23日自中国国家发改委获悉，国家发改委民营经济发展局围绕基础设施、制造业、服务业等领域向民营企业公开推介第五批46个投资项目，预计总投资1931亿元人民币，计划引入民间资本268亿元人民币。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-5mrc-77hj-xjxv",
+        "id": "github-advisory-ghsa-4wvr-f35r-f8w4",
         "category": "security",
-        "title": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
-        "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
+        "title": "OpenClaw : message.action could trust spoofed requester provenance",
+        "url": "https://github.com/advisories/GHSA-4wvr-f35r-f8w4",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-22T22:43:47.000Z",
-        "summary": "### Summary Workspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher …",
-        "badge": "CVE-2026-100570",
-        "signal": "HIGH · CVSS 7.8"
+        "publishedAt": "2026-12-22T22:44:44.000Z",
+        "summary": "### Summary `message.action` could trust spoofed requester provenance. In affected versions, a write-scoped caller in an identity-bearing Gateway deployment could supply another sender's identifier to channel authorization checks. This adv…",
+        "badge": "CVE-2026-100579",
+        "signal": "HIGH · CVSS 7.6"
       },
       {
         "id": "ai-openai-f0d10c2831494cc6",
@@ -409,28 +408,28 @@
         "publishedAt": "2026-12-23T10:24:47.000Z",
         "summary": "大家如果需要可以加我微信：fengyeen",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-it-401153d4fc18d743",
+        "id": "cn-it-4ae3868e17a8b46e",
         "category": "cn",
-        "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源",
-        "url": "https://www.ithome.com/1/046/604.htm",
+        "title": "腾讯版“龙虾”退场，QClaw 微信远程办公 AI 助手今日停运",
+        "url": "https://www.ithome.com/1/046/607.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-23T15:59:57.000Z",
-        "summary": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。 演示视频显示，其越狱过程最快约 20 秒即可完成，并能开启系统调试功能、运行 ELF 格式的自制程序。 值得一提的是，虽然 ElNino 支持较新的固件，但目前这套方案尚未实现完整…",
+        "publishedAt": "2026-12-23T16:25:56.000Z",
+        "summary": "IT之家 12 月 24 日消息，腾讯 QClaw 微信远程办公 AI 助手 QClaw 今日 00:00 正式停止运营。根据安排， 除数据备份与迁移功能外，其他功能都会停止使用 。 IT之家注：QClaw 由腾讯电脑管家团队基于 OpenClaw 打造， 今年 3 月开启内测 ； 可微信远程整理文件、执行复杂任务、无需编程基础，适配办公/ 创作/ 开发等多场景 。 今年 7 月，有报道称腾讯发布内部组织调整通知，腾讯 QClaw 产品中心相关业务和部分团队，将调整至云产品…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-146879",
+        "id": "cisa-kev-cve-2026-145459",
         "category": "security",
-        "title": "Mitel MiCollab：Mitel MiCollab Use of Hard-coded Credentials Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146879",
+        "title": "Apple iOS and iPadOS：Apple iOS and iPadOS SQL Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-18T00:00:00.000Z",
-        "summary": "Mitel MiCollab contains a use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality du…",
-        "badge": "CVE-2026-146879",
-        "signal": "已遭利用 · 整改期限 2026-12-21"
+        "publishedAt": "2026-12-22T00:00:00.000Z",
+        "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
+        "badge": "CVE-2026-145459",
+        "signal": "已遭利用 · 整改期限 2026-12-25"
       },
       {
         "id": "ai-google-deepmind-6b2e7b3a5c370fec",
@@ -442,34 +441,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51022194",
+        "id": "hn-51027707",
         "category": "dev",
-        "title": "The UK Web Archive: continuing our work behind the scenes",
-        "url": "https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes",
+        "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+        "url": "https://news.ycombinator.com/item?id=51027707",
         "source": "Hacker News",
-        "publishedAt": "2026-12-23T12:33:51.000Z",
+        "publishedAt": "2026-12-23T19:26:21.000Z",
         "badge": "HN",
-        "signal": "77 分 · 5 评论"
+        "signal": "242 分 · 107 评论"
       },
       {
-        "id": "cn-toutiao-7721670567514079282",
+        "id": "cn-toutiao-7722311763497304626",
         "category": "cn",
-        "title": "上海：打车改革阵痛期请大家谅解",
-        "url": "https://www.toutiao.com/trending/7721670567514079282/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227721670567514079282%22%2C%22hot_board_impr_id%22%3A%2220261224011849D0D3425C4354591380BE%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%B8%8A%E6%B5%B7%EF%BC%9A%E6%89%93%E8%BD%A6%E6%94%B9%E9%9D%A9%E9%98%B5%E7%97%9B%E6%9C%9F%E8%AF%B7%E5%A4%A7%E5%AE%B6%E8%B0%85%E8%A7%A3%22%7D&rank=&style_id=40132&topic_id=7721670567514079282",
+        "title": "媒体：理发岂能无法无天",
+        "url": "https://www.toutiao.com/trending/7722311763497304626/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722311763497304626%22%2C%22hot_board_impr_id%22%3A%22202612240657467B3FAFE5EA4B508968B1%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%AA%92%E4%BD%93%EF%BC%9A%E7%90%86%E5%8F%91%E5%B2%82%E8%83%BD%E6%97%A0%E6%B3%95%E6%97%A0%E5%A4%A9%22%7D&rank=&style_id=40132&topic_id=7722311763497304626",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "7,513,118 热度"
+        "signal": "8,264,006 热度"
       },
       {
-        "id": "github-advisory-ghsa-26xg-pprf-xrpv",
+        "id": "github-advisory-ghsa-5mrc-77hj-xjxv",
         "category": "security",
-        "title": "zeep: XML Signature Wrapping in WS-Security signature verification",
-        "url": "https://github.com/advisories/GHSA-26xg-pprf-xrpv",
+        "title": "OpenClaw: Workspace Cloud SDK arguments could execute code during Gmail setup",
+        "url": "https://github.com/advisories/GHSA-5mrc-77hj-xjxv",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-22T19:48:55.000Z",
-        "summary": "### Summary zeep's WS-Security signature verification (`zeep.wsse.signature.Signature`, `MemorySignature`, `BinarySignature` and `verify_envelope()`) is vulnerable to XML Signature Wrapping (XSW). Verification checked that the signature wa…",
-        "badge": "CVE-2026-150361",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-22T22:43:47.000Z",
+        "summary": "### Summary Workspace Cloud SDK arguments could execute code during Gmail setup. In affected versions, an untrusted workspace `.env` could set `CLOUDSDK_PYTHON_ARGS`. Gmail setup inherited that value when starting `gcloud`, whose launcher …",
+        "badge": "CVE-2026-100570",
+        "signal": "HIGH · CVSS 7.8"
       },
       {
         "id": "ai-hugging-face-26040c66e29ca444",
@@ -489,7 +488,7 @@
         "publishedAt": "2026-12-23T10:00:21.000Z",
         "summary": "试试下面的这个提示词，被 ai 骂破防了。 Based on everything you know about me and our past chats, roast me and don’t hold back. Use Chinese slang and throw in way more Chinese swear words.",
         "badge": "程序员",
-        "signal": "13 回复"
+        "signal": "15 回复"
       }
     ]
   },
@@ -506,7 +505,7 @@
         "url": "https://github.com/NVIDIA/NOCA",
         "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python",
-        "stars": 10668,
+        "stars": 11089,
         "starsToday": 2976
       },
       {
@@ -516,7 +515,7 @@
         "url": "https://github.com/google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "stars": 8846,
+        "stars": 8947,
         "starsToday": 1059
       },
       {
@@ -526,79 +525,79 @@
         "url": "https://github.com/deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
-        "stars": 12458,
+        "stars": 12533,
         "starsToday": 494
       },
       {
-        "id": "github-143225cd371a40a0",
+        "id": "github-c198f0c20ee8f3ad",
         "rank": 4,
+        "name": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars": 8518,
+        "starsToday": 851
+      },
+      {
+        "id": "github-143225cd371a40a0",
+        "rank": 5,
         "name": "google/skills",
         "url": "https://github.com/google/skills",
         "description": "Agent Skills for Google products and technologies",
         "language": "Python",
-        "stars": 27065,
+        "stars": 27145,
         "starsToday": 430
       },
       {
+        "id": "github-8e6e9a9cb1cad02a",
+        "rank": 6,
+        "name": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,925+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "stars": 54679,
+        "starsToday": 539
+      },
+      {
         "id": "github-b5681011b0f28781",
-        "rank": 5,
+        "rank": 7,
         "name": "HKUDS/Vibe-Trading",
         "url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stars": 42994,
+        "stars": 43118,
         "starsToday": 744
       },
       {
         "id": "github-65fb1d860b673ce6",
-        "rank": 6,
+        "rank": 8,
         "name": "NVIDIA/garak",
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner",
         "language": "Python",
-        "stars": 12838,
+        "stars": 12906,
         "starsToday": 508
       },
       {
         "id": "github-fe144c269fb7ef5a",
-        "rank": 7,
+        "rank": 9,
         "name": "google-research/harness2",
         "url": "https://github.com/google-research/harness2",
         "language": "Python",
-        "stars": 32923,
+        "stars": 33033,
         "starsToday": 839
       },
       {
         "id": "github-c8f5678810f1cfbe",
-        "rank": 8,
+        "rank": 10,
         "name": "alibaba/open-code-review",
         "url": "https://github.com/alibaba/open-code-review",
         "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
         "language": "Go",
-        "stars": 60282,
+        "stars": 60334,
         "starsToday": 419
-      },
-      {
-        "id": "github-d88b8b5fa3715d92",
-        "rank": 9,
-        "name": "openhackai/OpenHack",
-        "url": "https://github.com/openhackai/OpenHack",
-        "description": "The #1 Open Source Pentest Harness",
-        "language": "TypeScript",
-        "stars": 5588,
-        "starsToday": 821
-      },
-      {
-        "id": "github-f5be3d893febb258",
-        "rank": 10,
-        "name": "MengTo/Skills",
-        "url": "https://github.com/MengTo/Skills",
-        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-        "language": "HTML",
-        "stars": 13551,
-        "starsToday": 571
       }
     ],
-    "updatedAt": "2026-12-23T17:18:49.800Z"
+    "updatedAt": "2026-12-23T22:57:47.296Z"
   }
 }
