@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-27T23:56:04.885Z",
+  "generatedAt": "2026-12-28T06:37:39.085Z",
   "intelligence": {
-    "updatedAt": "2026-12-27T23:56:04.885Z",
+    "updatedAt": "2026-12-28T06:37:39.085Z",
     "items": [
       {
-        "id": "cn-item-e994535a0c23e46d",
+        "id": "cn-item-b8ac1cc49dc1e43d",
         "category": "cn",
-        "title": "江西省委原常委任珠峰接受审查调查",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-27/10755664.shtml",
+        "title": "高市政府被批“把权力当儿戏” 民众对政治不信任感加剧",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-28/10755863.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-27T12:03:05.000Z",
-        "summary": "中新网12月27日电 据中央纪委国家监委网站消息，江西省委原常委任珠峰涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
+        "publishedAt": "2026-12-28T05:12:07.000Z",
+        "summary": "中新网12月28日电 综合日媒报道，当地时间28日，日本文部科学大臣关芳弘向首相高市早苗递交辞呈。这是继前农林水产大臣梁和生之后，高市政权第二名辞职的内阁成员。",
         "badge": "中新网要闻"
       },
       {
@@ -36,23 +36,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51074546",
+        "id": "hn-51081074",
         "category": "dev",
-        "title": "Pulling Up the Ladder, Locking Down the Future",
-        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+        "title": "Writing Leads to Thinking",
+        "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-27T15:02:38.000Z",
+        "publishedAt": "2026-12-28T02:59:06.000Z",
         "badge": "HN",
-        "signal": "860 分 · 398 评论"
+        "signal": "161 分 · 32 评论"
       },
       {
-        "id": "cn-it-e79699f4a2b94c1f",
+        "id": "cn-it-aca092ec517b3301",
         "category": "cn",
-        "title": "AI 能否让人们过上更好的生活？微软 CEO 纳德拉：我也说不准",
-        "url": "https://www.ithome.com/1/048/274.htm",
+        "title": "鑫谷推出无极 M1000W 标准长 ATX 电源：铂金全模组，5 年质保",
+        "url": "https://www.ithome.com/1/048/421.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-27T23:25:07.000Z",
-        "summary": "IT之家 12 月 28 日消息，微软首席执行官萨提亚 · 纳德拉昨日在 X 平台发表长文，将当前的 AI 热潮与文艺复兴相提并论。 纳德拉在文中援引了作家艾达 · 帕尔默（Ada Palmer）2025 年出版的著作《创造文艺复兴：黄金时代的迷思》。 纳德拉写道：“用帕尔默的话来说，文艺复兴这个给后人留下诸多璀璨瑰宝的时代，对当时的人来说却未必是‘黄金时代’。” 纳德拉还表示，他对 AI 时代的记述每天都在变化。尽管 AI 的规模定律（Scaling Laws）看起来让人…",
+        "publishedAt": "2026-12-28T06:22:02.000Z",
+        "summary": "IT之家 12 月 28 日消息，鑫谷 (Segotep) 近日上架了首款无极系列电源产品无极 M1000W。这一型号遵循标准 ATX 外形规格，采用全模组输出设计， 获得 80 PLUS 铂金转换效率认证 ，享受 5 年质保。 无极 M1000W 符合 ATX12V 3.1 规范， 可承受 200% 整机峰值输出 。其内部为 LLC + DC-DC 电路拓扑，选用 105℃ / 420V 日系主电容；内置 120mm 液压轴承风扇，支持智能温控。 其模组接口 支持除主板和…",
         "badge": "IT之家"
       },
       {
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268027",
+        "id": "v2ex-1268189",
         "category": "dev",
-        "title": "XXL-AI 演示站点，请勿攻击",
-        "url": "https://www.v2ex.com/t/1268027",
+        "title": "Agent 沙箱横向实测：进程沙箱、gVisor 与 microVM 的性能对比",
+        "url": "https://www.v2ex.com/t/1268189",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-27T17:24:10.000Z",
-        "summary": "1.简介 XXL-AI 是一个「 云本结合 」的 AI Agent 开发平台，提供两种同源同品牌、能力互补的交付形态，可按团队规模与使用场景独立选用，也可组合使用： 云版 ：B/S Web 应用。以 Agent 编排为中枢，标准化扩展「MCP + SKILL + RAG」，配套多供应商、空间隔离、RBAC 权限与流式对话等工程化底座，可快速构建并一键发布 Agent。开源、开箱即用，支持集群部署与生产落地。 本地版 ：跨平台桌面客户端：面向个人的本地工作台，围绕本机项目目录…",
+        "publishedAt": "2026-12-28T06:32:07.000Z",
+        "summary": "TLDR： 我们在 microsandbox 里把 2 万个小文件解包到与宿主机共享的目录，用了 41.5 秒。换成客户机独占的块设备，解包同一批文件只用了 2.58 秒。两种存储方式的耗时相差 16 倍。 我们最初想弄清楚的是，给 Coding Agent 加上沙箱，平时跑命令、读写文件会慢多少。为此，我们在同一台 Linux 机器上测了 11 种配置，从不加隔离的普通子进程和 bubblewrap 进程沙箱，一直测到搭配三种不同 hypervisor 的 Kata Co…",
         "badge": "程序员",
         "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7724015654742950410",
+        "id": "cn-toutiao-7724190532520428083",
         "category": "cn",
-        "title": "加共体对美国军事威胁古巴表示关切",
-        "url": "https://www.toutiao.com/trending/7724015654742950410/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724015654742950410%22%2C%22hot_board_impr_id%22%3A%2220261228075604E1F83E7621C68B72C108%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8A%A0%E5%85%B1%E4%BD%93%E5%AF%B9%E7%BE%8E%E5%9B%BD%E5%86%9B%E4%BA%8B%E5%A8%81%E8%83%81%E5%8F%A4%E5%B7%B4%E8%A1%A8%E7%A4%BA%E5%85%B3%E5%88%87%22%7D&rank=&style_id=40132&topic_id=7724015654742950410",
+        "title": "马尔代夫永久禁止以色列公民入境",
+        "url": "https://www.toutiao.com/trending/7724190532520428083/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724190532520428083%22%2C%22hot_board_impr_id%22%3A%22202612281437385180B8D7825F3C6A24CB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%B0%94%E4%BB%A3%E5%A4%AB%E6%B0%B8%E4%B9%85%E7%A6%81%E6%AD%A2%E4%BB%A5%E8%89%B2%E5%88%97%E5%85%AC%E6%B0%91%E5%85%A5%E5%A2%83%22%7D&rank=&style_id=40132&topic_id=7724190532520428083",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "12,394,464 热度"
+        "signal": "21,669,831 热度"
       },
       {
         "id": "cisa-kev-cve-2026-156441",
@@ -116,23 +116,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51075712",
+        "id": "hn-51080048",
         "category": "dev",
-        "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
-        "url": "http://chunkofcoal.com/posts/gpu-json/",
+        "title": "M4 Max on Linux: up to 2.8× the battery life",
+        "url": "https://axxzywastaken.github.io/aurora-feed/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-27T16:51:00.000Z",
+        "publishedAt": "2026-12-28T00:56:44.000Z",
         "badge": "HN",
-        "signal": "421 分 · 82 评论"
+        "signal": "367 分 · 197 评论"
       },
       {
-        "id": "cn-item-8144062e5a26709c",
+        "id": "cn-item-01657616bb60f23f",
         "category": "cn",
-        "title": "东西问｜王洋：AI时代，看史前造物如何展示美学",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755660.shtml",
+        "title": "1—11月全国电力市场交易电量突破7万亿千瓦时 同比增长18.7%",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-28/10755857.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-27T12:00:05.000Z",
-        "summary": "中新社记者 史轶夫",
+        "publishedAt": "2026-12-28T03:27:38.000Z",
+        "summary": "中新网12月28日电 据国家能源局微信公众号消息，2026年11月，全国各电力交易机构完成交易电量6646亿千瓦时，同比增长21.2%。从交易范围看，省内交易电量5336亿千瓦时，同比增长25.8%；跨省跨区交易电量1310亿千瓦时，同比增长5.5%。从交易品种看，中长期交易电量5699亿千瓦时，现货交易电量947亿千瓦时。绿电交易电量358亿千瓦时，同比增长6.7%。电网企业市场化代理购电电量620亿千瓦时。",
         "badge": "中新网要闻"
       },
       {
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1267960",
+        "id": "v2ex-1268161",
         "category": "dev",
-        "title": "感觉 GPT 今天降智严重 啊",
-        "url": "https://www.v2ex.com/t/1267960",
+        "title": "分享一下我的 3 个 Cluade Pro 账户持续挂载到 CPA 使用 3 个月稳定的方案",
+        "url": "https://www.v2ex.com/t/1268161",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-27T08:54:06.000Z",
-        "summary": "大家有没有同感，6.3 Astra 这两天有点像智障。。。",
+        "publishedAt": "2026-12-28T05:23:51.000Z",
+        "summary": "分享一下我的 3 个 Cluade Pro 账户持续挂载到 CPA 使用 3 个月稳定的方案，可以以此作参考来践行你的 Claude 开通与使用防踩坑： 我自己的话是主要开通了 3 个 Claude Pro 来使用的，都是通过 AppStore 的订阅开通的，其中有土区和日区的号，土区的是使用 oyunfor 购买的礼品卡，日区是使用的 Apple 官网日区网站购买的礼品卡。 账号的话其中 1 个是 gmail 老号，另外 2 个都是新号，注册了几天就直接开通订阅。 服务器…",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "1 回复"
       },
       {
-        "id": "cn-it-b3930eb8e1fe1579",
+        "id": "cn-it-cdecc08fab8e434f",
         "category": "cn",
-        "title": "初代《刺猬索尼克》源代码流出，系列作品联合制作者中裕司证实游戏“曾计划提供音乐测试房间”但最终被砍",
-        "url": "https://www.ithome.com/1/048/273.htm",
+        "title": "QCY 推出 C50 Pro 蓝牙耳机：双磁镀钛动圈、至高 45 小时续航，239 元",
+        "url": "https://www.ithome.com/1/048/420.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-27T23:14:16.000Z",
-        "summary": "IT之家 12 月 28 日消息，知名游戏保存组织 The Hidden Palace 近期获得了备受关注的《刺猬索尼克》《刺猬索尼克 2》以及《Dr. Robotnik's Mean Bean Machine》三款游戏的源代码。随着这些长期受到玩家关注的经典游戏开发资料公开，粉丝开始深入挖掘其中隐藏的内容，包括此前长期存在于传闻中的角色精灵图。 而《索尼克》系列联合创作者中裕司（Yuji Naka）也亲自回应了相关发现，证实了索尼克早期曾计划组建一支动物摇滚乐队的设计。 …",
+        "publishedAt": "2026-12-28T06:19:08.000Z",
+        "summary": "IT之家 12 月 28 日消息，QCY 现已在京东上架 C50 Pro 蓝牙耳机，该耳机主打双磁镀钛动圈、Hi-Res 金标认证， 定价为 239 元 。 京东 QCY C50 Pro 耳夹式蓝牙耳机 239 元 直达链接 系列耳机提供奶昔白、沙丘灰、千金粉与冰海蓝四种配色，充电仓表面采用仿荔枝皮纹材质，耳机表面经过珍珠细闪喷涂处理，并搭配电镀亮面饰环。耳机使用 0.45mm 记忆钛丝 C 形桥以及 169.4° 弧面结构组成，号称可贴合耳部轮廓并分散佩戴压力。 系列耳机…",
         "badge": "IT之家"
       },
       {
@@ -199,23 +199,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51045308",
+        "id": "hn-51074546",
         "category": "dev",
-        "title": "Everything I know about arithmetic tensor geometry",
-        "url": "http://blog.sigfpe.com/2026/12/everything-i-know-about-arithmetic.html",
+        "title": "Pulling up the ladder, locking down the future",
+        "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-25T02:05:02.000Z",
+        "publishedAt": "2026-12-27T15:02:38.000Z",
         "badge": "HN",
-        "signal": "94 分 · 26 评论"
+        "signal": "1323 分 · 583 评论"
       },
       {
-        "id": "cn-toutiao-7722695119199145513",
+        "id": "cn-toutiao-7724158536858471972",
         "category": "cn",
-        "title": "特朗普拒签芯片管制法案",
-        "url": "https://www.toutiao.com/trending/7722695119199145513/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722695119199145513%22%2C%22hot_board_impr_id%22%3A%2220261228075604E1F83E7621C68B72C108%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8B%92%E7%AD%BE%E8%8A%AF%E7%89%87%E7%AE%A1%E5%88%B6%E6%B3%95%E6%A1%88%22%7D&rank=&style_id=40132&topic_id=7722695119199145513",
+        "title": "特朗普：所有人都视台湾为中国一部分",
+        "url": "https://www.toutiao.com/trending/7724158536858471972/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724158536858471972%22%2C%22hot_board_impr_id%22%3A%22202612281437385180B8D7825F3C6A24CB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E6%89%80%E6%9C%89%E4%BA%BA%E9%83%BD%E8%A7%86%E5%8F%B0%E6%B9%BE%E4%B8%BA%E4%B8%AD%E5%9B%BD%E4%B8%80%E9%83%A8%E5%88%86%22%7D&rank=&style_id=40132&topic_id=7724158536858471972",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "11,214,975 热度"
+        "signal": "19,607,673 热度"
       },
       {
         "id": "github-advisory-ghsa-crg9-c62w-j2p5",
@@ -238,24 +238,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1267937",
+        "id": "v2ex-1268146",
         "category": "dev",
-        "title": "raycast 学生优惠咋用啊",
-        "url": "https://www.v2ex.com/t/1267937",
+        "title": "中转站质量好坏，如何评估？",
+        "url": "https://www.v2ex.com/t/1268146",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-27T06:19:01.000Z",
-        "summary": "在免费试用期申请了学生优惠，邮件回复我通过了，但也没给我什么折扣码，说因为我已经是 pro plan 下个周期会自动优惠，今天发现过了试用期准备买，付款显示还是原价",
+        "publishedAt": "2026-12-28T04:28:41.000Z",
+        "summary": "大家用中转站手搓过代码么，都踩过哪些坑呢？",
         "badge": "程序员",
-        "signal": "4 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-item-8a87b294b5acc22e",
+        "id": "cn-item-fb0d37a4bbec8d96",
         "category": "cn",
-        "title": "东西问丨卡拉巴耶娃：互为近邻，中哈民众为何仍需“重新认识”彼此？",
-        "url": "https://www.chinanews.com.cn/dxw/2026/12-27/10755661.shtml",
+        "title": "新增52个城市（地区） 我国公民出入境证件“全程网办”政策实施范围扩大",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755809.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-27T11:58:43.000Z",
-        "summary": "中新社记者 单璐",
+        "publishedAt": "2026-12-28T03:05:29.000Z",
+        "summary": "中新网12月28日电 据国家移民管理局微信公众号消息，为进一步提升移民管理“互联网+政务服务”水平，服务促进高水平对外开放，国家移民管理局决定自2027年1月1日起，扩大公民出入境证件“全程网办”政策实施范围。现公告如下：",
         "badge": "中新网要闻"
       },
       {
@@ -280,23 +280,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51072633",
+        "id": "hn-51081476",
         "category": "dev",
-        "title": "New Collision Attacks on SHA-512",
-        "url": "https://eprint.iacr.org/2026/3595",
+        "title": "University of Arizona Systems Down After Cybersecurity Incident",
+        "url": "https://it.arizona.edu/incident",
         "source": "Hacker News",
-        "publishedAt": "2026-12-27T11:10:56.000Z",
+        "publishedAt": "2026-12-28T03:45:35.000Z",
         "badge": "HN",
-        "signal": "525 分 · 165 评论"
+        "signal": "47 分 · 2 评论"
       },
       {
-        "id": "cn-it-e9862bb32b9b7874",
+        "id": "cn-it-6bc89b683073b14c",
         "category": "cn",
-        "title": "消息称《GTA6》实体盒装版游戏在日本市场大幅溢价，部分经销商定价已达标准价 2 倍",
-        "url": "https://www.ithome.com/1/048/272.htm",
+        "title": "理想智驾“掌舵人”郎咸朋加盟新石器，出任技术合伙人",
+        "url": "https://www.ithome.com/1/048/419.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-27T23:05:06.000Z",
-        "summary": "IT之家 12 月 28 日消息，据外媒 Automaton 报道，尽管《GTA 6》游戏实体盒装版本不附带实体光盘，仅提供数字兑换码。然而相应版本游戏在日本市场甚至出现价格大幅上涨的情况，部分商品售价达到标准定价的两倍，部分收藏者愿意为游戏包装盒和附赠海报加钱买单。 据报道，《GTA 6》PS5 和 XBOX Series X｜S 实体盒装版本在日本的首发售价均为 9,800 日元 （IT之家注：现汇率约合 404.7 元人民币） ，约合 60.5 美元 （现汇率约合 4…",
+        "publishedAt": "2026-12-28T06:16:57.000Z",
+        "summary": "IT之家 12 月 28 日消息，新石器今日宣布， 郎咸朋博士加入公司 ， 出任技术合伙人 。他将全面负责公司技术战略和研发体系，统筹技术团队建设，推动无人驾驶技术在物流领域的规模化落地。 IT之家从新石器无人车公众号获悉，郎咸朋 2018 年加入理想汽车，全面负责智能驾驶的技术路线、研发组织和量产交付，任职期间从 0 到 1 搭建起了理想智驾全栈自研体系，先后完成五代技术方案迭代。此后，他作为联合创始人兼 CTO 参与创立具身智能公司昆仑行。 郎咸朋表示：“这个方向充满未…",
         "badge": "IT之家"
       },
       {
@@ -320,24 +320,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1267902",
+        "id": "v2ex-1268116",
         "category": "dev",
-        "title": "五年，613 篇：我的 2026 年终总结",
-        "url": "https://www.v2ex.com/t/1267902",
+        "title": "[iOS 送码] 自己写的胶片相机 Aurel，进群就送永久买断码，最后 500 个",
+        "url": "https://www.v2ex.com/t/1268116",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-27T02:21:48.000Z",
-        "summary": "前 言 各位小伙伴好，转眼走到 2026 年末，很快就要跨入 2027 了，提前祝大家元旦快乐～。 之前看到一句话：你唯一真正拥有的就是时间！ 源头是古罗马哲学家塞涅卡说的：除了时间，没有什么真正属于我们。 外物都无常，唯有我们怎么使用时间，才是自己可以把握的。 年底了，最近陆续收到一些软件的年终回顾，我也来记录一下自己的。 从 21 年开发 Yun 博客，到 23 年上线软件聚导航小程序，到现在已经 5 年多，趁着 2026 收尾，回头梳理这一路的点滴。 建站初心 最初搭…",
+        "publishedAt": "2026-12-28T03:09:46.000Z",
+        "summary": "上次来 V 站分享 Aurel，没想到这么多 V 友想试，准备的 5 个码根本不够分 😂 这次干脆把手里最后 500 个永久买断码都拿出来送了，进群就能领，不用抢楼，也不用抽奖。 给第一次看到的朋友简单介绍一下，Aurel 是我自己写的一款 iPhone 胶片相机，目前有 22 款不同风格的机身，支持胶片实况、电影感视频、RAW 拍摄，也能导入相册里的老照片。 没有广告，没有水印，也不用注册登录。 下载地址 Aurel 相机 - 35mm 复古胶片原片直出 关于送码 微信扫…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7723575584827375635",
+        "id": "cn-toutiao-7723948015546925110",
         "category": "cn",
-        "title": "前11个月 高技术产业引资同比增长26.5%",
-        "url": "https://www.toutiao.com/article/7723570720516719140",
+        "title": "2026一路向前一路收获",
+        "url": "https://www.toutiao.com/article/7723947335571259923",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "10,147,729 热度"
+        "signal": "17,741,757 热度"
       },
       {
         "id": "cisa-kev-cve-2026-138442",
@@ -360,23 +360,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51073598",
+        "id": "hn-51080837",
         "category": "dev",
-        "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-        "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+        "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+        "url": "https://twitter.com/addyosmani/status/2137276318526148657",
         "source": "Hacker News",
-        "publishedAt": "2026-12-27T13:29:24.000Z",
+        "publishedAt": "2026-12-28T02:32:15.000Z",
         "badge": "HN",
-        "signal": "334 分 · 265 评论"
+        "signal": "857 分 · 234 评论"
       },
       {
-        "id": "cn-item-16f7c25ee3ec07ff",
+        "id": "cn-item-14e75db86ed00e32",
         "category": "cn",
-        "title": "美国AI企业“吸血”实体书引争议：为训练模型大量购书、扫描后丢弃",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-27/10755638.shtml",
+        "title": "国家消防救援人员法草案三审 进一步充实监督规定",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-28/10755839.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-27T11:04:28.000Z",
-        "summary": "中新网12月27日电 近日，韩国出版行业一项调查再次引发外界对人工智能企业大规模采购图书、“吸血“实体书用于模型训练的关注。据韩媒报道，在有消息称一家韩国公司曾向美国人工智能企业Anthropic运送约166吨图书后，韩国出版协会于11月6日至15日紧急开展调查，并于12月23日公布结果。",
+        "publishedAt": "2026-12-28T02:42:51.000Z",
+        "summary": "中新网北京12月28日电 (记者 谢雁冰 周昕 郭超凯)国家消防救援人员法草案28日提请十四届全国人大常委会第二十六次会议三次审议。草案三审稿进一步充实对国家消防救援人员监督的规定，并完善相应法律责任。",
         "badge": "中新网要闻"
       },
       {
@@ -401,24 +401,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1267878",
+        "id": "v2ex-1268104",
         "category": "dev",
-        "title": "有哪些机场比较适合用来下载数据集？",
-        "url": "https://www.v2ex.com/t/1267878",
+        "title": "周末猛刷 codex 两管额度，感觉根本没休息到啊",
+        "url": "https://www.v2ex.com/t/1268104",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-26T16:51:11.000Z",
-        "summary": "科研需求需要从一些外网下载数据集，可能一个就几十上百 G。对于节点质量可能要求不太高，主要是带宽和流量。有没有价格便宜一点，适合这种用途的？",
+        "publishedAt": "2026-12-28T02:42:41.000Z",
+        "summary": "好消息是把这周和下周的活都干个七七八八了，可以小摸一下鱼🐟",
         "badge": "程序员",
-        "signal": "13 回复"
+        "signal": "4 回复"
       },
       {
-        "id": "cn-it-aaa68c00b4f5a1ab",
+        "id": "cn-it-5fd625d5f545fda6",
         "category": "cn",
-        "title": "法国 AI 新星 Mistral 遭网络攻击，部分 Vibe 沙盒环境被入侵",
-        "url": "https://www.ithome.com/1/048/271.htm",
+        "title": "追觅京东联合狂促 1 月大加码：追觅 A30 洗地机 1299 → 599 元直降",
+        "url": "https://www.ithome.com/1/048/418.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-27T23:04:19.000Z",
-        "summary": "IT之家 12 月 28 日消息，外媒 Cyberattaque 昨日报道称，法国人工智能领军企业 Mistral AI 已开始通知客户，其云设施遭到网络攻击，未经授权的第三方访问了 Mistral AI 旗下 Vibe 助手的多个工作环境，被盗数据可能包括源代码、机密文件、历史对话记录及各类敏感凭据。 IT之家从原报道获悉，此次事件涉及 Vibe Code 和 Vibe Work 的部分功能，这两款工具允许用户将编程和文档处理等任务交给 AI 智能体完成。任务执行时，系统…",
+        "publishedAt": "2026-12-28T06:12:03.000Z",
+        "summary": "追觅感恩回馈现已开启，京东全系爆品低至 6.66 折，支持至高 3 年保修 + PLUS 180 天只换不修： 点此查看 。 追觅 A30 洗地机日常售价为 1299 元，支持 20000Pa 吸力 + 防毛发缠绕。 现已开启预售，宝贝头图预告 1 月 1 日起限时不高于 599 元： 京东 追觅洗地 机 A30 防缠毛 强贴边 券后 599 元 领 9 折券 整机 2 年质保，PLUS 180 天只换不修。 具体参数如下：",
         "badge": "IT之家"
       },
       {
@@ -442,23 +442,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51073734",
+        "id": "hn-51079983",
         "category": "dev",
-        "title": "Tinyapps.org: catalog of <1.44MB software for Windows and Mac",
-        "url": "https://tinyapps.org/",
+        "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+        "url": "https://status.ansible.community",
         "source": "Hacker News",
-        "publishedAt": "2026-12-27T13:45:12.000Z",
+        "publishedAt": "2026-12-28T00:46:43.000Z",
         "badge": "HN",
-        "signal": "304 分 · 56 评论"
+        "signal": "120 分 · 47 评论"
       },
       {
-        "id": "cn-toutiao-7724124978227973659",
+        "id": "cn-toutiao-7724143429021601307",
         "category": "cn",
-        "title": "特朗普：美国有机会“解放古巴”",
-        "url": "https://www.toutiao.com/trending/7724124978227973659/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724124978227973659%22%2C%22hot_board_impr_id%22%3A%2220261228075604E1F83E7621C68B72C108%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%EF%BC%9A%E7%BE%8E%E5%9B%BD%E6%9C%89%E6%9C%BA%E4%BC%9A%E2%80%9C%E8%A7%A3%E6%94%BE%E5%8F%A4%E5%B7%B4%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7724124978227973659",
+        "title": "海南省长：必须查清谁在通风报信",
+        "url": "https://www.toutiao.com/trending/7724143429021601307/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724143429021601307%22%2C%22hot_board_impr_id%22%3A%22202612281437385180B8D7825F3C6A24CB%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%B7%E5%8D%97%E7%9C%81%E9%95%BF%EF%BC%9A%E5%BF%85%E9%A1%BB%E6%9F%A5%E6%B8%85%E8%B0%81%E5%9C%A8%E9%80%9A%E9%A3%8E%E6%8A%A5%E4%BF%A1%22%7D&rank=&style_id=40132&topic_id=7724143429021601307",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "9,182,044 热度"
+        "signal": "16,053,405 热度"
       },
       {
         "id": "github-advisory-ghsa-5mrc-77hj-xjxv",
@@ -481,15 +481,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1267877",
+        "id": "v2ex-1268083",
         "category": "dev",
-        "title": "公司内网如何用上 Claude Code",
-        "url": "https://www.v2ex.com/t/1267877",
+        "title": "dsh 桌面版目前如何，比 zcode，minimax code 如何？",
+        "url": "https://www.v2ex.com/t/1268083",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-26T16:43:37.000Z",
-        "summary": "01 我最终实现了什么 有一阵子，我上班最累的事，就是盯着 AI 干活。 一个我自己写只要一小时的功能，交给 AI，往往要花一上午，甚至一整天。 我还不敢走开，生怕它又改偏了。 可到了 12 月底，我已经能把一份需求文档交给 Claude Code，让它写设计、改代码、写单元测试，连自己写的 SQL 都能拿到测试数据库里验证。想弄明白项目里一段代码是怎么跑的，我打开飞书就能问。 这五个月里，有件事一直没变。 我的工作电脑访问不了互联网，打不开 GitHub，也调不了外部大模…",
+        "publishedAt": "2026-12-28T02:05:20.000Z",
         "badge": "程序员",
-        "signal": "5 回复"
+        "signal": "39 回复"
       }
     ]
   },
@@ -504,10 +503,10 @@
         "rank": 1,
         "name": "Thysrael/Horizon",
         "url": "https://github.com/Thysrael/Horizon",
-        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars": 20989,
-        "starsToday": 1578
+        "stars": 21623,
+        "starsToday": 1579
       },
       {
         "id": "github-cf8e28f949ab269a",
@@ -516,7 +515,7 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 8943,
+        "stars": 9535,
         "starsToday": 770
       },
       {
@@ -526,8 +525,8 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars": 126635,
-        "starsToday": 1925
+        "stars": 127413,
+        "starsToday": 1913
       },
       {
         "id": "github-a561a31aaa71f75d",
@@ -536,8 +535,8 @@
         "url": "https://github.com/sergebulaev/linkedin-skills",
         "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
         "language": "Python",
-        "stars": 8030,
-        "starsToday": 679
+        "stars": 8299,
+        "starsToday": 675
       },
       {
         "id": "github-a48d1746f6561a16",
@@ -546,8 +545,8 @@
         "url": "https://github.com/google/or-tools",
         "description": "Google's Operations Research tools:",
         "language": "C++",
-        "stars": 15942,
-        "starsToday": 645
+        "stars": 16136,
+        "starsToday": 649
       },
       {
         "id": "github-dd6212c097f92aa2",
@@ -556,8 +555,8 @@
         "url": "https://github.com/opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 87143,
-        "starsToday": 962
+        "stars": 87523,
+        "starsToday": 963
       },
       {
         "id": "github-bf79415f9fe79f4f",
@@ -566,8 +565,8 @@
         "url": "https://github.com/google-gemini/demolab",
         "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
         "language": "JavaScript",
-        "stars": 11288,
-        "starsToday": 505
+        "stars": 11462,
+        "starsToday": 504
       },
       {
         "id": "github-1334cce0fb5cd0fb",
@@ -576,8 +575,8 @@
         "url": "https://github.com/openai/whisper",
         "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
         "language": "Python",
-        "stars": 116273,
-        "starsToday": 249
+        "stars": 116509,
+        "starsToday": 204
       },
       {
         "id": "github-92ed8639a07c08f3",
@@ -586,7 +585,7 @@
         "url": "https://github.com/yushui2022/Moltskin-Browser",
         "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "language": "Python",
-        "stars": 1138,
+        "stars": 1385,
         "starsToday": 227
       },
       {
@@ -596,10 +595,10 @@
         "url": "https://github.com/HeyPuter/everything",
         "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
         "language": "JavaScript",
-        "stars": 14397,
-        "starsToday": 1465
+        "stars": 15189,
+        "starsToday": 1529
       }
     ],
-    "updatedAt": "2026-12-27T23:56:04.885Z"
+    "updatedAt": "2026-12-28T06:37:39.085Z"
   }
 }
