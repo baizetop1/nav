@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'build-71ae01b2a307bacfc1e8'
+const CACHE_VERSION = 'build-4c6b616aa803db5d5076'
 const APP_VERSION = 'app-b981681903465a9c360b'
 const CACHE_PREFIX = 'baize-nav-'
 // Data-only builds share the same UI shell, avoiding hourly waiting-cache copies.

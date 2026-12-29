@@ -1,29 +1,29 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T01:55:24.911Z",
+  "generatedAt": "2026-12-29T09:32:49.453Z",
   "intelligence": {
-    "updatedAt": "2026-12-29T01:55:24.911Z",
+    "updatedAt": "2026-12-29T09:32:49.453Z",
     "items": [
       {
-        "id": "cn-item-5d9b0852adfbcc64",
+        "id": "cn-item-a7aede7f7f1bfe7a",
         "category": "cn",
-        "title": "“AI转型”不是随意辞退员工的借口",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756381.shtml",
+        "title": "特朗普接连称“中国台湾”，民进党崩溃一次又一次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756686.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T01:22:09.000Z",
-        "summary": "相关司法裁判否定的不是企业应用AI，而是把AI当成推卸责任、损害劳动者合法权益的“幌子”。其划出的边界是在提醒更多企业及早着手、积极应对。技术更新风险不能单方转嫁给劳动者，企业也不能以“技术替代”之名规避法定义务。",
+        "publishedAt": "2026-12-29T08:43:03.000Z",
+        "summary": "中新网12月29日电(燕新台)美国总统特朗普当地时间27日在社交媒体发文称，他不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。他强调，几乎所有芯片都是中国台湾制造。另据新加坡《联合早报》报道，特朗普还称，“无论你喜不喜欢，台湾都被所有人视为中国的一部分”。",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-156442",
+        "id": "cisa-kev-cve-2026-152654",
         "category": "security",
-        "title": "Quantum CatDV：Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+        "title": "SonicWall SMA1000 Appliances：SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-        "badge": "CVE-2026-156442",
-        "signal": "已遭利用 · 整改期限 2026-12-26"
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance…",
+        "badge": "CVE-2026-152654",
+        "signal": "已遭利用 · 整改期限 2026-12-31"
       },
       {
         "id": "ai-openai-7c825765ca7384c2",
@@ -36,23 +36,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51093837",
+        "id": "hn-51097445",
         "category": "dev",
-        "title": "Time to DeClaude",
-        "url": "https://de-claude.net/",
+        "title": "Removing a fraud prevention test from Claude",
+        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T20:36:07.000Z",
+        "publishedAt": "2026-12-29T01:18:53.000Z",
         "badge": "HN",
-        "signal": "1221 分 · 256 评论"
+        "signal": "582 分 · 395 评论"
       },
       {
-        "id": "cn-it-c2b0e9c940266125",
+        "id": "cn-it-cb420fefa77efd84",
         "category": "cn",
-        "title": "联想拯救者推出 K7P 87 MKB 三模机械键盘，配备可插拔屏幕旋钮一体模块",
-        "url": "https://www.ithome.com/1/048/849.htm",
+        "title": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统",
+        "url": "https://www.ithome.com/1/049/253.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T01:28:01.000Z",
-        "summary": "IT之家 12 月 29 日消息，联想 (Lenovo) 拯救者 (Legion) 昨日宣布推出 K7P 87 MKB 三模机械电竞键盘。这一型号采用 80% (TKL) 配列，配备可插拔屏幕旋钮模块， 售价 649 元 。 该屏幕旋钮模块采用一体化设计 ，因此 K7P 87 MKB 可在 84 键 + 1.47\" 倾斜彩屏 + 旋钮或纯 87 键两种模式间切换。 该键盘基于瑞昱 RTL8762 主控， 后方环绕星钻灯带 ，正面集成小灯条，配备二段式脚撑；内部为 Gaske…",
+        "publishedAt": "2026-12-29T09:16:53.000Z",
+        "summary": "IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目， 支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统 。 据这名开发者描述，Droidmony 几乎以原生速度运行 —— 无需刷机、Root 或借助虚拟机，就能在安卓手机上运行 HarmonyOS 7，并支持 120Hz 高刷和 GPU 加速，甚至可以手动安装 HAP 应用。 IT之家注意到，目前 Droidmony 仅适用于搭载骁龙平…",
         "badge": "IT之家"
       },
       {
@@ -76,35 +76,35 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268364",
+        "id": "v2ex-1268547",
         "category": "dev",
-        "title": "AI 时代工程质量问题？",
-        "url": "https://www.v2ex.com/t/1268364",
+        "title": "SwiftUI 在大屏上画暗色渐变出现一圈圈色带？用 16-bit 线性缓冲 + 20 行 Metal IGN 抖动解决",
+        "url": "https://www.v2ex.com/t/1268547",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T01:30:27.000Z",
-        "summary": "今年春节后基本完全使用 AI 之后，基本没有手写过代码，但是会对工程质量有疑问。 我是春节换了份工作，前司有个实习生搞了产品（ AI 做，他手改 )，demo 跑通，但测试环境上都没办法良好的运行，然后他就立马请假跑路，最后是我来填坑，last day 还在给他改这个东西。 现司又是啥 2 小时出 demo ，老板更是天天技术无用论。这边的特点可能主要都是做对内的小东西，不要求质量可以理解。 刚才还在看 这个帖子 都说现在不会编程的人也能做软件, 有点儿好奇,这里手的\"不会…",
+        "publishedAt": "2026-12-29T09:18:15.000Z",
+        "summary": "最近把自己在做的专注 App（PulseFocus）从 iPhone 搬到 macOS 上，拉到 27 寸 Studio Display 全屏时发现一个很刺眼的问题：手机上看着挺顺滑的深色径向渐变（#050608 过渡到 #142636），到大屏上直接断成一圈圈像等高线一样的 8-bit 色带。 排查下来顺手把踩过的几个坑整理成了一篇笔记，核心就三点： 单加 .drawingGroup(opaque: true, colorMode: .linear) 只能保证中间 16-…",
         "badge": "程序员",
-        "signal": "5 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-toutiao-7724378419978945074",
+        "id": "cn-toutiao-7724594624387744265",
         "category": "cn",
-        "title": "海口市委书记实地察看被查封店铺",
-        "url": "https://www.toutiao.com/trending/7724378419978945074/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724378419978945074%22%2C%22hot_board_impr_id%22%3A%2220261229095524B4A12C7F7CF12EEEA46D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%B7%E5%8F%A3%E5%B8%82%E5%A7%94%E4%B9%A6%E8%AE%B0%E5%AE%9E%E5%9C%B0%E5%AF%9F%E7%9C%8B%E8%A2%AB%E6%9F%A5%E5%B0%81%E5%BA%97%E9%93%BA%22%7D&rank=&style_id=40132&topic_id=7724378419978945074",
+        "title": "北面3398元露肚脐羽绒服遭吐槽",
+        "url": "https://www.toutiao.com/trending/7724594624387744265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724594624387744265%22%2C%22hot_board_impr_id%22%3A%2220261229173249DB4F27ACFC1355BCA6F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%97%E9%9D%A23398%E5%85%83%E9%9C%B2%E8%82%9A%E8%84%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%81%AD%E5%90%90%E6%A7%BD%22%7D&rank=&style_id=40132&topic_id=7724594624387744265",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "65,685,090 热度"
+        "signal": "57,252,057 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-156441",
+        "id": "cisa-kev-cve-2026-139968",
         "category": "security",
-        "title": "Quantum CatDV：Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
+        "title": "Six Apart Movable Type：Six Apart Movable Type Code Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authentica…",
-        "badge": "CVE-2026-156441",
-        "signal": "已遭利用 · 整改期限 2026-12-26"
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "badge": "CVE-2026-139968",
+        "signal": "已遭利用 · 整改期限 2026-12-31"
       },
       {
         "id": "ai-hugging-face-67626c11204e8ab4",
@@ -116,23 +116,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51093501",
+        "id": "hn-51097527",
         "category": "dev",
-        "title": "Linux man-pages are no longer maintained due to lack of funding",
-        "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+        "title": "OpenRouter for Uncensored Models",
+        "url": "https://openuncensored.com",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T20:16:25.000Z",
+        "publishedAt": "2026-12-29T01:30:04.000Z",
         "badge": "HN",
-        "signal": "606 分 · 303 评论"
+        "signal": "273 分 · 111 评论"
       },
       {
-        "id": "cn-item-52e2baf06980f509",
+        "id": "cn-item-7c1f02557f9b52ff",
         "category": "cn",
-        "title": "（寻味中华丨书香）千年封龙书院：算筹声里文脉不绝",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756380.shtml",
+        "title": "“Hakuna Matata！”跨越山海的祝福，续写中肯情谊",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756564.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T01:20:35.000Z",
-        "summary": "中新社石家庄12月29日电 题：千年封龙书院：算筹声里文脉不绝",
+        "publishedAt": "2026-12-29T07:32:52.000Z",
+        "summary": "当地时间12月28日，海军“吉祥方舟”号医院船结束在肯尼亚为期7天的友好访问，起航前往下一站，这是中国海军医院船继2010年“和谐使命”系列任务首次远航后，时隔16年第二次来到肯尼亚蒙巴萨港。",
         "badge": "中新网要闻"
       },
       {
@@ -157,36 +157,36 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268358",
+        "id": "v2ex-1268543",
         "category": "dev",
-        "title": "1000 亿了，不知不觉就到了",
-        "url": "https://www.v2ex.com/t/1268358",
+        "title": "我非常推荐各位程序员去 X 上运营一下个人的 X 账号,不管是开源还是商业推广都有不错的效果。",
+        "url": "https://www.v2ex.com/t/1268543",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T01:25:18.000Z",
-        "summary": "codex 的 200 美元的用户，以前真的是用不完，现在呢，要节省一些才行了。不知道你们什么用量，我这个算重度使用吗？",
+        "publishedAt": "2026-12-29T09:09:05.000Z",
+        "summary": "我是 12 月 5 号正式在 x 上运营个人账号，开了认证，主打的是独立开发者，做买断 APP 的。 主做英文区。 截至目前已经有 1616 个粉丝了，基本都是独立开发者或者 AI 相关的开发人员，以及一部分用户。 一部分是互关来的，一部分是作品分享吸引来的。 而且 确实能看到世界上其他人的一些开发作品和观点。能增加不少视野。 不管是你是做开源，还是商业软件，在现在这个时期，必须得有自己的影响力。不然真的很难成功。 至少从我自己来讲，从 x 上带来了不少付费用户。 而且今年…",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "11 回复"
       },
       {
-        "id": "cn-it-e102798f578a696e",
+        "id": "cn-it-e1bf470f5ad6ae5d",
         "category": "cn",
-        "title": "华为 nova 17 手机四款配色揭晓：纯色、渐变都有，主打“肆意出彩”",
-        "url": "https://www.ithome.com/1/048/848.htm",
+        "title": "巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20%",
+        "url": "https://www.ithome.com/1/049/247.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T01:22:14.000Z",
-        "summary": "IT之家 12 月 29 日消息，今天（29 日）上午，华为终端通过官微预热视频公布了 nova 17 手机的四款配色。除了全黑外，新机还有三款渐变配色，组合预计为白 + 浅粉，以及独特纹样加持的上金下蓝和上绿下红。官方的宣传语为“肆意出彩”。 据IT之家了解，新机已定档 2027 年 1 月 5 日 14:30 发布。 此前爆料显示，华为 nova 17 系列有“三杯”：标准版和超能版搭载麒麟 9010S 处理器， 而 nova 17 View 阔直板手机疑似会首发麒麟 …",
+        "publishedAt": "2026-12-29T09:15:46.000Z",
+        "summary": "IT之家 12 月 29 日消息，台媒《经济日报》今日报道称， 成熟制程晶圆代工报价将在 2027 年第 1 季度上涨多达两成 。 从供需两面来看，晶圆代工领域两大巨头台积电、三星电子正逐步压缩 8 英寸产能，将精力集中于 12 英寸；而随着人工智能产业的持续发酵（尤其是高功耗服务器的不断升级迭代），PMIC 和功率半导体需求同步快速攀升。此外，大国政策变动也引发供应链局部化，实际可利用的产能因此下滑。 机构 TrendForce（集邦）也指出， 全球十大晶圆代工企业的 8…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-125615",
+        "id": "cisa-kev-cve-2026-155261",
         "category": "security",
-        "title": "Six Apart Movable Type：Six Apart Movable Type OS Command Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
+        "title": "Rocket Software Rocket Terminal Emulator：Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-        "badge": "CVE-2026-125615",
-        "signal": "已遭利用 · 整改期限 2026-12-26"
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establ…",
+        "badge": "CVE-2026-155261",
+        "signal": "已遭利用 · 整改期限 2026-12-31"
       },
       {
         "id": "ai-google-deepmind-3df0162a4f68cdb9",
@@ -199,23 +199,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51093851",
+        "id": "hn-51093131",
         "category": "dev",
-        "title": "Check if Claude's trojan ran on your device",
-        "url": "https://github.com/LayoutXML/Umber-Finch-check",
+        "title": "The Mind of a DeepSeek Engineer",
+        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T20:36:56.000Z",
+        "publishedAt": "2026-12-28T19:51:59.000Z",
         "badge": "HN",
-        "signal": "682 分 · 230 评论"
+        "signal": "591 分 · 284 评论"
       },
       {
-        "id": "cn-toutiao-7724379484895510568",
+        "id": "cn-toutiao-7724506765635092522",
         "category": "cn",
-        "title": "普京：俄导弹因技术故障误入芬兰",
-        "url": "https://www.toutiao.com/trending/7724379484895510568/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724379484895510568%22%2C%22hot_board_impr_id%22%3A%2220261229095524B4A12C7F7CF12EEEA46D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%99%AE%E4%BA%AC%EF%BC%9A%E4%BF%84%E5%AF%BC%E5%BC%B9%E5%9B%A0%E6%8A%80%E6%9C%AF%E6%95%85%E9%9A%9C%E8%AF%AF%E5%85%A5%E8%8A%AC%E5%85%B0%22%7D&rank=&style_id=40132&topic_id=7724379484895510568",
+        "title": "马克龙谴责美空袭古巴遭特朗普嘲讽",
+        "url": "https://www.toutiao.com/trending/7724506765635092522/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724506765635092522%22%2C%22hot_board_impr_id%22%3A%2220261229173249DB4F27ACFC1355BCA6F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%85%8B%E9%BE%99%E8%B0%B4%E8%B4%A3%E7%BE%8E%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E7%89%B9%E6%9C%97%E6%99%AE%E5%98%B2%E8%AE%BD%22%7D&rank=&style_id=40132&topic_id=7724506765635092522",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "59,434,327 热度"
+        "signal": "51,803,803 热度"
       },
       {
         "id": "github-advisory-ghsa-h42g-x9f9-rgvr",
@@ -238,35 +238,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268350",
+        "id": "v2ex-1268540",
         "category": "dev",
-        "title": "做了一个给网页“捏脸抽卡”的单文件离线工具 RollUI：拖入 HTML，锁住顺眼的部分，按空格无限换排版和组件（0 Token）",
-        "url": "https://www.v2ex.com/t/1268350",
+        "title": "新的评判标准：你能成为 Linus 吗",
+        "url": "https://www.v2ex.com/t/1268540",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T00:56:10.000Z",
-        "summary": "最近用 Cursor / Claude Code / v0 写前端页面有个很烦的体感： AI 每次生成的 HTML 结构其实都能用，但审美高度同质化（十次有八次是紫粉渐变 + 同款圆角卡片）。想让它“换几种完全不同的排版和视觉风格看看”，来回改 Prompt 不仅慢、烧 Token，还经常把原本写好的表单顺序或已经满意的导航栏一起改崩。 这两天折腾了一个纯本地的“网页捏脸器” RollUI （MIT 开源，整个应用打包完就 1 个独立的 index.html ，不联网、不调…",
+        "publishedAt": "2026-12-29T09:03:47.000Z",
+        "summary": "我有个思考，对于程序员的价值判断，应该直接对标 Linus 和 AI 对话 -- 和其他开发人员邮件沟通 检查代码并提交 -- 合并 patch 还不是简单的项目经理，因为 AI 往往要比你更聪明",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-item-a757b9770734d453",
+        "id": "cn-item-b3325601bd1b6d2c",
         "category": "cn",
-        "title": "快递进村 大山深处青年过上新生活",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756376.shtml",
+        "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756563.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T01:06:12.000Z",
-        "summary": "在茶园里忙农活、做记录，骑电动车去取快递，成为牟睿在村里的日常状态。00后牟睿是西南大学硕士研究生，今年3月她来到贵州湄潭茶叶科技小院，研究抹茶种植。",
+        "publishedAt": "2026-12-29T06:55:46.000Z",
+        "summary": "2026年12月29日，中共中央政治局委员、外交部长王毅在北京出席2026年国际形势与中国外交研讨会开幕式并作主旨发言。",
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-144980",
+        "id": "cisa-kev-cve-2026-156442",
         "category": "security",
-        "title": "Six Apart Movable Type：Six Apart Movable Type Observable Discrepancy Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
+        "title": "Quantum CatDV：Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
         "source": "CISA KEV",
         "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Six Apart Movable Type contains an observable discrepancy vulnerability in its Data API that allows a remote, unauthenticated attacker to obtain sensitive information through list endpoints.",
-        "badge": "CVE-2026-144980",
+        "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
+        "badge": "CVE-2026-156442",
         "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
@@ -280,23 +280,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51097384",
+        "id": "hn-51090336",
         "category": "dev",
-        "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
-        "url": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
+        "title": "Claymation with Three.js",
+        "url": "https://github.com/fournarin/claymation",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T01:12:08.000Z",
+        "publishedAt": "2026-12-28T16:52:49.000Z",
         "badge": "HN",
-        "signal": "15 分 · 4 评论"
+        "signal": "834 分 · 140 评论"
       },
       {
-        "id": "cn-it-4f67eeae1dd1dd4f",
+        "id": "cn-it-4f1dc717aa7e96d3",
         "category": "cn",
-        "title": "黄仁勋再向慈善机构捐赠 93.3 万股英伟达股票，价值约 1.3 亿美元",
-        "url": "https://www.ithome.com/1/048/847.htm",
+        "title": "《龙之家族 3》成 2026 年盗版下载量最高电视剧，力压《辐射 2》《七王国的骑士》",
+        "url": "https://www.ithome.com/1/049/234.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T01:21:14.000Z",
-        "summary": "IT之家 12 月 29 日消息，当地时间 12 月 28 日，美国证券交易委员会（SEC）文件显示，英伟达 CEO 黄仁勋于 12 月 22 日通过信托 无偿捐赠 93.3 万股英伟达股票 ，其中 62.2 万股捐赠给黄仁勋与妻子共同设立的慈善基金会，另有 31.1 万股转入捐赠者建议基金。 按照英伟达 12 月 28 日收盘股价 1 4 1 . 8 5 美元计算，黄仁勋此次捐赠的股票 价值约 1.3 亿美元 （IT之家注：现汇率约合 8.7 亿元人民币） 。 黄仁勋曾在…",
+        "publishedAt": "2026-12-29T09:08:18.000Z",
+        "summary": "IT之家 12 月 29 日消息，据 TorrentFreak 今日发布的年度报告，HBO 剧集《龙之家族》第三季成为 2026 年 BitTorrent 网站盗版下载量最高的电视剧。 紧随其后的是亚马逊 Prime Video 的《辐射》第二季，第三名则是 HBO 旗下另一部《冰与火之歌 / 权力的游戏》衍生剧《七王国的骑士》。 这是《龙之家族》继 2022 年和 2024 年之后，第三次登上 TorrentFreak 年度盗版下载量榜单榜首。该剧于 2026 年推出第三…",
         "badge": "IT之家"
       },
       {
@@ -320,35 +320,35 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268338",
+        "id": "v2ex-1268517",
         "category": "dev",
-        "title": "一觉醒来 Gemini 又重置了，大家还蹬得动吗？",
-        "url": "https://www.v2ex.com/t/1268338",
+        "title": "做了个在代码里播放视频的程序",
+        "url": "https://www.v2ex.com/t/1268517",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-28T23:14:34.000Z",
-        "summary": "Gemini Ultra 昨晚还剩 30% ，今早 29 日 7:12 AM 发现重置了，而且只是重置周用量不重置刷新时间，G/ 是大善人！ 兄弟们站起来蹬",
+        "publishedAt": "2026-12-29T07:41:10.000Z",
+        "summary": "闲的没事让 AI 做的，它可以生成一段由 JavaScript 源码组成的无声动画。每一帧都是一份完整、可独立运行的程序。执行一次，标准输出就是下一帧的源码；走完一圈，得到与最初逐字节相同的文件。 https://github.com/Mabbs/Quine-TV 演示效果： https://www.bilibili.com/video/BV1rj1fzvEYZ/",
         "badge": "程序员",
-        "signal": "16 回复"
+        "signal": "1 回复"
       },
       {
-        "id": "cn-toutiao-7723816473710084139",
+        "id": "cn-toutiao-7724484408136171583",
         "category": "cn",
-        "title": "提升全民科学素质实施方案来了",
-        "url": "https://www.toutiao.com/article/7724277587232555561",
+        "title": "这一年那些令人感动的“重逢”",
+        "url": "https://www.toutiao.com/trending/7724484408136171583/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484408136171583%22%2C%22hot_board_impr_id%22%3A%2220261229173249DB4F27ACFC1355BCA6F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%B8%80%E5%B9%B4%E9%82%A3%E4%BA%9B%E4%BB%A4%E4%BA%BA%E6%84%9F%E5%8A%A8%E7%9A%84%E2%80%9C%E9%87%8D%E9%80%A2%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7724484408136171583",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "53,778,403 热度"
+        "signal": "46,874,019 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-138442",
+        "id": "cisa-kev-cve-2026-156441",
         "category": "security",
-        "title": "ServiceNow ServiceNow AI Platform：ServiceNow AI Platform Unsafe Reflection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
+        "title": "Quantum CatDV：Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "summary": "ServiceNow AI Platform contains a use of externally-controlled input to select classes or code (“unsafe reflection”) vulnerability that allows an unauthenticated remote attacker to bypass script sandbox restrictions and execute arbitrary c…",
-        "badge": "CVE-2026-138442",
-        "signal": "已遭利用 · 整改期限 2026-12-25"
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authentica…",
+        "badge": "CVE-2026-156441",
+        "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
         "id": "ai-hugging-face-69748ed582278ac1",
@@ -360,23 +360,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51090336",
+        "id": "hn-51092981",
         "category": "dev",
-        "title": "Claymation with Three.js",
-        "url": "https://github.com/fournarin/claymation",
+        "title": "What will enter the public domain in 2027?",
+        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T16:52:49.000Z",
+        "publishedAt": "2026-12-28T19:39:32.000Z",
         "badge": "HN",
-        "signal": "595 分 · 102 评论"
+        "signal": "450 分 · 138 评论"
       },
       {
-        "id": "cn-item-b80514e15d34c0c0",
+        "id": "cn-item-20e0e7f90ac69d20",
         "category": "cn",
-        "title": "未来两天全国大部天气晴好 31日起寒潮影响中东部大部地区",
-        "url": "https://www.chinanews.com.cn/sh/2026/12-29/10756357.shtml",
+        "title": "跨域轨交持续上新，带来哪些新变化？",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756551.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T00:29:48.000Z",
-        "summary": "中新网12月29日电 据中央气象台网站消息，昨日，全国大部降水稀少，新疆、西藏、黑龙江、吉林、内蒙古等地出现小到中雪，西藏西部局地大雪。预计29日，新疆西南部、西藏西部和南部等地有较强降雪，高海拔山区局地有大暴雪，关注强降雪对交通、农牧业、生产生活、旅游等的影响；31日起，新一股冷空气影响我国中东部大部地区，需关注对能源供应、人体健康、农业生产等的影响。",
+        "publishedAt": "2026-12-29T06:34:39.000Z",
+        "summary": "12月26日起，北京地铁22号线(红庙—平谷)开通试运营，这是京冀首条跨省域城市轨道交通线路。",
         "badge": "中新网要闻"
       },
       {
@@ -401,36 +401,36 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268317",
+        "id": "v2ex-1268512",
         "category": "dev",
-        "title": "rmx: 极简终端会话管理器",
-        "url": "https://www.v2ex.com/t/1268317",
+        "title": "[开源分享] lazygitGo：为大型企业级项目和 AI 编程打造的高性能 Git 客户端",
+        "url": "https://www.v2ex.com/t/1268512",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-28T14:41:31.000Z",
-        "summary": "github.com/uchouT/rmx 类似 niri 风格的会话管理分组模式. 很轻量, 没有重绘层. session 选择器不内置, 可以用 fzf 来实现, 效果: 之前的工作流一直是本地终端 (kitty) ssh 到开发机 然后 tmux. 但是 tmux 的重绘层一直给我带来困扰, 有各种兼容性问题. 并且对我来说有些功能太多了. 见 zmx 作者的文章: you might not need tmux . 我希望终端会话管理器里的使用体验就跟本地原生终端一…",
+        "publishedAt": "2026-12-29T07:31:20.000Z",
+        "summary": "项目地址 GitHub： https://github.com/FleetingEcho/lazygitGo 下载： https://github.com/FleetingEcho/lazygitGo/releases Hi, 大家好，分享一个最近一直在开发、自己和组里同事也每天也在用的开源 Git 桌面客户端： lazygitGo 。 lazygitGo = Agent 终端 + 编辑器 + Git 客户端, 三合一，并且拥有极致的性能和低占用。 由于工作中一直高频在用，…",
         "badge": "程序员",
-        "signal": "4 回复"
+        "signal": "0 回复"
       },
       {
-        "id": "cn-it-14491872ab8a54de",
+        "id": "cn-it-563981aac91a81fa",
         "category": "cn",
-        "title": "VZMORE 预告 AX9 Max (Gen 2) 迷你主机，首批采用 LPCAMM2 内存模组",
-        "url": "https://www.ithome.com/1/048/845.htm",
+        "title": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半",
+        "url": "https://www.ithome.com/1/049/231.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T01:11:57.000Z",
-        "summary": "IT之家 12 月 29 日消息，迷你主机制造商 VZMORE 当地时间 28 日宣布，将在 CES 2027 发布全新机型 AX9 Max (Gen 2)。该产品 基于 AMD 下一代锐龙 AI 处理器 (\"Medusa Point\") 。 在内存方面，AX9 Max (Gen 2) 并未选择传统的 DDR SO-DIMM 或板载 LPDDR，而是 采用 LPDDR5X-8533 LPCAMM2 内存模组 ，结合 LPDDR5X 的高速高能效和模块化设计的可更换性。这一机…",
+        "publishedAt": "2026-12-29T09:00:11.000Z",
+        "summary": "IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 MLQ.ai 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。 这些许可涵盖新建、扩建以及消防安全等各类市政审批申报，无论最终是否获批均独立计入 。自 2023 年以来，全美数据中心…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-145459",
+        "id": "cisa-kev-cve-2026-125615",
         "category": "security",
-        "title": "Apple iOS and iPadOS：Apple iOS and iPadOS SQL Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
+        "title": "Six Apart Movable Type：Six Apart Movable Type OS Command Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-22T00:00:00.000Z",
-        "summary": "Apple iOS and iPadOS contain a SQL injection vulnerability in MobileBackup in which processing a maliciously crafted SQLite database during backup may lead to arbitrary code execution.",
-        "badge": "CVE-2026-145459",
-        "signal": "已遭利用 · 整改期限 2026-12-25"
+        "publishedAt": "2026-12-23T00:00:00.000Z",
+        "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
+        "badge": "CVE-2026-125615",
+        "signal": "已遭利用 · 整改期限 2026-12-26"
       },
       {
         "id": "ai-google-deepmind-ec20092f3711ddfa",
@@ -442,23 +442,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51092981",
+        "id": "hn-51097400",
         "category": "dev",
-        "title": "What will enter the public domain in 2027?",
-        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "title": "Humane",
+        "url": "https://www.yanirnulman.com/humane",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T19:39:32.000Z",
+        "publishedAt": "2026-12-29T01:13:50.000Z",
         "badge": "HN",
-        "signal": "288 分 · 89 评论"
+        "signal": "215 分 · 80 评论"
       },
       {
-        "id": "cn-toutiao-7724502966199242291",
+        "id": "cn-toutiao-7724628112427716122",
         "category": "cn",
-        "title": "特朗普把台湾放进括号里",
-        "url": "https://www.toutiao.com/trending/7724502966199242291/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724502966199242291%22%2C%22hot_board_impr_id%22%3A%2220261229095524B4A12C7F7CF12EEEA46D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%8A%E5%8F%B0%E6%B9%BE%E6%94%BE%E8%BF%9B%E6%8B%AC%E5%8F%B7%E9%87%8C%22%7D&rank=&style_id=40132&topic_id=7724502966199242291",
+        "title": "总台羊年春晚分会场发布",
+        "url": "https://www.toutiao.com/trending/7724628112427716122/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724628112427716122%22%2C%22hot_board_impr_id%22%3A%2220261229173249DB4F27ACFC1355BCA6F5%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%80%BB%E5%8F%B0%E7%BE%8A%E5%B9%B4%E6%98%A5%E6%99%9A%E5%88%86%E4%BC%9A%E5%9C%BA%E5%8F%91%E5%B8%83%22%7D&rank=&style_id=40132&topic_id=7724628112427716122",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "48,660,711 热度"
+        "signal": "42,413,367 热度"
       },
       {
         "id": "github-advisory-ghsa-jpf2-wjmq-x6cf",
@@ -481,13 +481,13 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268297",
+        "id": "v2ex-1268504",
         "category": "dev",
-        "title": "7 万方的室外导航，用什么技术？",
-        "url": "https://www.v2ex.com/t/1268297",
+        "title": "2026 年三大开发者年度报告都出来了",
+        "url": "https://www.v2ex.com/t/1268504",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-28T13:14:52.000Z",
-        "summary": "这两天有一个新项目，用宇树的机器狗做室外导航，7 万方。怎么做啊？一头雾水，完全找不到拿什么开头，有没有大佬指点一下？",
+        "publishedAt": "2026-12-29T07:05:18.000Z",
+        "summary": "又到年底了，三份比较有代表性的开发者年度报告都已经出来了，分享一下： GitHub Octoverse 2026 Stack Overflow Developer Survey 2026 JetBrains State of Developer Ecosystem 2026 几个比较有意思的数据： GitHub 年度 Commit 数量从 129 亿增长到 343 亿 截至今年 9 月，超过 40% 的 GitHub PR 由 AI Agent 起草 Claude Code…",
         "badge": "程序员",
         "signal": "3 回复"
       }
@@ -506,7 +506,7 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 10897,
+        "stars": 11787,
         "starsToday": 1492
       },
       {
@@ -516,7 +516,7 @@
         "url": "https://github.com/Thysrael/Horizon",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars": 22720,
+        "stars": 23155,
         "starsToday": 1853
       },
       {
@@ -526,7 +526,7 @@
         "url": "https://github.com/thisnick/agent-wechat",
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
         "language": "Rust",
-        "stars": 3674,
+        "stars": 4554,
         "starsToday": 841
       },
       {
@@ -536,7 +536,7 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 28349,
+        "stars": 29036,
         "starsToday": 1546
       },
       {
@@ -546,7 +546,7 @@
         "url": "https://github.com/NVIDIA/warp",
         "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
         "language": "Python",
-        "stars": 8724,
+        "stars": 8897,
         "starsToday": 680
       },
       {
@@ -556,7 +556,7 @@
         "url": "https://github.com/lusor-ai/lusor",
         "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
         "language": "TypeScript",
-        "stars": 2643,
+        "stars": 2949,
         "starsToday": 920
       },
       {
@@ -566,7 +566,7 @@
         "url": "https://github.com/google/or-tools",
         "description": "Google's Operations Research tools:",
         "language": "C++",
-        "stars": 16571,
+        "stars": 16781,
         "starsToday": 605
       },
       {
@@ -576,7 +576,7 @@
         "url": "https://github.com/yushui2022/Moltskin-Browser",
         "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "language": "Python",
-        "stars": 1726,
+        "stars": 1950,
         "starsToday": 532
       },
       {
@@ -586,7 +586,7 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars": 128714,
+        "stars": 129388,
         "starsToday": 2232
       },
       {
@@ -596,10 +596,10 @@
         "url": "https://github.com/opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 88389,
+        "stars": 88798,
         "starsToday": 1071
       }
     ],
-    "updatedAt": "2026-12-29T01:55:24.911Z"
+    "updatedAt": "2026-12-29T09:32:49.453Z"
   }
 }
