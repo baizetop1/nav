@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T09:38:00.504Z",
+  "generatedAt": "2026-12-29T18:03:04.388Z",
   "intelligence": {
-    "updatedAt": "2026-12-29T09:38:00.504Z",
+    "updatedAt": "2026-12-29T18:03:04.388Z",
     "items": [
       {
-        "id": "cn-item-a7aede7f7f1bfe7a",
+        "id": "cn-item-34c759c42dcc6fba",
         "category": "cn",
-        "title": "特朗普接连称“中国台湾”，民进党崩溃一次又一次",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756686.shtml",
+        "title": "单抗类生物药首次全国集采 临床主流产品普遍中选",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756763.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T08:43:03.000Z",
-        "summary": "中新网12月29日电(燕新台)美国总统特朗普当地时间27日在社交媒体发文称，他不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。他强调，几乎所有芯片都是中国台湾制造。另据新加坡《联合早报》报道，特朗普还称，“无论你喜不喜欢，台湾都被所有人视为中国的一部分”。",
+        "publishedAt": "2026-12-29T10:31:46.000Z",
+        "summary": "新华社合肥12月29日电(记者彭韵佳、谭鑫)单抗类生物药首次全国集采12月29日在安徽合肥开标，8个单抗类注射剂品种全部采购成功。全国共7000余家医药机构参与，采购需求量1460多万支，25家企业的50个产品投标，24家企业的45个产品拟中选。",
         "badge": "中新网要闻"
       },
       {
@@ -36,35 +36,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51097445",
+        "id": "hn-51104011",
         "category": "dev",
-        "title": "Removing a fraud prevention test from Claude",
-        "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T01:18:53.000Z",
+        "publishedAt": "2026-12-29T14:16:35.000Z",
         "badge": "HN",
-        "signal": "591 分 · 403 评论"
+        "signal": "866 分 · 495 评论"
       },
       {
-        "id": "cn-it-cb420fefa77efd84",
+        "id": "cn-it-072d5b5ade9a0823",
         "category": "cn",
-        "title": "安卓手机也能跑 HarmonyOS 7：开发者开源 Droidmony 项目，还能运行电脑端鸿蒙系统",
-        "url": "https://www.ithome.com/1/049/253.htm",
+        "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
+        "url": "https://www.ithome.com/1/049/438.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T09:16:53.000Z",
-        "summary": "IT之家 12 月 29 日消息，开发者 @OpenHarmony810 近日发布了 Droidmony 开源项目， 支持在 Android 上直接以应用形式运行 HarmonyOS 7 系统 。 据这名开发者描述，Droidmony 几乎以原生速度运行 —— 无需刷机、Root 或借助虚拟机，就能在安卓手机上运行 HarmonyOS 7，并支持 120Hz 高刷和 GPU 加速，甚至可以手动安装 HAP 应用。 IT之家注意到，目前 Droidmony 仅适用于搭载骁龙平…",
+        "publishedAt": "2026-12-29T16:05:36.000Z",
+        "summary": "IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 IT之家附《岛屿生存者》游戏简介： 充满各种可能的冒险世界 这座岛屿富有生命！…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-9qhm-wq3j-j774",
+        "id": "github-advisory-ghsa-r7jh-phfh-fm3q",
         "category": "security",
-        "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
-        "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+        "title": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
+        "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T21:48:26.000Z",
-        "summary": "### Summary The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host ou…",
-        "badge": "CVE-2026-159117",
-        "signal": "HIGH · CVSS 7.4"
+        "publishedAt": "2026-12-29T18:02:22.000Z",
+        "summary": "### Summary Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The au…",
+        "badge": "CVE-2026-161188",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-google-deepmind-a696edd28276d6cb",
@@ -76,24 +76,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268547",
+        "id": "v2ex-1268624",
         "category": "dev",
-        "title": "SwiftUI 在大屏上画暗色渐变出现一圈圈色带？用 16-bit 线性缓冲 + 20 行 Metal IGN 抖动解决",
-        "url": "https://www.v2ex.com/t/1268547",
+        "title": "我感觉自己像 AI 时代的孔乙己，每天在研究茴字的四种写法",
+        "url": "https://www.v2ex.com/t/1268624",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T09:18:15.000Z",
-        "summary": "最近把自己在做的专注 App（PulseFocus）从 iPhone 搬到 macOS 上，拉到 27 寸 Studio Display 全屏时发现一个很刺眼的问题：手机上看着挺顺滑的深色径向渐变（#050608 过渡到 #142636），到大屏上直接断成一圈圈像等高线一样的 8-bit 色带。 排查下来顺手把踩过的几个坑整理成了一篇笔记，核心就三点： 单加 .drawingGroup(opaque: true, colorMode: .linear) 只能保证中间 16-…",
+        "publishedAt": "2026-12-29T15:54:35.000Z",
+        "summary": "今年在公司折腾模型网关，刚开始用 Python 写了个简易版，堆完功能又用 Go 重写了一遍；AI Agent 也从 OpenClaw 一路换到 Hermes、muse，平时用得并不多；再往前还折腾过 Ubuntu、Fedora、WSL，最后老老实实换回了 Mac。 回头看觉得挺像孔乙己研究茴字的四种写法。最近看社区里也差不多，UU 远程收费就用 Rust 重写，Electron 臃肿就写原生，动不动就是 Rewrite it in Rust。AI 确实让写原型变快了，但要…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-toutiao-7724594624387744265",
+        "id": "cn-toutiao-7724317641875324969",
         "category": "cn",
-        "title": "北面3398元露肚脐羽绒服遭吐槽",
-        "url": "https://www.toutiao.com/trending/7724594624387744265/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724594624387744265%22%2C%22hot_board_impr_id%22%3A%222026122917380046209543AD9B8602182C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8C%97%E9%9D%A23398%E5%85%83%E9%9C%B2%E8%82%9A%E8%84%90%E7%BE%BD%E7%BB%92%E6%9C%8D%E9%81%AD%E5%90%90%E6%A7%BD%22%7D&rank=&style_id=40132&topic_id=7724594624387744265",
+        "title": "2027年国补为啥没有了手机家电",
+        "url": "https://www.toutiao.com/trending/7724317641875324969/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724317641875324969%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%9B%BD%E8%A1%A5%E4%B8%BA%E5%95%A5%E6%B2%A1%E6%9C%89%E4%BA%86%E6%89%8B%E6%9C%BA%E5%AE%B6%E7%94%B5%22%7D&rank=&style_id=40132&topic_id=7724317641875324969",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "57,445,922 热度"
+        "signal": "40,526,190 热度"
       },
       {
         "id": "cisa-kev-cve-2026-139968",
@@ -116,35 +116,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51097527",
+        "id": "hn-51105330",
         "category": "dev",
-        "title": "OpenRouter for Uncensored Models",
-        "url": "https://openuncensored.com",
+        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+        "url": "https://github.com/simeronAI/marlin",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T01:30:04.000Z",
+        "publishedAt": "2026-12-29T15:45:09.000Z",
         "badge": "HN",
-        "signal": "276 分 · 112 评论"
+        "signal": "193 分 · 56 评论"
       },
       {
-        "id": "cn-item-7c1f02557f9b52ff",
+        "id": "cn-item-e3047d7eb56dcd6e",
         "category": "cn",
-        "title": "“Hakuna Matata！”跨越山海的祝福，续写中肯情谊",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756564.shtml",
+        "title": "中央军委表彰全军军事训练先进单位和先进个人",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756756.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T07:32:52.000Z",
-        "summary": "当地时间12月28日，海军“吉祥方舟”号医院船结束在肯尼亚为期7天的友好访问，起航前往下一站，这是中国海军医院船继2010年“和谐使命”系列任务首次远航后，时隔16年第二次来到肯尼亚蒙巴萨港。",
+        "publishedAt": "2026-12-29T10:14:41.000Z",
+        "summary": "新华社北京12月29日电 日前，中央军委印发通报，对10个全军军事训练先进单位和20名全军军事训练先进个人予以表彰。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-q5xr-2c22-5qfr",
+        "id": "github-advisory-ghsa-q7pr-3hx6-cgc4",
         "category": "security",
-        "title": "Forge: Certificates can be changed without invalidating their signature through a misplaced \"=\" in base64 data",
-        "url": "https://github.com/advisories/GHSA-q5xr-2c22-5qfr",
+        "title": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
+        "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T21:29:37.000Z",
-        "summary": "### Summary `util.decode64()` decoded a misplaced \"=\" to a character that is not a byte. By changing the PEM data of a certificate, without any key, an attacker could change what node-forge reads while the signature still verified. Fixed i…",
-        "badge": "CVE-2026-161164",
-        "signal": "HIGH · CVSS 7.4"
+        "publishedAt": "2026-12-29T17:56:59.000Z",
+        "summary": "## Details `From > for SmallVec ` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVe…",
+        "badge": "CVE-2026-161201",
+        "signal": "HIGH · CVSS 0.0"
       },
       {
         "id": "ai-openai-4fab33da78714cc2",
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268543",
+        "id": "v2ex-1268609",
         "category": "dev",
-        "title": "我非常推荐各位程序员去 X 上运营一下个人的 X 账号,不管是开源还是商业推广都有不错的效果。",
-        "url": "https://www.v2ex.com/t/1268543",
+        "title": "Skill 实在太多了，做了个把 Skill 按场景聚合的小工具",
+        "url": "https://www.v2ex.com/t/1268609",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T09:09:05.000Z",
-        "summary": "我是 12 月 5 号正式在 x 上运营个人账号，开了认证，主打的是独立开发者，做买断 APP 的。 主做英文区。 截至目前已经有 1616 个粉丝了，基本都是独立开发者或者 AI 相关的开发人员，以及一部分用户。 一部分是互关来的，一部分是作品分享吸引来的。 而且 确实能看到世界上其他人的一些开发作品和观点。能增加不少视野。 不管是你是做开源，还是商业软件，在现在这个时期，必须得有自己的影响力。不然真的很难成功。 至少从我自己来讲，从 x 上带来了不少付费用户。 而且今年…",
+        "publishedAt": "2026-12-29T14:36:47.000Z",
+        "summary": "平时攒的 skill 实在太多了，就自己用 Rust 写了个本地小工具。 简单来说就是把几个 skill 聚合成一个场景 skill，这样一些少用的 skill 就不会一直占上下文、也不会动不动误触发了；常用的还是可以单独留在最外面。也参考了一些同类工具做统一管理。 GitHub： https://github.com/yjrhgvbn/skillscene 欢迎试试。",
         "badge": "程序员",
-        "signal": "11 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-it-e1bf470f5ad6ae5d",
+        "id": "cn-it-a098cb608fef4d5c",
         "category": "cn",
-        "title": "巨头退场但需求旺盛：消息称成熟制程晶圆代工 2027Q1 报价上涨多达 20%",
-        "url": "https://www.ithome.com/1/049/247.htm",
+        "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
+        "url": "https://www.ithome.com/1/049/437.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T09:15:46.000Z",
-        "summary": "IT之家 12 月 29 日消息，台媒《经济日报》今日报道称， 成熟制程晶圆代工报价将在 2027 年第 1 季度上涨多达两成 。 从供需两面来看，晶圆代工领域两大巨头台积电、三星电子正逐步压缩 8 英寸产能，将精力集中于 12 英寸；而随着人工智能产业的持续发酵（尤其是高功耗服务器的不断升级迭代），PMIC 和功率半导体需求同步快速攀升。此外，大国政策变动也引发供应链局部化，实际可利用的产能因此下滑。 机构 TrendForce（集邦）也指出， 全球十大晶圆代工企业的 8…",
+        "publishedAt": "2026-12-29T15:59:42.000Z",
+        "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下： 亮点功能 桌面 1.桌面新增 AI 快捷栏，按住 AI 圆…",
         "badge": "IT之家"
       },
       {
@@ -199,34 +199,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51093131",
+        "id": "hn-51106419",
         "category": "dev",
-        "title": "The Mind of a DeepSeek Engineer",
-        "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T19:51:59.000Z",
+        "publishedAt": "2026-12-29T16:56:17.000Z",
         "badge": "HN",
-        "signal": "594 分 · 288 评论"
+        "signal": "88 分 · 14 评论"
       },
       {
-        "id": "cn-toutiao-7724506765635092522",
+        "id": "cn-toutiao-7724718075953548828",
         "category": "cn",
-        "title": "马克龙谴责美空袭古巴遭特朗普嘲讽",
-        "url": "https://www.toutiao.com/trending/7724506765635092522/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724506765635092522%22%2C%22hot_board_impr_id%22%3A%222026122917380046209543AD9B8602182C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%A9%AC%E5%85%8B%E9%BE%99%E8%B0%B4%E8%B4%A3%E7%BE%8E%E7%A9%BA%E8%A2%AD%E5%8F%A4%E5%B7%B4%E9%81%AD%E7%89%B9%E6%9C%97%E6%99%AE%E5%98%B2%E8%AE%BD%22%7D&rank=&style_id=40132&topic_id=7724506765635092522",
+        "title": "多家央国企股价跌入1元区 国资委出手",
+        "url": "https://www.toutiao.com/trending/7724718075953548828/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724718075953548828%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%AE%B6%E5%A4%AE%E5%9B%BD%E4%BC%81%E8%82%A1%E4%BB%B7%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA+%E5%9B%BD%E8%B5%84%E5%A7%94%E5%87%BA%E6%89%8B%22%7D&rank=&style_id=40132&topic_id=7724718075953548828",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "51,979,220 热度"
+        "signal": "36,669,613 热度"
       },
       {
-        "id": "github-advisory-ghsa-h42g-x9f9-rgvr",
+        "id": "github-advisory-ghsa-g8j9-wcpg-fwqf",
         "category": "security",
-        "title": "Validator has remote code execution in the checker service through request-supplied schemas",
-        "url": "https://github.com/advisories/GHSA-h42g-x9f9-rgvr",
+        "title": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
+        "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T20:30:37.000Z",
-        "summary": "### Impact When the checker runs as a web service — `nu.validator.servlet.Main`, `vnu.war`, or the Docker image — an unauthenticated request can run arbitrary commands on the server, as the user the checker runs as. It can also read any fi…",
-        "badge": "CVE-2026-161211",
-        "signal": "CRITICAL · CVSS 9.8"
+        "publishedAt": "2026-12-29T17:48:00.000Z",
+        "summary": "### Impact reactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service liste…",
+        "badge": "CVE-2026-161965",
+        "signal": "HIGH · CVSS 8.6"
       },
       {
         "id": "ai-hugging-face-52890464b930b8e6",
@@ -238,24 +238,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268540",
+        "id": "v2ex-1268560",
         "category": "dev",
-        "title": "新的评判标准：你能成为 Linus 吗",
-        "url": "https://www.v2ex.com/t/1268540",
+        "title": "最近 token 太多了，整点活",
+        "url": "https://www.v2ex.com/t/1268560",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T09:03:47.000Z",
-        "summary": "我有个思考，对于程序员的价值判断，应该直接对标 Linus 和 AI 对话 -- 和其他开发人员邮件沟通 检查代码并提交 -- 合并 patch 还不是简单的项目经理，因为 AI 往往要比你更聪明",
+        "publishedAt": "2026-12-29T10:02:47.000Z",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "13 回复"
       },
       {
-        "id": "cn-item-b3325601bd1b6d2c",
+        "id": "cn-item-a7aede7f7f1bfe7a",
         "category": "cn",
-        "title": "王毅出席2026年国际形势与中国外交研讨会并作主旨发言",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756563.shtml",
+        "title": "特朗普接连称“中国台湾”，民进党崩溃一次又一次",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-29/10756686.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T06:55:46.000Z",
-        "summary": "2026年12月29日，中共中央政治局委员、外交部长王毅在北京出席2026年国际形势与中国外交研讨会开幕式并作主旨发言。",
+        "publishedAt": "2026-12-29T08:43:03.000Z",
+        "summary": "中新网12月29日电(燕新台)美国总统特朗普当地时间27日在社交媒体发文称，他不会签署《2026年出口管制现代化法案》，理由是“它没有必要，且会严重损害美中关系”。他强调，几乎所有芯片都是中国台湾制造。另据新加坡《联合早报》报道，特朗普还称，“无论你喜不喜欢，台湾都被所有人视为中国的一部分”。",
         "badge": "中新网要闻"
       },
       {
@@ -280,35 +279,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51090336",
+        "id": "hn-51102198",
         "category": "dev",
-        "title": "Claymation with Three.js",
-        "url": "https://github.com/fournarin/claymation",
+        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T16:52:49.000Z",
+        "publishedAt": "2026-12-29T11:37:46.000Z",
         "badge": "HN",
-        "signal": "834 分 · 140 评论"
+        "signal": "530 分 · 293 评论"
       },
       {
-        "id": "cn-it-4f1dc717aa7e96d3",
+        "id": "cn-it-a7a84b48b415ebbc",
         "category": "cn",
-        "title": "《龙之家族 3》成 2026 年盗版下载量最高电视剧，力压《辐射 2》《七王国的骑士》",
-        "url": "https://www.ithome.com/1/049/234.htm",
+        "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
+        "url": "https://www.ithome.com/1/049/436.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T09:08:18.000Z",
-        "summary": "IT之家 12 月 29 日消息，据 TorrentFreak 今日发布的年度报告，HBO 剧集《龙之家族》第三季成为 2026 年 BitTorrent 网站盗版下载量最高的电视剧。 紧随其后的是亚马逊 Prime Video 的《辐射》第二季，第三名则是 HBO 旗下另一部《冰与火之歌 / 权力的游戏》衍生剧《七王国的骑士》。 这是《龙之家族》继 2022 年和 2024 年之后，第三次登上 TorrentFreak 年度盗版下载量榜单榜首。该剧于 2026 年推出第三…",
+        "publishedAt": "2026-12-29T15:43:55.000Z",
+        "summary": "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（ 本月初，该机全版本涨价 1000 元，起售价升至 11999 元 ）。 ▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏 小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月， 是小米迄今为止最高端手机 …",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-9q7f-p82q-6r7x",
+        "id": "github-advisory-ghsa-hfjj-rfm5-6x53",
         "category": "security",
-        "title": "Tapflow: Unauthenticated relay crash from a truncated multipart upload",
-        "url": "https://github.com/advisories/GHSA-9q7f-p82q-6r7x",
+        "title": "Cube: SQL Injection in database drivers via a specially crafted request",
+        "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T19:09:33.000Z",
-        "summary": "### Summary A client that can reach the relay port can stop the relay process without signing in, ending every session on it. ### Impact Upload handlers listened for errors on the multipart parser but not on each file's stream. A request b…",
-        "badge": "CVE-2026-161183",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-29T17:39:27.000Z",
+        "summary": "### Impact A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and d…",
+        "badge": "CVE-2026-161194",
+        "signal": "HIGH · CVSS 7.7"
       },
       {
         "id": "ai-google-deepmind-f2fa605e58ec3ccf",
@@ -320,24 +319,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268517",
+        "id": "v2ex-1268559",
         "category": "dev",
-        "title": "做了个在代码里播放视频的程序",
-        "url": "https://www.v2ex.com/t/1268517",
+        "title": "免费 AI 截图软件，历经 2 年迭代，终于发布 1.0 版本",
+        "url": "https://www.v2ex.com/t/1268559",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T07:41:10.000Z",
-        "summary": "闲的没事让 AI 做的，它可以生成一段由 JavaScript 源码组成的无声动画。每一帧都是一份完整、可独立运行的程序。执行一次，标准输出就是下一帧的源码；走完一圈，得到与最初逐字节相同的文件。 https://github.com/Mabbs/Quine-TV 演示效果： https://www.bilibili.com/video/BV1rj1fzvEYZ/",
+        "publishedAt": "2026-12-29T10:02:35.000Z",
+        "summary": "做了个 AI 截图工具，最近终于发布 1.0 了。 平时截图不只是为了保存图片，很多时候是想提取里面的文字、复制表格、翻译外文，或者把公式转成 LaTeX。 就是想让这些事简单一点：截一下图，AI 自动识别内容，直接给出能复制、编辑或导出的结果，不用再来回切换工具。 支持 macOS、Windows、Linux，完全免费。 官网： https://snip.js.org/ 先看个例子：吃完火锅，几个人要 AA。 按快捷键框住小票，旁边就能算出每个人该付多少钱。拖一下滑块改人…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "8 回复"
       },
       {
-        "id": "cn-toutiao-7724484408136171583",
+        "id": "cn-toutiao-7724484427295916073",
         "category": "cn",
-        "title": "这一年那些令人感动的“重逢”",
-        "url": "https://www.toutiao.com/trending/7724484408136171583/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484408136171583%22%2C%22hot_board_impr_id%22%3A%222026122917380046209543AD9B8602182C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%BF%99%E4%B8%80%E5%B9%B4%E9%82%A3%E4%BA%9B%E4%BB%A4%E4%BA%BA%E6%84%9F%E5%8A%A8%E7%9A%84%E2%80%9C%E9%87%8D%E9%80%A2%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7724484408136171583",
+        "title": "读懂中国外贸的两个超级角色",
+        "url": "https://www.toutiao.com/trending/7724484427295916073/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484427295916073%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%9A%84%E4%B8%A4%E4%B8%AA%E8%B6%85%E7%BA%A7%E8%A7%92%E8%89%B2%22%7D&rank=&style_id=40132&topic_id=7724484427295916073",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "47,032,743 热度"
+        "signal": "33,180,038 热度"
       },
       {
         "id": "cisa-kev-cve-2026-156441",
@@ -360,35 +359,35 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51092981",
+        "id": "hn-51106023",
         "category": "dev",
-        "title": "What will enter the public domain in 2027?",
-        "url": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
+        "title": "Building language models from scratch [video]",
+        "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T19:39:32.000Z",
+        "publishedAt": "2026-12-29T16:30:26.000Z",
         "badge": "HN",
-        "signal": "451 分 · 139 评论"
+        "signal": "66 分 · 8 评论"
       },
       {
-        "id": "cn-item-20e0e7f90ac69d20",
+        "id": "cn-item-7c1f02557f9b52ff",
         "category": "cn",
-        "title": "跨域轨交持续上新，带来哪些新变化？",
-        "url": "https://www.chinanews.com.cn/cj/2026/12-29/10756551.shtml",
+        "title": "“Hakuna Matata！”跨越山海的祝福，续写中肯情谊",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-29/10756564.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-29T06:34:39.000Z",
-        "summary": "12月26日起，北京地铁22号线(红庙—平谷)开通试运营，这是京冀首条跨省域城市轨道交通线路。",
+        "publishedAt": "2026-12-29T07:32:52.000Z",
+        "summary": "当地时间12月28日，海军“吉祥方舟”号医院船结束在肯尼亚为期7天的友好访问，起航前往下一站，这是中国海军医院船继2010年“和谐使命”系列任务首次远航后，时隔16年第二次来到肯尼亚蒙巴萨港。",
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-x376-cmxx-85c7",
+        "id": "github-advisory-ghsa-m65f-q5gj-hg46",
         "category": "security",
-        "title": "python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
-        "url": "https://github.com/advisories/GHSA-x376-cmxx-85c7",
+        "title": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
+        "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T19:07:13.000Z",
-        "summary": "### Vendor advisory **Fixed in python-arango-async 1.2.4.** Affected: python-arango-async 0.0.1 through 1.2.3. This is the same defect as GHSA-p3g4-mcgr-866r in python-arango (affected 7.6.1 through 8.3.3, fixed in 8.3.4). ### Details `Sta…",
-        "badge": "CVE-2026-161175",
-        "signal": "HIGH · CVSS 8.8"
+        "publishedAt": "2026-12-29T17:33:44.000Z",
+        "summary": "## Summary Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`. This remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-au…",
+        "badge": "CVE-2026-73246",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-openai-bcb138e2775990be",
@@ -401,24 +400,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268512",
+        "id": "v2ex-1268558",
         "category": "dev",
-        "title": "[开源分享] lazygitGo：为大型企业级项目和 AI 编程打造的高性能 Git 客户端",
-        "url": "https://www.v2ex.com/t/1268512",
+        "title": "明天 GPT 还会有重置，预计的时间是最晚明天下午 4 点（北京时间）",
+        "url": "https://www.v2ex.com/t/1268558",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T07:31:20.000Z",
-        "summary": "项目地址 GitHub： https://github.com/FleetingEcho/lazygitGo 下载： https://github.com/FleetingEcho/lazygitGo/releases Hi, 大家好，分享一个最近一直在开发、自己和组里同事也每天也在用的开源 Git 桌面客户端： lazygitGo 。 lazygitGo = Agent 终端 + 编辑器 + Git 客户端, 三合一，并且拥有极致的性能和低占用。 由于工作中一直高频在用，…",
+        "publishedAt": "2026-12-29T09:57:04.000Z",
         "badge": "程序员",
         "signal": "0 回复"
       },
       {
-        "id": "cn-it-563981aac91a81fa",
+        "id": "cn-it-7b2c7918f38e09fb",
         "category": "cn",
-        "title": "2026 年美国数据中心建设许可数量同比激增 83%，弗吉尼亚州独占近半",
-        "url": "https://www.ithome.com/1/049/231.htm",
+        "title": "比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”",
+        "url": "https://www.ithome.com/1/049/434.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T09:00:11.000Z",
-        "summary": "IT之家 12 月 29 日消息，据 Tom's Hardware 报道，研究与许可追踪网站 MLQ.ai 的数据显示（数据截至 12 月 24 日），2026 年美国数据中心建设许可数量同比激增 83%，从 2025 年的 1138 份跃升至 2080 份。其中近半数位于弗吉尼亚州，若加上得克萨斯州与亚利桑那州，这三个州合计占到全美许可总量的约 82%。 这些许可涵盖新建、扩建以及消防安全等各类市政审批申报，无论最终是否获批均独立计入 。自 2023 年以来，全美数据中心…",
+        "publishedAt": "2026-12-29T15:31:09.000Z",
+        "summary": "IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一，在世界最严苛的赛道上刷新了全球超跑的新纪录。 腾势汽车官方今日还宣布，除德国纽北外， 腾势 Z 还以量产规格在国内五大赛道全部登顶 ，号称电动超跑时代的“赛道新王”。 据IT之家今日早些时候报道， 比亚迪腾势 Z 今日正式上市 。该车配备 500kW + 340kW + 340kW 三电机四驱系统（前轴一台、后轴两台），综合最大马…",
         "badge": "IT之家"
       },
       {
@@ -442,34 +440,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51097400",
+        "id": "hn-51104266",
         "category": "dev",
-        "title": "Humane",
-        "url": "https://www.yanirnulman.com/humane",
+        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
+        "url": "https://kantiai.com/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T01:13:50.000Z",
+        "publishedAt": "2026-12-29T14:34:56.000Z",
         "badge": "HN",
-        "signal": "217 分 · 80 评论"
+        "signal": "135 分 · 57 评论"
       },
       {
-        "id": "cn-toutiao-7724633996985896486",
+        "id": "cn-toutiao-7724155712142114859",
         "category": "cn",
-        "title": "警方回应网传南大碎尸案告破",
-        "url": "https://www.toutiao.com/trending/7724633996985896486/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724633996985896486%22%2C%22hot_board_impr_id%22%3A%222026122917380046209543AD9B8602182C%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AD%A6%E6%96%B9%E5%9B%9E%E5%BA%94%E7%BD%91%E4%BC%A0%E5%8D%97%E5%A4%A7%E7%A2%8E%E5%B0%B8%E6%A1%88%E5%91%8A%E7%A0%B4%22%7D&rank=&style_id=40132&topic_id=7724633996985896486",
+        "title": "古巴现存军事力量规模曝光",
+        "url": "https://www.toutiao.com/trending/7724155712142114859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724155712142114859%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E7%8E%B0%E5%AD%98%E5%86%9B%E4%BA%8B%E5%8A%9B%E9%87%8F%E8%A7%84%E6%A8%A1%E6%9B%9D%E5%85%89%22%7D&rank=&style_id=40132&topic_id=7724155712142114859",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "42,556,986 热度"
+        "signal": "30,022,540 热度"
       },
       {
-        "id": "github-advisory-ghsa-jpf2-wjmq-x6cf",
+        "id": "github-advisory-ghsa-9qhm-wq3j-j774",
         "category": "security",
-        "title": "MantisBT: Private Bugnote Files Disclosure via Issue Cloning or Bulk Copying",
-        "url": "https://github.com/advisories/GHSA-jpf2-wjmq-x6cf",
+        "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
+        "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T19:05:10.000Z",
-        "summary": "### Summary A low-privileged user can clone a public issue, copying attachments linked to private notes on the parent issue that they do not have access to. These copied attachments lose their association with the private note and become p…",
-        "badge": "CVE-2026-161167",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-28T21:48:26.000Z",
+        "summary": "### Summary The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host ou…",
+        "badge": "CVE-2026-159117",
+        "signal": "HIGH · CVSS 7.4"
       },
       {
         "id": "ai-hugging-face-26040c66e29ca444",
@@ -481,15 +479,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268504",
+        "id": "v2ex-1268555",
         "category": "dev",
-        "title": "2026 年三大开发者年度报告都出来了",
-        "url": "https://www.v2ex.com/t/1268504",
+        "title": "纸质书在 AI 时代送都没人要了吧",
+        "url": "https://www.v2ex.com/t/1268555",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-29T07:05:18.000Z",
-        "summary": "又到年底了，三份比较有代表性的开发者年度报告都已经出来了，分享一下： GitHub Octoverse 2026 Stack Overflow Developer Survey 2026 JetBrains State of Developer Ecosystem 2026 几个比较有意思的数据： GitHub 年度 Commit 数量从 129 亿增长到 343 亿 截至今年 9 月，超过 40% 的 GitHub PR 由 AI Agent 起草 Claude Code…",
+        "publishedAt": "2026-12-29T09:41:12.000Z",
+        "summary": "不如买个订阅",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "30 回复"
       }
     ]
   },
@@ -506,100 +504,100 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 11795,
-        "starsToday": 1492
-      },
-      {
-        "id": "github-783dbe2524eb1093",
-        "rank": 2,
-        "name": "Thysrael/Horizon",
-        "url": "https://github.com/Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "stars": 23160,
-        "starsToday": 1853
-      },
-      {
-        "id": "github-bce6e71e0a2ea086",
-        "rank": 3,
-        "name": "thisnick/agent-wechat",
-        "url": "https://github.com/thisnick/agent-wechat",
-        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "language": "Rust",
-        "stars": 4561,
-        "starsToday": 841
+        "stars": 12656,
+        "starsToday": 2028
       },
       {
         "id": "github-4b1493b9bc88c2a2",
-        "rank": 4,
+        "rank": 2,
         "name": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 29043,
-        "starsToday": 1546
+        "stars": 29893,
+        "starsToday": 2514
       },
       {
-        "id": "github-1bad64cc78ac6d6d",
+        "id": "github-783dbe2524eb1093",
+        "rank": 3,
+        "name": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars": 23572,
+        "starsToday": 1223
+      },
+      {
+        "id": "github-bce6e71e0a2ea086",
+        "rank": 4,
+        "name": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "stars": 5019,
+        "starsToday": 1875
+      },
+      {
+        "id": "github-8910c9833cbbffcb",
         "rank": 5,
-        "name": "NVIDIA/warp",
-        "url": "https://github.com/NVIDIA/warp",
-        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "language": "Python",
-        "stars": 8898,
-        "starsToday": 680
-      },
-      {
-        "id": "github-0f1df1b097444fc1",
-        "rank": 6,
-        "name": "lusor-ai/lusor",
-        "url": "https://github.com/lusor-ai/lusor",
-        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "name": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
         "language": "TypeScript",
-        "stars": 2954,
-        "starsToday": 920
+        "stars": 7439,
+        "starsToday": 222
       },
       {
-        "id": "github-a48d1746f6561a16",
-        "rank": 7,
-        "name": "google/or-tools",
-        "url": "https://github.com/google/or-tools",
-        "description": "Google's Operations Research tools:",
-        "language": "C++",
-        "stars": 16783,
-        "starsToday": 605
-      },
-      {
-        "id": "github-92ed8639a07c08f3",
-        "rank": 8,
-        "name": "yushui2022/Moltskin-Browser",
-        "url": "https://github.com/yushui2022/Moltskin-Browser",
-        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "language": "Python",
-        "stars": 1952,
-        "starsToday": 532
+        "id": "github-4efad711ca8cf220",
+        "rank": 6,
+        "name": "infiniflow/ragflow",
+        "url": "https://github.com/infiniflow/ragflow",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "stars": 96532,
+        "starsToday": 273
       },
       {
         "id": "github-7694a26ca72c822a",
-        "rank": 9,
+        "rank": 7,
         "name": "Panniantong/Agent-Reach",
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars": 129395,
-        "starsToday": 2232
+        "stars": 129978,
+        "starsToday": 1682
       },
       {
-        "id": "github-dd6212c097f92aa2",
+        "id": "github-89e612f6ea973712",
+        "rank": 8,
+        "name": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars": 360495,
+        "starsToday": 1073
+      },
+      {
+        "id": "github-21fcbee2e5fa5e51",
+        "rank": 9,
+        "name": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "stars": 132774,
+        "starsToday": 528
+      },
+      {
+        "id": "github-1c260e3157bc53d8",
         "rank": 10,
-        "name": "opendatalab/MinerU",
-        "url": "https://github.com/opendatalab/MinerU",
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "stars": 88808,
-        "starsToday": 1071
+        "name": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "stars": 17017,
+        "starsToday": 865
       }
     ],
-    "updatedAt": "2026-12-29T09:38:00.504Z"
+    "updatedAt": "2026-12-29T18:03:04.388Z"
   }
 }
