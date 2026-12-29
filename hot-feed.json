@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-29T18:03:04.388Z",
+  "generatedAt": "2026-12-29T23:40:10.926Z",
   "intelligence": {
-    "updatedAt": "2026-12-29T18:03:04.388Z",
+    "updatedAt": "2026-12-29T23:40:10.926Z",
     "items": [
       {
         "id": "cn-item-34c759c42dcc6fba",
@@ -15,15 +15,15 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-152654",
+        "id": "cisa-kev-cve-2026-161211",
         "category": "security",
-        "title": "SonicWall SMA1000 Appliances：SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
+        "title": "Validator Nu.Validator：Validator Nu.Validator Improper Control of Generation of Code Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-161211",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-28T00:00:00.000Z",
-        "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance…",
-        "badge": "CVE-2026-152654",
-        "signal": "已遭利用 · 整改期限 2026-12-31"
+        "publishedAt": "2026-12-29T00:00:00.000Z",
+        "summary": "Validator Nu.Validator contains an improper control of generation of code vulnerability which can allow an unauthenticated remote attacker to supply a malicious schema to an affected checker web service, which can result in arbitrary comma…",
+        "badge": "CVE-2026-161211",
+        "signal": "已遭利用 · 整改期限 2027-01-01"
       },
       {
         "id": "ai-openai-7c825765ca7384c2",
@@ -36,35 +36,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51104011",
+        "id": "hn-51109070",
         "category": "dev",
-        "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T14:16:35.000Z",
+        "publishedAt": "2026-12-29T20:01:30.000Z",
         "badge": "HN",
-        "signal": "866 分 · 495 评论"
+        "signal": "535 分 · 192 评论"
       },
       {
-        "id": "cn-it-072d5b5ade9a0823",
+        "id": "cn-it-37126a05c57444a2",
         "category": "cn",
-        "title": "Epic 喜加一：《岛屿生存者》游戏免费领取，限时 24 小时",
-        "url": "https://www.ithome.com/1/049/438.htm",
+        "title": "Meta 首席 AI 官汪滔被曝私下称“人类太蠢了”，本人回应遭断章取义",
+        "url": "https://www.ithome.com/1/049/445.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T16:05:36.000Z",
-        "summary": "IT之家 12 月 30 日消息，Epic 今日送出的游戏是《岛屿生存者》（The Survivalists），支持中文。 一旦领取永久入库，限时 24 小时 。下一款免费游戏将于 12 月 31 日公布。 领取链接：《 岛屿生存者 》 据介绍，《岛屿生存者》以《脱逃者》的世界为舞台，是一款蕴藏各种冒险的求生沙盒游戏，玩家可与多达三名朋友一起在险恶绝境中进行探索、建造、制作物品，甚或是训练猴子。 IT之家附《岛屿生存者》游戏简介： 充满各种可能的冒险世界 这座岛屿富有生命！…",
+        "publishedAt": "2026-12-29T23:19:29.000Z",
+        "summary": "IT之家 12 月 30 日消息，据《纽约时报》今日报道，Meta 首席 AI 官汪滔最近在美国加州出席一场闭门大会，部分言论引发争议。 ▲ 汪滔，图源：Meta 在纽时获取的一段录音中，汪滔说道：“ 我们真是一群弱智 ， 人类太蠢了 。AI 在创办企业方面肯定会比人类更出色。” 他当时还表示，有效利他主义者“几乎在所有事情上的看法都是对的”。AI 将取代人类劳动者，但政府可以对 AI 创造的财富进行再分配。 汪滔后续对此回应称，他本着辩论的精神发表了上述言论，旨在探讨一些…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-r7jh-phfh-fm3q",
+        "id": "github-advisory-ghsa-g43v-85q5-vxpx",
         "category": "security",
-        "title": "Nginx UI: Debug request-trace endpoints leak plaintext credentials to read-only (api:read) personal access tokens",
-        "url": "https://github.com/advisories/GHSA-r7jh-phfh-fm3q",
+        "title": "Forge: Name constraints bypass via a trailing dot in host names in verifyCertificateChain()",
+        "url": "https://github.com/advisories/GHSA-g43v-85q5-vxpx",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-29T18:02:22.000Z",
-        "summary": "### Summary Nginx UI mounted the cosy debug router under `/api/debug`, which any authenticated caller could reach, including `api:read` service tokens. It served an in-memory trace store of audited requests and responses, and pprof. The au…",
-        "badge": "CVE-2026-161188",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-29T23:36:24.000Z",
+        "summary": "### Summary `pki.verifyCertificateChain()` compares host names with name constraints literally. A fully qualified host name with a trailing dot, such as `evil.com.`, is the same host as `evil.com` for host name matching, but it was not mat…",
+        "badge": "CVE-2026-161290",
+        "signal": "HIGH · CVSS 7.4"
       },
       {
         "id": "ai-google-deepmind-a696edd28276d6cb",
@@ -87,24 +87,24 @@
         "signal": "3 回复"
       },
       {
-        "id": "cn-toutiao-7724317641875324969",
+        "id": "cn-toutiao-7724718075953548828",
         "category": "cn",
-        "title": "2027年国补为啥没有了手机家电",
-        "url": "https://www.toutiao.com/trending/7724317641875324969/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724317641875324969%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%222027%E5%B9%B4%E5%9B%BD%E8%A1%A5%E4%B8%BA%E5%95%A5%E6%B2%A1%E6%9C%89%E4%BA%86%E6%89%8B%E6%9C%BA%E5%AE%B6%E7%94%B5%22%7D&rank=&style_id=40132&topic_id=7724317641875324969",
+        "title": "多家央国企股价跌入1元区 国资委出手",
+        "url": "https://www.toutiao.com/trending/7724718075953548828/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724718075953548828%22%2C%22hot_board_impr_id%22%3A%2220261230074010DAD9583C98C0F2B9108F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%AE%B6%E5%A4%AE%E5%9B%BD%E4%BC%81%E8%82%A1%E4%BB%B7%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA+%E5%9B%BD%E8%B5%84%E5%A7%94%E5%87%BA%E6%89%8B%22%7D&rank=&style_id=40132&topic_id=7724718075953548828",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "40,526,190 热度"
+        "signal": "27,677,297 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-139968",
+        "id": "cisa-kev-cve-2026-52728",
         "category": "security",
-        "title": "Six Apart Movable Type：Six Apart Movable Type Code Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
+        "title": "pluginsGLPI GenericObject：pluginsGLPI GenericObject Improper Control of Generation of Code Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-52728",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-28T00:00:00.000Z",
-        "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
-        "badge": "CVE-2026-139968",
-        "signal": "已遭利用 · 整改期限 2026-12-31"
+        "publishedAt": "2026-12-29T00:00:00.000Z",
+        "summary": "pluginsGLPI GenericObject contains an improper control of generation of code vulnerability in object-type name handling. An authenticated user with permission to update GenericObject object types can inject PHP code into generated locale f…",
+        "badge": "CVE-2026-52728",
+        "signal": "已遭利用 · 整改期限 2027-01-01"
       },
       {
         "id": "ai-hugging-face-67626c11204e8ab4",
@@ -116,14 +116,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51105330",
+        "id": "hn-51109767",
         "category": "dev",
-        "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-        "url": "https://github.com/simeronAI/marlin",
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "https://news.ycombinator.com/item?id=51109767",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T15:45:09.000Z",
+        "publishedAt": "2026-12-29T20:50:58.000Z",
         "badge": "HN",
-        "signal": "193 分 · 56 评论"
+        "signal": "191 分 · 144 评论"
       },
       {
         "id": "cn-item-e3047d7eb56dcd6e",
@@ -136,15 +136,15 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-q7pr-3hx6-cgc4",
+        "id": "github-advisory-ghsa-v534-89xw-5wvm",
         "category": "security",
-        "title": "SmallVec: Safe Cow::Owned conversion leaves SmallVec owning freed memory",
-        "url": "https://github.com/advisories/GHSA-q7pr-3hx6-cgc4",
+        "title": "Forge: Name constraints bypass via wildcard dNSNames in verifyCertificateChain()",
+        "url": "https://github.com/advisories/GHSA-v534-89xw-5wvm",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-29T17:56:59.000Z",
-        "summary": "## Details `From > for SmallVec ` adopts the pointer, length, and capacity of the `Cow::Owned` Vec, then returns. It does not stop that Vec from being dropped. The Vec frees the allocation and drops its elements before the returned SmallVe…",
-        "badge": "CVE-2026-161201",
-        "signal": "HIGH · CVSS 0.0"
+        "publishedAt": "2026-12-29T23:35:34.000Z",
+        "summary": "### Summary `pki.verifyCertificateChain()` compares a wildcard dNSName such as `*.example.com` with excluded name constraint subtrees as written. Under a CA whose excluded subtrees contain `bank.example.com`, a certificate for `*.example.c…",
+        "badge": "CVE-2026-161288",
+        "signal": "HIGH · CVSS 7.4"
       },
       {
         "id": "ai-openai-4fab33da78714cc2",
@@ -165,28 +165,28 @@
         "publishedAt": "2026-12-29T14:36:47.000Z",
         "summary": "平时攒的 skill 实在太多了，就自己用 Rust 写了个本地小工具。 简单来说就是把几个 skill 聚合成一个场景 skill，这样一些少用的 skill 就不会一直占上下文、也不会动不动误触发了；常用的还是可以单独留在最外面。也参考了一些同类工具做统一管理。 GitHub： https://github.com/yjrhgvbn/skillscene 欢迎试试。",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-it-a098cb608fef4d5c",
+        "id": "cn-it-683609ddb49b5fd3",
         "category": "cn",
-        "title": "华为 MatePad Pro 13.2 2023 等平板获 HarmonyOS 7.0.0.130 升级，实装 AI 快捷栏等功能",
-        "url": "https://www.ithome.com/1/049/437.htm",
+        "title": "Anthropic 工程师就 Claude 桌面版“越界”防欺诈测试致歉：大家完全有理由生气",
+        "url": "https://www.ithome.com/1/049/444.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T15:59:42.000Z",
-        "summary": "IT之家 12 月 29 日消息，华为 MatePad Pro 13.2 2023 等旧款平板现已开启鸿蒙 HarmonyOS 7.0.0.130 SP6 版本升级，带来了 AI 快捷栏，同时还新增小艺帮记跨端同步、笔记胶带、文件标签、轮班制闹钟等功能。 ▲ IT之家开箱：华为 MatePad Pro 13.2 英寸「罗兰紫」图赏 IT之家附华为 MatePad Pro 13.2 2023 等平板此次更新内容如下： 亮点功能 桌面 1.桌面新增 AI 快捷栏，按住 AI 圆…",
+        "publishedAt": "2026-12-29T23:13:23.000Z",
+        "summary": "IT之家 12 月 30 日消息，Anthropic 悄然在 Claude 桌面版中开展防欺诈测试，部分批评者质疑此举“堪比间谍软件”。为此，Anthropic 一名工程师公开道歉。 当地时间 29 日，Anthropic 旗下 Claude Code 团队工程师艾迪 · 奥斯马尼在 X 上发帖说：“我想向大家道个歉。Claude 应用里有一项系统指纹检测，我们本该把这件事说得更清楚、更透明，代码的检测范围也超出了实际需要。无论出于什么理由， 我们都不该这么做 。” 奥斯马…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-155261",
+        "id": "cisa-kev-cve-2020-15175",
         "category": "security",
-        "title": "Rocket Software Rocket Terminal Emulator：Rocket Software Rocket Terminal Emulator Missing Authentication for Critical Function Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155261",
+        "title": "GLPI Project / Teclib GLPI：Teclib GLPI Files or Directories Accessible to External Parties Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2020-15175",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-28T00:00:00.000Z",
-        "summary": "Rocket Software Rocket Terminal Emulator Web Edition (RTE Web) contains a missing authentication for critical function vulnerability that could allow a remote, unauthenticated attacker to use the vulnerable application as a proxy to establ…",
-        "badge": "CVE-2026-155261",
-        "signal": "已遭利用 · 整改期限 2026-12-31"
+        "publishedAt": "2026-12-29T00:00:00.000Z",
+        "summary": "Teclib GLPI contains a files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint. An unauthenticated remote attacker can submit crafted parameters that remove the .htaccess file protecting GLPI'…",
+        "badge": "CVE-2020-15175",
+        "signal": "已遭利用 · 整改期限 2027-01-01"
       },
       {
         "id": "ai-google-deepmind-3df0162a4f68cdb9",
@@ -199,34 +199,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51106419",
+        "id": "hn-51110905",
         "category": "dev",
-        "title": "Europe's Electricity, Live",
-        "url": "https://380kv.eu/",
+        "title": "Why is everyone making the same game?",
+        "url": "https://hkattelu.com/blog/why-is-everyone-making-the-same-game/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T16:56:17.000Z",
+        "publishedAt": "2026-12-29T22:09:08.000Z",
         "badge": "HN",
-        "signal": "88 分 · 14 评论"
+        "signal": "121 分 · 40 评论"
       },
       {
-        "id": "cn-toutiao-7724718075953548828",
+        "id": "cn-toutiao-7724860075382148644",
         "category": "cn",
-        "title": "多家央国企股价跌入1元区 国资委出手",
-        "url": "https://www.toutiao.com/trending/7724718075953548828/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724718075953548828%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%A4%9A%E5%AE%B6%E5%A4%AE%E5%9B%BD%E4%BC%81%E8%82%A1%E4%BB%B7%E8%B7%8C%E5%85%A51%E5%85%83%E5%8C%BA+%E5%9B%BD%E8%B5%84%E5%A7%94%E5%87%BA%E6%89%8B%22%7D&rank=&style_id=40132&topic_id=7724718075953548828",
+        "title": "浓眉被交易至勇士",
+        "url": "https://www.toutiao.com/trending/7724860075382148644/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%225%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724860075382148644%22%2C%22hot_board_impr_id%22%3A%2220261230074010DAD9583C98C0F2B9108F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B5%93%E7%9C%89%E8%A2%AB%E4%BA%A4%E6%98%93%E8%87%B3%E5%8B%87%E5%A3%AB%22%7D&rank=&style_id=40132&topic_id=7724860075382148644",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "36,669,613 热度"
+        "signal": "25,043,454 热度"
       },
       {
-        "id": "github-advisory-ghsa-g8j9-wcpg-fwqf",
+        "id": "github-advisory-ghsa-hvfg-x766-5wj9",
         "category": "security",
-        "title": "ReactNative Run: Untrusted npm lifecycle scripts executed server-side and service bound to all interfaces in reactnative-esm",
-        "url": "https://github.com/advisories/GHSA-g8j9-wcpg-fwqf",
+        "title": "Forge: ASN.1 quadratic parsing time via BIT STRING decoding",
+        "url": "https://github.com/advisories/GHSA-hvfg-x766-5wj9",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-29T17:48:00.000Z",
-        "summary": "### Impact reactnative-esm ran `npm install` and `bun install` of user-requested packages without `--ignore-scripts`, so a malicious package's lifecycle scripts (preinstall/postinstall) executed on the server. Separately, the service liste…",
-        "badge": "CVE-2026-161965",
-        "signal": "HIGH · CVSS 8.6"
+        "publishedAt": "2026-12-29T23:34:48.000Z",
+        "summary": "### Summary `asn1.fromDer()` bounded its speculative decode of BIT STRING contents by the bytes left in the enclosing structure instead of by the BIT STRING's own length. A BIT STRING whose contents start an indefinite length SEQUENCE made…",
+        "badge": "CVE-2026-161291",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-hugging-face-52890464b930b8e6",
@@ -245,7 +245,7 @@
         "source": "V2EX 技术",
         "publishedAt": "2026-12-29T10:02:47.000Z",
         "badge": "程序员",
-        "signal": "13 回复"
+        "signal": "16 回复"
       },
       {
         "id": "cn-item-a7aede7f7f1bfe7a",
@@ -258,15 +258,15 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "cisa-kev-cve-2026-156442",
+        "id": "cisa-kev-cve-2026-149358",
         "category": "security",
-        "title": "Quantum CatDV：Quantum CatDV Server Improper Neutralization of Special Elements used in an SQL Command Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
+        "title": "CAREL boss Supervisors：CAREL boss Supervisors Use of Weak Credentials Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-149358",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Quantum CatDV Server contains an improper neutralization of special elements used in an SQL command vulnerability that allows a highly privileged authenticated user to impact application confidentiality and integrity over the network.",
-        "badge": "CVE-2026-156442",
-        "signal": "已遭利用 · 整改期限 2026-12-26"
+        "publishedAt": "2026-12-29T00:00:00.000Z",
+        "summary": "CAREL boss supervisors contain a use of weak credentials vulnerability that allows a remote attacker with access to the web management interface to use predictable credentials for a built-in privileged account. Successful exploitation can …",
+        "badge": "CVE-2026-149358",
+        "signal": "已遭利用 · 整改期限 2027-01-01"
       },
       {
         "id": "ai-openai-485b3725f878d0a2",
@@ -279,35 +279,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51102198",
+        "id": "hn-51104011",
         "category": "dev",
-        "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-        "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+        "title": "Unauthorized exfiltration from a testing environment",
+        "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T11:37:46.000Z",
+        "publishedAt": "2026-12-29T14:16:35.000Z",
         "badge": "HN",
-        "signal": "530 分 · 293 评论"
+        "signal": "1457 分 · 739 评论"
       },
       {
-        "id": "cn-it-a7a84b48b415ebbc",
+        "id": "cn-it-81b11b180895f25e",
         "category": "cn",
-        "title": "没可能选骁龙：消息称小米中折叠手机属最高端系列产品，下一代继续搭载自研芯片",
-        "url": "https://www.ithome.com/1/049/436.htm",
+        "title": "补齐最大短板：iPhone Duo 3 有望首发苹果二代屏下摄像头",
+        "url": "https://www.ithome.com/1/049/443.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T15:43:55.000Z",
-        "summary": "IT之家 12 月 29 日消息，今年 9 月，在小米秋季旗舰新品发布会上，小米中折叠手机 —— Xiaomi 18 Fold 正式发布，首发自研旗舰芯玄戒 O3，定价 10999 元起（ 本月初，该机全版本涨价 1000 元，起售价升至 11999 元 ）。 ▲ IT之家实拍：小米 18 Fold 暖金白折叠屏手机图赏 小米创办人、董事长兼 CEO 雷军在发布会现场表示，Xiaomi 18 Fold 中折叠手机在两年前立项，研发了 20 个月， 是小米迄今为止最高端手机 …",
+        "publishedAt": "2026-12-29T23:06:34.000Z",
+        "summary": "IT之家 12 月 30 日消息，消息源 yeux1122 昨日（12 月 29 日）在 Naver 平台爆料，援引供应链消息， 苹果正在研发第二代 iPhone 屏下摄像头，目标是在 2028 年或 2029 年推出。 IT之家援引博文介绍，本次研发聚焦进光量与显示均一性，目标在让摄像头正上方的屏幕区域与其他区域保持同样的亮度前提下，让更多光线抵达摄像头传感器。 消息称苹果在本次测试中邀请了多家韩国企业参与，希望整合摄像头光学元件与显示屏部分结构，并缩小各个组件的体积，同…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-hfjj-rfm5-6x53",
+        "id": "github-advisory-ghsa-6pgf-8pq2-6hv6",
         "category": "security",
-        "title": "Cube: SQL Injection in database drivers via a specially crafted request",
-        "url": "https://github.com/advisories/GHSA-hfjj-rfm5-6x53",
+        "title": "Forge: Denial of service via unbounded PBE iteration counts in PKCS#12 and encrypted private keys",
+        "url": "https://github.com/advisories/GHSA-6pgf-8pq2-6hv6",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-29T17:39:27.000Z",
-        "summary": "### Impact A specially crafted request may allow an authenticated user to perform SQL injection in Cube deployments using an affected database driver. Depending on the data source and configuration, this may bypass row-level security and d…",
-        "badge": "CVE-2026-161194",
-        "signal": "HIGH · CVSS 7.7"
+        "publishedAt": "2026-12-29T23:34:25.000Z",
+        "summary": "### Summary `pkcs12.pkcs12FromAsn1()` and `pki.decryptPrivateKeyInfo()` ran key derivation with the iteration count found in the data, with no upper bound. Key derivation is synchronous, so a crafted PKCS#12 file or encrypted private key o…",
+        "badge": "CVE-2026-161292",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-google-deepmind-f2fa605e58ec3ccf",
@@ -333,21 +333,21 @@
         "id": "cn-toutiao-7724484427295916073",
         "category": "cn",
         "title": "读懂中国外贸的两个超级角色",
-        "url": "https://www.toutiao.com/trending/7724484427295916073/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484427295916073%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%9A%84%E4%B8%A4%E4%B8%AA%E8%B6%85%E7%BA%A7%E8%A7%92%E8%89%B2%22%7D&rank=&style_id=40132&topic_id=7724484427295916073",
+        "url": "https://www.toutiao.com/trending/7724484427295916073/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724484427295916073%22%2C%22hot_board_impr_id%22%3A%2220261230074010DAD9583C98C0F2B9108F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E8%AF%BB%E6%87%82%E4%B8%AD%E5%9B%BD%E5%A4%96%E8%B4%B8%E7%9A%84%E4%B8%A4%E4%B8%AA%E8%B6%85%E7%BA%A7%E8%A7%92%E8%89%B2%22%7D&rank=&style_id=40132&topic_id=7724484427295916073",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "33,180,038 热度"
+        "signal": "22,660,254 热度"
       },
       {
-        "id": "cisa-kev-cve-2026-156441",
+        "id": "cisa-kev-cve-2026-152654",
         "category": "security",
-        "title": "Quantum CatDV：Quantum CatDV Server Missing Authentication for Critical Function Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
+        "title": "SonicWall SMA1000 Appliances：SonicWall SMA1000 Appliances Authentication Bypass Using an Alternate Path or Channel Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152654",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Quantum CatDV Server contains a missing authentication for critical function vulnerability that allows a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authentica…",
-        "badge": "CVE-2026-156441",
-        "signal": "已遭利用 · 整改期限 2026-12-26"
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "summary": "SonicWall SMA1000 Appliances contain an authentication bypass using an alternate path or channel in the management console REST API vulnerability. A remote unauthenticated attacker with access to the management interface can read appliance…",
+        "badge": "CVE-2026-152654",
+        "signal": "已遭利用 · 整改期限 2026-12-31"
       },
       {
         "id": "ai-hugging-face-69748ed582278ac1",
@@ -359,14 +359,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51106023",
+        "id": "hn-51106419",
         "category": "dev",
-        "title": "Building language models from scratch [video]",
-        "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+        "title": "Europe's Electricity, Live",
+        "url": "https://380kv.eu/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T16:30:26.000Z",
+        "publishedAt": "2026-12-29T16:56:17.000Z",
         "badge": "HN",
-        "signal": "66 分 · 8 评论"
+        "signal": "528 分 · 221 评论"
       },
       {
         "id": "cn-item-7c1f02557f9b52ff",
@@ -379,14 +379,14 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-m65f-q5gj-hg46",
+        "id": "github-advisory-ghsa-fmgx-xj44-xhxr",
         "category": "security",
-        "title": "Kestra: Unauthenticated management `/worker` endpoint exposes live task configuration and plaintext credentials",
-        "url": "https://github.com/advisories/GHSA-m65f-q5gj-hg46",
+        "title": "Forge: RSA public-key operations accept keys of any size",
+        "url": "https://github.com/advisories/GHSA-fmgx-xj44-xhxr",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-29T17:33:44.000Z",
-        "summary": "## Summary Kestra's management endpoint on port 8081 exposes the complete configuration of every currently running task through unauthenticated `GET /worker`. This remains unauthenticated when Kestra OSS Basic Auth (`kestra.server.basic-au…",
-        "badge": "CVE-2026-73246",
+        "publishedAt": "2026-12-29T23:30:19.000Z",
+        "summary": "### Summary RSA public-key operations in node-forge (`verify()` and `encrypt()`) took time that grows with the sizes of the key's public exponent and modulus, with no limit, and the keys often come from untrusted input. `pki.verifyCertific…",
+        "badge": "CVE-2026-161304",
         "signal": "HIGH · CVSS 7.5"
       },
       {
@@ -410,25 +410,25 @@
         "signal": "0 回复"
       },
       {
-        "id": "cn-it-7b2c7918f38e09fb",
+        "id": "cn-it-fc93470eaacdaa49",
         "category": "cn",
-        "title": "比亚迪腾势 Z 官宣以量产规格登顶国内五大赛道，号称电动超跑时代“赛道新王”",
-        "url": "https://www.ithome.com/1/049/434.htm",
+        "title": "谷歌 AI 芯片产量明年或将追平英伟达，消息称 Meta 已同意大笔 TPU 算力订单",
+        "url": "https://www.ithome.com/1/049/442.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-29T15:31:09.000Z",
-        "summary": "IT之家 12 月 29 日消息，本月早些时候，比亚迪腾势汽车宣布，旗下腾势 Z 以 6 分 50 秒 964 的成绩，拿下量产电车纽北圈速第一，在世界最严苛的赛道上刷新了全球超跑的新纪录。 腾势汽车官方今日还宣布，除德国纽北外， 腾势 Z 还以量产规格在国内五大赛道全部登顶 ，号称电动超跑时代的“赛道新王”。 据IT之家今日早些时候报道， 比亚迪腾势 Z 今日正式上市 。该车配备 500kW + 340kW + 340kW 三电机四驱系统（前轴一台、后轴两台），综合最大马…",
+        "publishedAt": "2026-12-29T23:03:39.000Z",
+        "summary": "IT之家 12 月 30 日消息，据路透社今天报道，两名知情人士透露，谷歌正扩大自研 AI 芯片的对外销售规模，不再局限于自家数据中心。该公司预计， 明年其在台积电等代工厂的新品产量将与英伟达大致持平 。 另一名知情人士透露， Meta 最近同意从谷歌与黑石集团的合资企业 Crux AI 租下 2027 年大部分 TPU 算力 。 谷歌及 Crux AI 均拒绝置评，英伟达和 Meta 未回应置评请求。台积电称，公司不会对市场传闻和个别客户的业务往来发表评论。 一名经常与芯…",
         "badge": "IT之家"
       },
       {
-        "id": "cisa-kev-cve-2026-125615",
+        "id": "cisa-kev-cve-2026-139968",
         "category": "security",
-        "title": "Six Apart Movable Type：Six Apart Movable Type OS Command Injection Vulnerability",
-        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
+        "title": "Six Apart Movable Type：Six Apart Movable Type Code Injection Vulnerability",
+        "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-139968",
         "source": "CISA KEV",
-        "publishedAt": "2026-12-23T00:00:00.000Z",
-        "summary": "Six Apart Movable Type contains an OS command injection vulnerability in mt-wizard.cgi that allows an unauthenticated remote attacker to execute arbitrary operating system commands by sending a specially crafted request.",
-        "badge": "CVE-2026-125615",
-        "signal": "已遭利用 · 整改期限 2026-12-26"
+        "publishedAt": "2026-12-28T00:00:00.000Z",
+        "summary": "Six Apart Movable Type contains a code injection vulnerability that may allow a remote unauthenticated attacker to execute arbitrary Perl code.",
+        "badge": "CVE-2026-139968",
+        "signal": "已遭利用 · 整改期限 2026-12-31"
       },
       {
         "id": "ai-google-deepmind-ec20092f3711ddfa",
@@ -440,34 +440,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51104266",
+        "id": "hn-51106581",
         "category": "dev",
-        "title": "Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-        "url": "https://kantiai.com/",
+        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T14:34:56.000Z",
+        "publishedAt": "2026-12-29T17:06:32.000Z",
         "badge": "HN",
-        "signal": "135 分 · 57 评论"
+        "signal": "107 分 · 9 评论"
       },
       {
-        "id": "cn-toutiao-7724155712142114859",
+        "id": "cn-toutiao-7724208578702164507",
         "category": "cn",
-        "title": "古巴现存军事力量规模曝光",
-        "url": "https://www.toutiao.com/trending/7724155712142114859/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724155712142114859%22%2C%22hot_board_impr_id%22%3A%222026123002030303F2C56E9CC2CA5B4B69%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E5%8F%A4%E5%B7%B4%E7%8E%B0%E5%AD%98%E5%86%9B%E4%BA%8B%E5%8A%9B%E9%87%8F%E8%A7%84%E6%A8%A1%E6%9B%9D%E5%85%89%22%7D&rank=&style_id=40132&topic_id=7724155712142114859",
+        "title": "58岁女子每天练力量身材如少女",
+        "url": "https://www.toutiao.com/trending/7724208578702164507/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724208578702164507%22%2C%22hot_board_impr_id%22%3A%2220261230074010DAD9583C98C0F2B9108F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%2258%E5%B2%81%E5%A5%B3%E5%AD%90%E6%AF%8F%E5%A4%A9%E7%BB%83%E5%8A%9B%E9%87%8F%E8%BA%AB%E6%9D%90%E5%A6%82%E5%B0%91%E5%A5%B3%22%7D&rank=&style_id=40132&topic_id=7724208578702164507",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "30,022,540 热度"
+        "signal": "20,503,846 热度"
       },
       {
-        "id": "github-advisory-ghsa-9qhm-wq3j-j774",
+        "id": "github-advisory-ghsa-764j-84wf-2r33",
         "category": "security",
-        "title": "Forge: Host name check of forge.http ignores the names in subjectAltName",
-        "url": "https://github.com/advisories/GHSA-9qhm-wq3j-j774",
+        "title": "brotlic-sys has out-of-bounds write in bundled brotli C decoder",
+        "url": "https://github.com/advisories/GHSA-764j-84wf-2r33",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-28T21:48:26.000Z",
-        "summary": "### Summary The default certificate check of `forge.http` compared the host of a URL only with the subject's common name (CN), and ignored subjectAltName. A CA with name constraints could issue a certificate that was accepted for a host ou…",
-        "badge": "CVE-2026-159117",
-        "signal": "HIGH · CVSS 7.4"
+        "publishedAt": "2026-12-29T23:28:34.000Z",
+        "summary": "`brotlic-sys` bundles and compiles Google's brotli C library. All releases before 0.2.3 bundle a brotli version affected by CVE-2026-111497, an out-of-bounds write in the decoder's block-switch handling. A crafted brotli stream can corrupt…",
+        "badge": "GHSA-764J-84WF-2R33",
+        "signal": "CRITICAL · CVSS 0.0"
       },
       {
         "id": "ai-hugging-face-26040c66e29ca444",
@@ -504,7 +504,7 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 12656,
+        "stars": 12947,
         "starsToday": 2028
       },
       {
@@ -514,7 +514,7 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 29893,
+        "stars": 30327,
         "starsToday": 2514
       },
       {
@@ -524,7 +524,7 @@
         "url": "https://github.com/Thysrael/Horizon",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars": 23572,
+        "stars": 23735,
         "starsToday": 1223
       },
       {
@@ -534,7 +534,7 @@
         "url": "https://github.com/thisnick/agent-wechat",
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
         "language": "Rust",
-        "stars": 5019,
+        "stars": 5098,
         "starsToday": 1875
       },
       {
@@ -544,7 +544,7 @@
         "url": "https://github.com/shinyobjectz/raea",
         "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
         "language": "TypeScript",
-        "stars": 7439,
+        "stars": 7732,
         "starsToday": 222
       },
       {
@@ -554,7 +554,7 @@
         "url": "https://github.com/infiniflow/ragflow",
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
         "language": "Go",
-        "stars": 96532,
+        "stars": 96647,
         "starsToday": 273
       },
       {
@@ -564,7 +564,7 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars": 129978,
+        "stars": 130204,
         "starsToday": 1682
       },
       {
@@ -574,7 +574,7 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 360495,
+        "stars": 360742,
         "starsToday": 1073
       },
       {
@@ -584,7 +584,7 @@
         "url": "https://github.com/pbakaus/impeccable",
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
-        "stars": 132774,
+        "stars": 132974,
         "starsToday": 528
       },
       {
@@ -594,10 +594,10 @@
         "url": "https://github.com/HeyPuter/everything",
         "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
         "language": "JavaScript",
-        "stars": 17017,
+        "stars": 17410,
         "starsToday": 865
       }
     ],
-    "updatedAt": "2026-12-29T18:03:04.388Z"
+    "updatedAt": "2026-12-29T23:40:10.926Z"
   }
 }
