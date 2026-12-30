@@ -1,17 +1,17 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T06:30:47.860Z",
+  "generatedAt": "2026-12-30T09:18:56.887Z",
   "intelligence": {
-    "updatedAt": "2026-12-30T06:30:47.860Z",
+    "updatedAt": "2026-12-30T09:18:56.887Z",
     "items": [
       {
-        "id": "cn-item-b32d611a6ca3321a",
+        "id": "cn-item-4f732fea6f0f58d9",
         "category": "cn",
-        "title": "日本青森县突发4.9级地震 多地有震感",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757221.shtml",
+        "title": "全国总工会与“两高”发布典型案例强化劳动者权益保障",
+        "url": "https://www.chinanews.com.cn/fz/2026/12-30/10757381.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-30T06:14:42.000Z",
-        "summary": "中新网12月30日电 据日本广播协会(NHK)报道，当地时间30日11时14分左右，日本青森县津轻北部发生4.9级地震，震源深度10公里。",
+        "publishedAt": "2026-12-30T08:58:10.000Z",
+        "summary": "中新网12月30日电 据最高人民检察院网站消息，12月30日，中华全国总工会与最高人民法院、最高人民检察院联合召开新闻发布会，发布2026年劳动法律监督“一函两书”典型案例。这是三方连续第三年共同发布劳动法律监督“一函两书”典型案例，旨在进一步发挥典型案例的示范、指导和引领作用，强化工会劳动法律监督与司法审判、检察监督协作机制，合力推动劳动法律法规落实，切实保障劳动者合法权益。",
         "badge": "中新网要闻"
       },
       {
@@ -36,23 +36,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51109070",
+        "id": "hn-51090202",
         "category": "dev",
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "url": "https://news.ycombinator.com/item?id=51090202",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T20:01:30.000Z",
+        "publishedAt": "2026-12-28T16:44:20.000Z",
         "badge": "HN",
-        "signal": "968 分 · 395 评论"
+        "signal": "151 分 · 105 评论"
       },
       {
-        "id": "cn-it-a5529070b65fadbf",
+        "id": "cn-it-2b8350adf96d1ca3",
         "category": "cn",
-        "title": "小米发布 Xiaomi-Robotics-2 通用机器人基座模型：连续自主作业 20 小时，折叠 3294 个料箱",
-        "url": "https://www.ithome.com/1/049/685.htm",
+        "title": "说话时也能听用户说，蚂蚁集团开源全双工语音模型 LLaDA3.0-Live",
+        "url": "https://www.ithome.com/1/049/854.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T06:18:54.000Z",
-        "summary": "IT之家 12 月 30 日消息，小米官方今日官宣，发布小米新一代通用机器人基座模型 Xiaomi-Robotics-2 。 Xiaomi-Robotics-2 宣称在开放场景开箱即用、复杂新任务低成本适配以及真实场景长时间自主作业三个方面实现了重要突破。 一个模型，一套权重，200+ 开放任务。 在训练中从未见过的环境里，仅凭自然语言指令，Xiaomi-Robotics-2 就能完成超过 200 个开放任务，涵盖柔性物体操作、铰链机构开合、工具使用等多种精细操作。 仅需五…",
+        "publishedAt": "2026-12-30T08:44:20.000Z",
+        "summary": "IT之家 12 月 30 日消息，蚂蚁集团昨日（29 日）开源中英双语全双工语音模型 LLaDA3.0-Live。它在说话时也能听用户说；用户插话，它可以停下来听；用户只应一声“嗯”，它可以接着讲。 听 ：流式音频编码器每 400 毫秒处理一段新声音。即使 AI 正在播放回复，新的语音也会继续送进来。 判断 ：Thinker 结合刚听到的声音和对话上下文，决定继续听、暂时安静、正式回答，还是简短附和。它采用混合专家架构，总参数量 79 亿，每个词元激活 13 亿参数。 说 …",
         "badge": "IT之家"
       },
       {
@@ -76,13 +76,13 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268768",
+        "id": "v2ex-1268826",
         "category": "dev",
-        "title": "Blood 突然火了，我也创造了一个的编程语言，一个理论上不会有 BUG 的编程语言",
-        "url": "https://www.v2ex.com/t/1268768",
+        "title": "年度总结：不上班的第三年，我的 2026",
+        "url": "https://www.v2ex.com/t/1268826",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T06:19:03.000Z",
-        "summary": "最近用上了 Deepseek Flash v4.1 1214，能跑到 1500 tok/s。原先要 10 分钟干完的活儿，现在 1 分钟就跑完了。 由此，我思考如果未来 token 输出普遍能达到这个级别，那么代码量就完全不是问题了。之前的编程语言都是为人设计的，人能手写的代码量天然就受限，所以我们不喜欢做过度防御性编程，不喜欢写测试。而这对 agent 来说完全不是问题。相反，我们还嫌弃 agent 写过度防御性的代码。 去年我们还都在 review agent 写的代码…",
+        "publishedAt": "2026-12-30T08:49:16.000Z",
+        "summary": "终于开始写年度总结了，用多了 AI，很难再有耐心和闲心停下来专门写这样一篇无人问津的文章，但为了自己以后想要回顾时能找到一点记录，还是咬咬牙硬着头皮写吧。所以，开始之前，先感谢我的头皮和我的牙，没有它们，我无法完成这篇总结。有写年度总结的想法之时，我第一想法就是不要用 AI 写，全部自己敲出每一个字，绝对不上科技与狠活。 果然还是年轻不懂事，老了不中用，一提笔就如同失忆一般的完全不记得今年都发生了些什么。好在这一年我有完整的一整年的 《自由职业周记》 记录了这一年的日常。我…",
         "badge": "程序员",
         "signal": "0 回复"
       },
@@ -90,10 +90,10 @@
         "id": "cn-toutiao-7722066651323269683",
         "category": "cn",
         "title": "人社部明确2027年工资发放要求",
-        "url": "https://www.toutiao.com/trending/7722066651323269683/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722066651323269683%22%2C%22hot_board_impr_id%22%3A%2220261230143047F93C60050F3F93F8050E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%98%8E%E7%A1%AE2027%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E8%A6%81%E6%B1%82%22%7D&rank=&style_id=40132&topic_id=7722066651323269683",
+        "url": "https://www.toutiao.com/trending/7722066651323269683/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722066651323269683%22%2C%22hot_board_impr_id%22%3A%22202612301718564446C1536FEC2D9826EC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%98%8E%E7%A1%AE2027%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E8%A6%81%E6%B1%82%22%7D&rank=&style_id=40132&topic_id=7722066651323269683",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "36,516,064 热度"
+        "signal": "27,910,697 热度"
       },
       {
         "id": "cisa-kev-cve-2026-52728",
@@ -116,23 +116,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51114179",
+        "id": "hn-51115743",
         "category": "dev",
-        "title": "France's National Assembly website defaced",
-        "url": "https://www.assemblee-nationale.fr/",
+        "title": "Surging electricity investment is transforming life in the global south",
+        "url": "https://economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south",
         "source": "Hacker News",
-        "publishedAt": "2026-12-30T04:01:11.000Z",
+        "publishedAt": "2026-12-30T07:44:12.000Z",
         "badge": "HN",
-        "signal": "83 分 · 16 评论"
+        "signal": "44 分 · 25 评论"
       },
       {
-        "id": "cn-item-1f99ad57b3d1df46",
+        "id": "cn-item-867c763a0429c794",
         "category": "cn",
-        "title": "金正恩称对美强硬基调未变 强烈谴责美军事攻击古巴",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757178.shtml",
+        "title": "福建省委原常委、省纪委原书记魏晓奎被查",
+        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757335.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-30T04:53:13.000Z",
-        "summary": "中新社北京12月30日电 平壤消息：朝鲜劳动党总书记、国务委员长金正恩称，朝鲜强硬应对美国敌视政策的基调没有变化，并强烈谴责美国12月28日对古巴的军事攻击。",
+        "publishedAt": "2026-12-30T08:00:59.000Z",
+        "summary": "中新网12月30日电 据中央纪委国家监委网站消息，福建省委原常委、省纪委原书记魏晓奎涉嫌严重违纪违法，目前正接受中央纪委国家监委纪律审查和监察调查。",
         "badge": "中新网要闻"
       },
       {
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268765",
+        "id": "v2ex-1268797",
         "category": "dev",
-        "title": "鸿毛药酒官网被黑了？",
-        "url": "https://www.v2ex.com/t/1268765",
+        "title": "吐槽下最近的面试",
+        "url": "https://www.v2ex.com/t/1268797",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T06:16:06.000Z",
-        "summary": "非常专业，连 GEO 都做了，不过鸿毛紧急拔网线了。。。。。。",
+        "publishedAt": "2026-12-30T07:18:41.000Z",
+        "summary": "这不纯扯犊子吗，你面试之前和我确认了这些了然后约了终面聊完了又告诉我要收拢城市了，人事每天到底在干啥啊，我很好奇",
         "badge": "程序员",
         "signal": "4 回复"
       },
       {
-        "id": "cn-it-2fec2600226404b4",
+        "id": "cn-it-3fd26f78f386f5ea",
         "category": "cn",
-        "title": "全新一代智己 LS6 NEO 超级增程上市定档 1 月 7 日，全系全线控底盘加持",
-        "url": "https://www.ithome.com/1/049/684.htm",
+        "title": "上海：到 2030 年实现 L4 级自智网络，智能算力规模力争突破 500EFlops、互联网国际出口带宽力争突破 15Tbps",
+        "url": "https://www.ithome.com/1/049/849.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T06:16:39.000Z",
-        "summary": "IT之家 12 月 30 日消息，上汽集团今天（30 日）午间宣布，全新一代智己 LS6 NEO 超级增程车型将于 2027 年 1 月 7 日正式上市。 新车将全系标配全线控灵蜥底盘、全系搭载恒星超级增程 2.0 。 全新一代智己 LS6 已于 9 月 23 日上市 ，共推出三款车型（IT之家注：均为纯电版），官方指导价 20.29 万元起，叠加上市权益后 19.79 万元起。 该车尺寸为 4937×1988×1671mm、轴距 2960mm ，拥有动感的溜背造型，搭载隐…",
+        "publishedAt": "2026-12-30T08:42:00.000Z",
+        "summary": "IT之家 12 月 30 日消息，上海市经济和信息化委员会 12 月 29 日印发《上海市新型信息基础设施高质量发展行动方案（2027-2030 年）》。其中提出，到 2030 年形成“万兆接入、千星互联、百 E 计算、十 T 出口”的基础设施服务能力。 《方案》明确，上海到 2030 年要实现 L4 级自智网络（IT之家注：L4 级自智网络指网络在限定范围内具备自动感知、决策与闭环优化能力），并持续扩大量子城域网覆盖范围。 网络升级方面，《方案》提出做深做广 5G-A 3…",
         "badge": "IT之家"
       },
       {
@@ -199,23 +199,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51109767",
+        "id": "hn-51109070",
         "category": "dev",
-        "title": "Ask HN: Best short but information dense books?",
-        "url": "https://news.ycombinator.com/item?id=51109767",
+        "title": "A 26-year-old glibc bug that gives you root without a password",
+        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T20:50:58.000Z",
+        "publishedAt": "2026-12-29T20:01:30.000Z",
         "badge": "HN",
-        "signal": "469 分 · 339 评论"
+        "signal": "1102 分 · 467 评论"
       },
       {
-        "id": "cn-toutiao-7724885055327617546",
+        "id": "cn-toutiao-7724576055062855708",
         "category": "cn",
-        "title": "美国与古巴代表安理会上激烈交锋",
-        "url": "https://www.toutiao.com/trending/7724885055327617546/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724885055327617546%22%2C%22hot_board_impr_id%22%3A%2220261230143047F93C60050F3F93F8050E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E4%B8%8E%E5%8F%A4%E5%B7%B4%E4%BB%A3%E8%A1%A8%E5%AE%89%E7%90%86%E4%BC%9A%E4%B8%8A%E6%BF%80%E7%83%88%E4%BA%A4%E9%94%8B%22%7D&rank=&style_id=40132&topic_id=7724885055327617546",
+        "title": "金正恩以最强烈措辞谴责美国",
+        "url": "https://www.toutiao.com/trending/7724576055062855708/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724576055062855708%22%2C%22hot_board_impr_id%22%3A%22202612301718564446C1536FEC2D9826EC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E6%AD%A3%E6%81%A9%E4%BB%A5%E6%9C%80%E5%BC%BA%E7%83%88%E6%8E%AA%E8%BE%9E%E8%B0%B4%E8%B4%A3%E7%BE%8E%E5%9B%BD%22%7D&rank=&style_id=40132&topic_id=7724576055062855708",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "33,041,101 热度"
+        "signal": "25,254,643 热度"
       },
       {
         "id": "github-advisory-ghsa-wh4r-fjr5-fj52",
@@ -238,24 +238,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268743",
+        "id": "v2ex-1268796",
         "category": "dev",
-        "title": "求 Chatgpt/ Claude 协助，审计开源阅读项目 YLReader。",
-        "url": "https://www.v2ex.com/t/1268743",
+        "title": "[MBTI] 作为 P 人想看看 J 人是怎么做计划的？",
+        "url": "https://www.v2ex.com/t/1268796",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T04:41:13.000Z",
-        "summary": "做了个小说阅读器。目前已经优化过几轮。 求协助用 claude 做审计，可以使用如下代码：（参考： chatgpt 6.3 Astra extra-high，预计会消耗 5 小时 额度的 60% 左右。） 你现在担任 YLReader v2.0.2 的独立只读代码审计员。请在严格控制 Token 消耗的前提下，对整个生产代码面、安全边界、数据一致性、安装交付链与工程契约执行全仓只读审计。 1. 审计基线与只读红线 仓库： https://github.com/dgulan/…",
+        "publishedAt": "2026-12-30T07:18:37.000Z",
+        "summary": "RT，作为 P 人想看看 J 人是怎么做计划的，月计划？周计划？日计划？真切感受到同龄人中有未雨绸缪，职业规划，跳槽涨薪，相比之下，自己还是太混沌了；遇到事情后才后知后觉；",
         "badge": "程序员",
-        "signal": "2 回复"
+        "signal": "4 回复"
       },
       {
-        "id": "cn-item-d533dc12bcace5bb",
+        "id": "cn-item-60dd91bdf5ce1fc1",
         "category": "cn",
-        "title": "也门胡塞武装称沙特袭击红海港口城市穆哈已致37人死亡",
-        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757168.shtml",
+        "title": "印度外交部：霍尔木兹海峡一商船遇袭致一名印度船员死亡",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757271.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-30T04:52:23.000Z",
-        "summary": "中新网北京12月30日电 综合消息：也门胡塞武装卫生部门发言人阿尼斯·阿斯巴希(Anis al-Asbahi)当地时间29日称，沙特阿拉伯此前一天空袭也门西南部塔伊兹省的红海港口城市穆哈，造成的死亡人数已升至37人。",
+        "publishedAt": "2026-12-30T07:15:24.000Z",
+        "summary": "中新网12月30日电 综合外媒报道，一艘悬挂安提瓜和巴布达国旗的商船28日在霍尔木兹海峡遭无人机袭击。印度外交部29日发表声明称，船上1名印度籍船员死亡，其余16名印度籍船员均安全。",
         "badge": "中新网要闻"
       },
       {
@@ -280,23 +280,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51111927",
+        "id": "hn-51115843",
         "category": "dev",
-        "title": "Happy 17th Birthday to Krebsonsecurity.com",
-        "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+        "title": "A fast, formally verified, and trustworthy Wasm compiler",
+        "url": "https://arxiv.org/abs/2612.42643",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T23:33:38.000Z",
+        "publishedAt": "2026-12-30T07:55:12.000Z",
         "badge": "HN",
-        "signal": "228 分 · 20 评论"
+        "signal": "27 分 · 3 评论"
       },
       {
-        "id": "cn-it-bcfe95f92d33fc7a",
+        "id": "cn-it-96f0138352ccb19b",
         "category": "cn",
-        "title": "开辟新面板类型：消息称 TCL 正筹划 OLED 电视",
-        "url": "https://www.ithome.com/1/049/683.htm",
+        "title": "勒索组织 The Gentlemen 宣称窃取台积电、AMD、IBM、日月光、安靠等企业数据",
+        "url": "https://www.ithome.com/1/049/843.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T06:16:08.000Z",
-        "summary": "IT之家 12 月 30 日消息，据日媒 AV Watch 当地时间 24 日报道，有 TCL 工程师在该企业近日组织的一次日本媒体中国广东行活动中表示， TCL 正在筹划采用 OLED 显示面板的电视产品 。 AV Watch 称其后续从其它业内人士处了解到了一些传闻，显示 TCL 工程师的 表态似乎并非随口应付敷衍 。 包括 Mini LED、RGB Mini LED、SQD Mini LED 在内， TCL 目前推出的各类电视均基于 LCD 面板 。该企业尚未涉足 O…",
+        "publishedAt": "2026-12-30T08:40:35.000Z",
+        "summary": "IT之家 12 月 30 日消息，网络攻击和数据泄露消息站点 French Breaches 当地时间 28 日报告称，勒索软件组织 The Gentlemen 宣称窃取了诸多重要半导体企业的数据 。 图源：Pexels IT之家了解到，涉事企业包括台积电、AMD、IBM、安靠（封测）、日月光 & 矽品（封测）、ams OSRAM（数字光电）、Vishay（被动与分立器件）。如果这一宣称为真， 将对全球半导体供应链造成广泛影响 。 The Gentlemen 同时 还宣称窃…",
         "badge": "IT之家"
       },
       {
@@ -320,24 +320,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268741",
+        "id": "v2ex-1268775",
         "category": "dev",
-        "title": "跟小猫一起跨年，提前祝各位 v 友新年快乐呀。",
-        "url": "https://www.v2ex.com/t/1268741",
+        "title": "冲动裸辞 gap4 个月了，不知道还顶不顶得住",
+        "url": "https://www.v2ex.com/t/1268775",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T04:33:37.000Z",
-        "summary": "做了个小猫带你跨年的视频，用 nook 管理跨年零点自动播放。Nook 传送门： /t/1256487 在设置中填写名称 到 0 点前的最后 10s 会有倒计时 各位新年快乐♪٩(´ω`)و♪",
+        "publishedAt": "2026-12-30T06:31:45.000Z",
+        "summary": "末流 985 硕士毕业两年，前司业务突变并且强制周末干活，并且该活就是杂活毫无成长，于是裸辞。前 3 个月基本也没投递，boss 上偶尔有邀约也简单恢复一下，然后自己看看书，各种玩玩折腾一下。然后第四个月，也就是 12 月正式开始投递简历。 面了大概有 10 多场，从普通后端，agent 开发甚至到 ai infra(偏向于 k8s，存储这类)都有。但是基本都是一轮游。 极其受挫，间歇性斗志昂扬，间歇性全身蔓延恐慌。 如果在前司接手新的任务，干一些乱七八糟的活，我的职业生涯…",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "20 回复"
       },
       {
-        "id": "cn-toutiao-7724337504303775786",
+        "id": "cn-toutiao-7724586456421023773",
         "category": "cn",
-        "title": "一图速览2027年“两新”政策",
-        "url": "https://www.toutiao.com/article/7724746382375928370",
+        "title": "数说中国经济新动能",
+        "url": "https://www.toutiao.com/article/7724865025873117757",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "29,896,825 热度"
+        "signal": "22,851,346 热度"
       },
       {
         "id": "cisa-kev-cve-2026-152654",
@@ -360,23 +360,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51106419",
+        "id": "hn-51115249",
         "category": "dev",
-        "title": "Europe's Electricity, Live",
-        "url": "https://380kv.eu/",
+        "title": "Beating Neural Nets with Code",
+        "url": "https://trinkle23897.github.io/beating-neural-nets/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T16:56:17.000Z",
+        "publishedAt": "2026-12-30T06:35:19.000Z",
         "badge": "HN",
-        "signal": "654 分 · 275 评论"
+        "signal": "86 分 · 22 评论"
       },
       {
-        "id": "cn-item-d68eb5894cdcaf58",
+        "id": "cn-item-b32d611a6ca3321a",
         "category": "cn",
-        "title": "到2030年我国抽水蓄能装机规模将达到1.6亿千瓦左右",
-        "url": "https://www.chinanews.com.cn/gn/2026/12-30/10757164.shtml",
+        "title": "日本青森县突发4.9级地震 多地有震感",
+        "url": "https://www.chinanews.com.cn/gj/2026/12-30/10757221.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2026-12-30T04:11:12.000Z",
-        "summary": "国家能源局近日印发《关于进一步推动抽水蓄能高质量发展的指导意见》，明确抽水蓄能长时发展定位，提出到2030年全国抽水蓄能装机规模达到1.6亿千瓦左右，一批储能时长8小时以上、具有跨日或周以上调节能力的项目启动实施。",
+        "publishedAt": "2026-12-30T06:14:42.000Z",
+        "summary": "中新网12月30日电 据日本广播协会(NHK)报道，当地时间30日11时14分左右，日本青森县津轻北部发生4.9级地震，震源深度10公里。",
         "badge": "中新网要闻"
       },
       {
@@ -401,24 +401,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268703",
+        "id": "v2ex-1268768",
         "category": "dev",
-        "title": "大佬们，求性价比高的手机推荐",
-        "url": "https://www.v2ex.com/t/1268703",
+        "title": "Blood 突然火了，我也创造了一个的编程语言，一个理论上不会有 BUG 的编程语言",
+        "url": "https://www.v2ex.com/t/1268768",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T02:38:31.000Z",
-        "summary": "想买一部手机，没有摄影需求 要求性能好、性价比高、512G 的手机 求 v 友们指教，3000 附近的",
+        "publishedAt": "2026-12-30T06:19:03.000Z",
+        "summary": "最近用上了 Deepseek Flash v4.1 1214，能跑到 1500 tok/s。原先要 10 分钟干完的活儿，现在 1 分钟就跑完了。 由此，我思考如果未来 token 输出普遍能达到这个级别，那么代码量就完全不是问题了。之前的编程语言都是为人设计的，人能手写的代码量天然就受限，所以我们不喜欢做过度防御性编程，不喜欢写测试。而这对 agent 来说完全不是问题。相反，我们还嫌弃 agent 写过度防御性的代码。 去年我们还都在 review agent 写的代码…",
         "badge": "程序员",
-        "signal": "8 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-it-054d722ede5be117",
+        "id": "cn-it-d6c7d436c1c946e8",
         "category": "cn",
-        "title": "科技巨头竞相招聘公关人才，试图说服社区居民接纳数据中心",
-        "url": "https://www.ithome.com/1/049/682.htm",
+        "title": "宣布入局仅 3 年，消息称三星电子拟退出 GaN 功率半导体代工业务",
+        "url": "https://www.ithome.com/1/049/829.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T06:05:56.000Z",
-        "summary": "IT之家 12 月 30 日消息，据《商业内幕》12 月 26 日报道，面对不愿与数据中心为邻的美国民众，科技巨头纷纷 开出高薪招聘公关人才 ，希望说服当地居民接受数据中心落户。 Anthropic、OpenAI、Meta、谷歌、亚马逊和微软的招聘信息显示，科技业“六巨头”都在美国各地的数据中心附近招募公关人员，不少岗位的名称都是“社区联络经理”。 摆在这些新员工面前的任务恐怕并不轻松。AI 热潮推动数据中心建设迅速扩张，他们需要想办法改变美国民众反对在自家门口建设数据中心…",
+        "publishedAt": "2026-12-30T08:34:55.000Z",
+        "summary": "IT之家 12 月 30 日消息，据韩国媒体 TheElec 韩国时间报道，距离正式宣布进军该市场仅过去约 3 年，三星电子目前正推进退出其作为下一代增长动力培育的氮化镓（GaN）功率半导体代工业务。报道称，三星电子正考虑将尚未投入量产的 GaN 功率半导体生产线制造设备打包出售给 DB HiTek，原本打算委托三星代工的韩国无晶圆厂（Fabless）设计企业已着手寻找替代生产基地。 据业内人士 30 日透露， 三星电子已通知客户，计划从明年 2 月起停止向京畿道龙仁器兴园…",
         "badge": "IT之家"
       },
       {
@@ -442,23 +442,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51106581",
+        "id": "hn-51109767",
         "category": "dev",
-        "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
-        "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+        "title": "Ask HN: Best short but information dense books?",
+        "url": "https://news.ycombinator.com/item?id=51109767",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T17:06:32.000Z",
+        "publishedAt": "2026-12-29T20:50:58.000Z",
         "badge": "HN",
-        "signal": "260 分 · 33 评论"
+        "signal": "555 分 · 374 评论"
       },
       {
-        "id": "cn-toutiao-7722079876047700518",
+        "id": "cn-toutiao-7724935476121207323",
         "category": "cn",
-        "title": "新人在海底捞花2.2万办40桌婚宴",
-        "url": "https://www.toutiao.com/trending/7722079876047700518/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2212%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722079876047700518%22%2C%22hot_board_impr_id%22%3A%2220261230143047F93C60050F3F93F8050E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%96%B0%E4%BA%BA%E5%9C%A8%E6%B5%B7%E5%BA%95%E6%8D%9E%E8%8A%B12.2%E4%B8%87%E5%8A%9E40%E6%A1%8C%E5%A9%9A%E5%AE%B4%22%7D&rank=&style_id=40132&topic_id=7722079876047700518",
+        "title": "金正恩：日本已成为东北亚和平毒瘤",
+        "url": "https://www.toutiao.com/trending/7724935476121207323/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724935476121207323%22%2C%22hot_board_impr_id%22%3A%22202612301718564446C1536FEC2D9826EC%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E6%97%A5%E6%9C%AC%E5%B7%B2%E6%88%90%E4%B8%BA%E4%B8%9C%E5%8C%97%E4%BA%9A%E5%92%8C%E5%B9%B3%E6%AF%92%E7%98%A4%22%7D&rank=&style_id=40132&topic_id=7724935476121207323",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "27,051,766 热度"
+        "signal": "20,676,753 热度"
       },
       {
         "id": "github-advisory-ghsa-wjh6-3hx9-jchm",
@@ -481,15 +481,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268691",
+        "id": "v2ex-1268743",
         "category": "dev",
-        "title": "tx 这草台班子啊",
-        "url": "https://www.v2ex.com/t/1268691",
+        "title": "求 Chatgpt/ Claude 协助，审计开源阅读项目 YLReader。",
+        "url": "https://www.v2ex.com/t/1268743",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T02:23:16.000Z",
-        "summary": "昨天 WorkBuddy 和 CodeBuddy cli 都能正常用 今早来一看，两端都掉了。重新登录，一会儿又掉。 只登录 CodeBuddy cli，还是掉。 让哈基米看了一下 新日志直接揭示了本质：这不是残留缓存的问题，而是当前新版 CodeBuddy CLI 自身在国内版登录与请求域名路由上的客户端代码 Bug。 仔细看这三行日志（时间 10:07:06，是你清空缓存重新登录后发生的）： 1. [AuthRefresh] endpoint https://copil…",
+        "publishedAt": "2026-12-30T04:41:13.000Z",
+        "summary": "做了个小说阅读器。目前已经优化过几轮。 求协助用 claude 做审计，可以使用如下代码：（参考： chatgpt 6.3 Astra extra-high，预计会消耗 5 小时 额度的 60% 左右。） 你现在担任 YLReader v2.0.2 的独立只读代码审计员。请在严格控制 Token 消耗的前提下，对整个生产代码面、安全边界、数据一致性、安装交付链与工程契约执行全仓只读审计。 1. 审计基线与只读红线 仓库： https://github.com/dgulan/…",
         "badge": "程序员",
-        "signal": "13 回复"
+        "signal": "4 回复"
       }
     ]
   },
@@ -506,7 +506,7 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 13660,
+        "stars": 14035,
         "starsToday": 2086
       },
       {
@@ -516,7 +516,7 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 30833,
+        "stars": 31064,
         "starsToday": 2508
       },
       {
@@ -526,7 +526,7 @@
         "url": "https://github.com/Thysrael/Horizon",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars": 24102,
+        "stars": 24262,
         "starsToday": 1197
       },
       {
@@ -536,7 +536,7 @@
         "url": "https://github.com/thisnick/agent-wechat",
         "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
         "language": "Rust",
-        "stars": 5451,
+        "stars": 5629,
         "starsToday": 1877
       },
       {
@@ -546,7 +546,7 @@
         "url": "https://github.com/shinyobjectz/raea",
         "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
         "language": "TypeScript",
-        "stars": 8238,
+        "stars": 8501,
         "starsToday": 295
       },
       {
@@ -556,7 +556,7 @@
         "url": "https://github.com/infiniflow/ragflow",
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
         "language": "Go",
-        "stars": 96841,
+        "stars": 96929,
         "starsToday": 280
       },
       {
@@ -566,7 +566,7 @@
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars": 130667,
+        "stars": 130855,
         "starsToday": 1676
       },
       {
@@ -576,7 +576,7 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 361256,
+        "stars": 361484,
         "starsToday": 1134
       },
       {
@@ -586,7 +586,7 @@
         "url": "https://github.com/pbakaus/impeccable",
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
-        "stars": 133264,
+        "stars": 133386,
         "starsToday": 561
       },
       {
@@ -596,10 +596,10 @@
         "url": "https://github.com/HeyPuter/everything",
         "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
         "language": "JavaScript",
-        "stars": 18024,
+        "stars": 18336,
         "starsToday": 692
       }
     ],
-    "updatedAt": "2026-12-30T06:30:47.860Z"
+    "updatedAt": "2026-12-30T09:18:56.887Z"
   }
 }
