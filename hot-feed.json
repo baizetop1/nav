@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2026-12-30T15:12:20.127Z",
+  "generatedAt": "2026-12-30T21:25:15.784Z",
   "intelligence": {
-    "updatedAt": "2026-12-30T15:12:20.127Z",
+    "updatedAt": "2026-12-30T21:25:15.784Z",
     "items": [
       {
         "id": "cn-item-97e947390795320b",
@@ -36,35 +36,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51090202",
+        "id": "hn-51120999",
         "category": "dev",
-        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
-        "url": "https://news.ycombinator.com/item?id=51090202",
+        "title": "Ladybird is now available for Windows",
+        "url": "https://ladybird.org/posts/windows-alpha/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-28T16:44:20.000Z",
+        "publishedAt": "2026-12-30T16:50:14.000Z",
         "badge": "HN",
-        "signal": "671 分 · 438 评论"
+        "signal": "671 分 · 311 评论"
       },
       {
-        "id": "cn-it-db1683eb28441bb8",
+        "id": "cn-it-befdff358ae3b64a",
         "category": "cn",
-        "title": "派拉蒙《变形金刚 8》电影被曝 2027 年 5 月开拍，迈克尔 · 贝、史蒂文 · 斯皮尔伯格有望重聚",
-        "url": "https://www.ithome.com/1/050/052.htm",
+        "title": "4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%",
+        "url": "https://www.ithome.com/1/050/063.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T14:48:28.000Z",
-        "summary": "IT之家 12 月 30 日消息，据 Production Weekly 报道，《变形金刚 8》计划于 2027 年 5 月开拍（具体约 5 月 17 日至 9 月 17 日），拍摄地包括亚特兰大（乔治亚州）和洛杉矶。 同时，迈克尔 · 贝（Michael Bay）有望回归执导，史蒂文 · 斯皮尔伯格（Steven Spielberg）将继续担任执行制片人，并更多参与创意把控。 IT之家注意到，迈克尔 · 贝曾执导《变形金刚》系列前五部真人电影，最近一次执导该系列作品是 2…",
+        "publishedAt": "2026-12-30T16:18:41.000Z",
+        "summary": "IT之家 12 月 31 日消息，据工信微报， 今年前 11 个月我国移动互联网流量达 4187 亿 GB ，同比增长 16.7%；11 月当月户均移动互联网接入流量 25.09GB，同比增长 14%。 前 11 个月，通信业整体运行平稳。电信业务总量平稳增长，新型基础设施建设有序推进，5G、千兆、物联网等用户规模持续扩大，移动互联网接入流量较快增长。前 11 个月， 电信业务收入累计完成 1.57 万亿元 ，同比下降 2.8%。按照上年不变价计算的电信业务总量同比增长 7…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-fqqw-8w82-9whr",
+        "id": "github-advisory-ghsa-7r39-x8rp-x2hf",
         "category": "security",
-        "title": "HTML Minifier: Template injection through escaped template delimiters that minification decodes",
-        "url": "https://github.com/advisories/GHSA-fqqw-8w82-9whr",
+        "title": "debug: Remote debugger cookie is not checked for some kinds of clients",
+        "url": "https://github.com/advisories/GHSA-7r39-x8rp-x2hf",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-30T00:52:20.000Z",
-        "summary": "### Summary HTML Minifier decodes character references as well as CSS and JavaScript escapes. In doing so, it could write template delimiters that the source had escaped, for example ` {a}}`, with `removeComments` or `removeEmptyElements`)…",
-        "badge": "CVE-2026-162103",
-        "signal": "HIGH · CVSS 8.1"
+        "publishedAt": "2026-12-30T21:23:36.000Z",
+        "summary": "### Impact When the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), the cookie is not checked for some kinds of clients. Such a client can connect without …",
+        "badge": "CVE-2026-162279",
+        "signal": "CRITICAL · CVSS 0.0"
       },
       {
         "id": "ai-google-deepmind-a696edd28276d6cb",
@@ -76,21 +76,21 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268888",
+        "id": "v2ex-1268901",
         "category": "dev",
-        "title": "在 V2EX 发了自己做的软件，怀疑被 AI 精准社工诈骗",
-        "url": "https://www.v2ex.com/t/1268888",
+        "title": "分享一下做项目省 token 的一种工程思维：分层索引、拆分文件、缩短上下文、减少模型调用次数",
+        "url": "https://www.v2ex.com/t/1268901",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T14:50:16.000Z",
-        "summary": "前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵幕」 原帖在这里 。这几天收到一封邮件，越看越觉得不对劲，发出来让大伙帮着看看。 以防看不见图片，以下是邮件原文 请教灵幕的字幕返修流程，改文案时怎么保留原时间轴？ KevZhi 你好！ 我做了 7 年技术，现在也负责产品，平时自己会剪视频。看到你在 V2EX 上拿几段素材比较校对时要主动改多少次，我很喜欢这个衡量方法。 最近看到一份海外委托，客户在 Word 里改了三份文稿，要求把修改合回对应的 SRT，字幕编号…",
+        "publishedAt": "2026-12-30T17:03:34.000Z",
+        "summary": "一年前自己写 AI 时整的，虽然已经有很多同类的了，还是想发一遍自己的理解。后来 AI 越来越牛，上下文也越花越多，我就突然想着省，然后搞了这么一套东西。 一个是想让它少花点 token，少调几次模型就能定位到具体业务、具体函数。另一个就是想让它少磨蹭。明明自己都说了接下来要看哪几个文件，读完一个回来想一下，再去读下一个。你刚才不都想好了要读哪几个了吗？ 特别点名知名 ds4.1f。我这边费半天劲把文件拆小了，想让它少读点。它倒好，刚读过的文件又给我往上下文里喂一遍，再加上…",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-toutiao-7725079081205563914",
+        "id": "cn-toutiao-7722066651323269683",
         "category": "cn",
-        "title": "今夜A股迎来多则利好消息",
-        "url": "https://www.toutiao.com/trending/7725079081205563914/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725079081205563914%22%2C%22hot_board_impr_id%22%3A%22202612302312190D7D37A3D1EFE4D02B86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BB%8A%E5%A4%9CA%E8%82%A1%E8%BF%8E%E6%9D%A5%E5%A4%9A%E5%88%99%E5%88%A9%E5%A5%BD%E6%B6%88%E6%81%AF%22%7D&rank=&style_id=40132&topic_id=7725079081205563914",
+        "title": "人社部明确2027年工资发放要求",
+        "url": "https://www.toutiao.com/trending/7722066651323269683/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722066651323269683%22%2C%22hot_board_impr_id%22%3A%2220261231052515F72286F472708082499E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BA%BA%E7%A4%BE%E9%83%A8%E6%98%8E%E7%A1%AE2027%E5%B9%B4%E5%B7%A5%E8%B5%84%E5%8F%91%E6%94%BE%E8%A6%81%E6%B1%82%22%7D&rank=&style_id=40132&topic_id=7722066651323269683",
         "source": "今日头条",
         "badge": "热榜",
         "signal": "10,196,156 热度"
@@ -116,14 +116,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51117176",
+        "id": "hn-51120884",
         "category": "dev",
-        "title": "Show HN: Websites that closed for the holidays for security reasons",
-        "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+        "title": "How LLMs work, an intuitive and visual guide",
+        "url": "https://www.jonathanlhuang.com/llms/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-30T10:37:45.000Z",
+        "publishedAt": "2026-12-30T16:38:29.000Z",
         "badge": "HN",
-        "signal": "183 分 · 111 评论"
+        "signal": "470 分 · 93 评论"
       },
       {
         "id": "cn-item-0652b01f87ee6d10",
@@ -136,15 +136,15 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-6jp5-wpxx-g65c",
+        "id": "github-advisory-ghsa-wg5r-4h8f-3w25",
         "category": "security",
-        "title": "Forge: Denial of service via many signature checks in certificate chain verification",
-        "url": "https://github.com/advisories/GHSA-6jp5-wpxx-g65c",
+        "title": "debug: Remote rdbg cookie can be bypassed by sending the unauthenticated '-' sentinel",
+        "url": "https://github.com/advisories/GHSA-wg5r-4h8f-3w25",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-30T00:49:31.000Z",
-        "summary": "### Summary `pki.verifyCertificateChain()` didn't limit the number of signature checks done with keys from an untrusted certificate chain. A chain of 47 certificates (64 KB) with large RSA public exponents blocks the event loop for 10 seco…",
-        "badge": "CVE-2026-159083",
-        "signal": "HIGH · CVSS 7.5"
+        "publishedAt": "2026-12-30T21:22:44.000Z",
+        "summary": "### Impact When the remote debugger is opened with a connection cookie (`--cookie`, `RUBY_DEBUG_COOKIE`, or the `cookie:` option of `DEBUGGER__.open`), a client can connect without knowing the cookie because of an improper check of the gre…",
+        "badge": "CVE-2026-162280",
+        "signal": "CRITICAL · CVSS 0.0"
       },
       {
         "id": "ai-openai-4fab33da78714cc2",
@@ -157,24 +157,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268885",
+        "id": "v2ex-1268900",
         "category": "dev",
-        "title": "自己做东西去海外搞冷启动，被 X 和 Reddit 的风控折腾麻了",
-        "url": "https://www.v2ex.com/t/1268885",
+        "title": "从游戏玩家的角度看待 AI 大人带来的影响",
+        "url": "https://www.v2ex.com/t/1268900",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T13:51:46.000Z",
-        "summary": "前阵子弄了个 x 新号，没开蓝 v 发出去浏览量基本个位数。稍微挂个链接，号直接给我封了，申诉到现在一点动静没有。 去 reddit 更难受，先得老老实实回帖攒 karma，写半天英文生怕有广告味，结果稍微提一嘴自己做的东西，秒被 automod 删帖 做海外的第一批真人用户大家都是怎么来的？",
+        "publishedAt": "2026-12-30T16:26:27.000Z",
+        "summary": "太可怕了。 丧尸毁灭工程，一个古老游戏被优化成 3D 游戏，还比以前的性能强。社区爆发的活力恐怖，各种天马行空的模组。 可以说游戏是从 ai 里长出来的。 FF14 的各种本地模组，太可怕了，各种模组移植，各种炫酷的特效，以前都不敢想的。 魔兽世界，插件各种井喷，第三方的魔改客户端质量直逼官方客户端，私服比以前更活跃了。 比较惨的。 炉石传说，现在天梯传说分段都能看到各种高级脚本。 金铲铲国服第一被 AI 拿到了。 QQ 斗地主，这都不算事儿了。 麻将牌，各种神仙乱飞。 至…",
         "badge": "程序员",
-        "signal": "7 回复"
+        "signal": "5 回复"
       },
       {
-        "id": "cn-it-7e2866d9638e42db",
+        "id": "cn-it-c579d86ceb8fd702",
         "category": "cn",
-        "title": "中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列",
-        "url": "https://www.ithome.com/1/050/051.htm",
+        "title": "Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时",
+        "url": "https://www.ithome.com/1/050/062.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T14:43:05.000Z",
-        "summary": "IT之家 12 月 30 日消息，中国互联网金融协会今日发布金融产品网络营销违规活动自律通报（第 3 期）， 通报截至 12 月 27 日 11 款应用程序违反订单和收银页面管理相关规定情况 ，涉及网易严选、海尔商城、转转、荣耀商城、当当、华住会 App。 从违规事实看，多数 App 存在支付工具与信贷产品未进行区隔展示、未明示信贷产品性质及服务主体的问题，如网易严选、东方购物、海尔商城、转转等；当当、荣耀商城、易捷加油等被指未明示信贷产品性质或服务主体；桃多多商城订单页向…",
+        "publishedAt": "2026-12-30T16:05:28.000Z",
+        "summary": "IT之家 12 月 31 日消息，Epic 今日送出的是类魂冒险游戏《蟹蟹寻宝奇遇》（Another Crab's Treasure），支持中文。一旦领取永久入库， 限时 24 小时 。下一款免费游戏将于 1 月 1 日公布。 领取链接：《 蟹蟹寻宝奇遇 》 IT之家附《蟹蟹寻宝奇遇》游戏简介： 一款在摇摇欲坠的世界里的类魂冒险游戏。 你作为寄居蟹克里尔，需要将周围的垃圾用作外壳，以抵御比你大很多倍的敌人的攻击。踏上史诗般的寻宝之旅，去买回被收回了的贝壳，并发现被污染的海洋…",
         "badge": "IT之家"
       },
       {
@@ -199,34 +199,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51118740",
+        "id": "hn-51123718",
         "category": "dev",
-        "title": "Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]",
-        "url": "https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color",
+        "title": "RSS is the best social media network/platform/protocol, here's why",
+        "url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
         "source": "Hacker News",
-        "publishedAt": "2026-12-30T13:37:33.000Z",
+        "publishedAt": "2026-12-30T20:12:23.000Z",
         "badge": "HN",
-        "signal": "32 分 · 11 评论"
+        "signal": "128 分 · 40 评论"
       },
       {
-        "id": "cn-toutiao-7725090491439681060",
+        "id": "cn-toutiao-7724919221557136925",
         "category": "cn",
-        "title": "金正恩：朝中关系发展目标“5个最”",
-        "url": "https://www.toutiao.com/trending/7725090491439681060/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725090491439681060%22%2C%22hot_board_impr_id%22%3A%22202612302312190D7D37A3D1EFE4D02B86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E9%87%91%E6%AD%A3%E6%81%A9%EF%BC%9A%E6%9C%9D%E4%B8%AD%E5%85%B3%E7%B3%BB%E5%8F%91%E5%B1%95%E7%9B%AE%E6%A0%87%E2%80%9C5%E4%B8%AA%E6%9C%80%E2%80%9D%22%7D&rank=&style_id=40132&topic_id=7725090491439681060",
+        "title": "美国打古巴为什么日元先崩了",
+        "url": "https://www.toutiao.com/trending/7724919221557136925/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724919221557136925%22%2C%22hot_board_impr_id%22%3A%2220261231052515F72286F472708082499E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86%22%7D&rank=&style_id=40132&topic_id=7724919221557136925",
         "source": "今日头条",
         "badge": "热榜",
         "signal": "9,225,863 热度"
       },
       {
-        "id": "github-advisory-ghsa-wh4r-fjr5-fj52",
+        "id": "github-advisory-ghsa-w7p6-25gg-jppr",
         "category": "security",
-        "title": "Forge: TLS server certificate verification bypass via sessions of other hosts",
-        "url": "https://github.com/advisories/GHSA-wh4r-fjr5-fj52",
+        "title": "ws: DoS via uncaught TypeError when parsing WebSocket frames",
+        "url": "https://github.com/advisories/GHSA-w7p6-25gg-jppr",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-30T00:46:16.000Z",
-        "summary": "### Summary A `forge.tls` client with a session cache offered a session of any host to a server. No certificate is verified when a session is resumed, so a host that the client had connected to before could impersonate another one. Fixed i…",
-        "badge": "CVE-2026-161284",
-        "signal": "HIGH · CVSS 7.4"
+        "publishedAt": "2026-12-30T21:17:40.000Z",
+        "summary": "### Impact A peer can crash the other peer's process by sending properly timed frames that trigger a bug resulting in an uncaught `TypeError`. ### Proof of concept ```js import http from 'node:http'; import zlib from 'node:zlib'; import { …",
+        "badge": "CVE-2026-162252",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-hugging-face-52890464b930b8e6",
@@ -238,15 +238,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268879",
+        "id": "v2ex-1268888",
         "category": "dev",
-        "title": "问问有没有人想写游戏引擎和基础 C++库玩",
-        "url": "https://www.v2ex.com/t/1268879",
+        "title": "在 V2EX 发了自己做的软件，怀疑被 AI 精准社工诈骗",
+        "url": "https://www.v2ex.com/t/1268888",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T13:17:32.000Z",
-        "summary": "我正在开发一个 C++20 构建的 AI 游戏引擎，做游戏引擎这件事，多少有点吃力不讨好。市面上已经有了 Unity、Unreal、Godot，开源的游戏引擎也有一大堆。自己花几年时间写出来的东西，可能还不如人家十年前的版本。 但我一直想要一款适合自己的游戏引擎。 我很喜欢 LÖVE（Love2D）。作为一个程序员，我觉得它的设计非常舒服。打开自己喜欢的代码编辑器，写几行 Lua，加载一张图片，处理一下键盘输入，一个简单的游戏就跑起来了。 游戏怎么组织，用什么架构，怎么管理…",
+        "publishedAt": "2026-12-30T14:50:16.000Z",
+        "summary": "前段时间在 V2EX 分享了自己写的本地 AI 字幕软件「灵幕」 原帖在这里 。这几天收到一封邮件，越看越觉得不对劲，发出来让大伙帮着看看。 以防看不见图片，以下是邮件原文 请教灵幕的字幕返修流程，改文案时怎么保留原时间轴？ KevZhi 你好！ 我做了 7 年技术，现在也负责产品，平时自己会剪视频。看到你在 V2EX 上拿几段素材比较校对时要主动改多少次，我很喜欢这个衡量方法。 最近看到一份海外委托，客户在 Word 里改了三份文稿，要求把修改合回对应的 SRT，字幕编号…",
         "badge": "程序员",
-        "signal": "6 回复"
+        "signal": "3 回复"
       },
       {
         "id": "cn-item-4f732fea6f0f58d9",
@@ -280,35 +280,35 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51109070",
+        "id": "hn-51090202",
         "category": "dev",
-        "title": "A 26-year-old glibc bug that gives you root without a password",
-        "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+        "title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "url": "https://news.ycombinator.com/item?id=51090202",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T20:01:30.000Z",
+        "publishedAt": "2026-12-28T16:44:20.000Z",
         "badge": "HN",
-        "signal": "1260 分 · 559 评论"
+        "signal": "1031 分 · 697 评论"
       },
       {
-        "id": "cn-it-aef807a473b4e7d9",
+        "id": "cn-it-60a252966b65b3be",
         "category": "cn",
-        "title": "字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑",
-        "url": "https://www.ithome.com/1/050/050.htm",
+        "title": "马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限",
+        "url": "https://www.ithome.com/1/050/061.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T14:41:59.000Z",
-        "summary": "IT之家 12 月 30 日消息，字节 TRAE 昨日（29 日）宣布， TRAE Agent Team 现已支持本地运行。 可直接访问本地文件与工具，支持连接多台设备，云端与本地按需协同。 TRAE 此前上线了 Agent Team，支持用户根据具体工作场景创建多角色 AI 团队。在该协作模式下，用户保留目标设定与决策判断的职责，而团队助理则承担拆解任务并协调多个 Agent 共同执行的工作。 无需将项目上传至 GitHub， Agent Team 就能直接读写本地代码、…",
+        "publishedAt": "2026-12-30T15:58:41.000Z",
+        "summary": "IT之家 12 月 30 日消息，据《纽约时报》报道，马斯克旗下 SpaceX 工程师秘密利用 Anthropic 的人工智能模型训练自家 Grok 聊天机器人，被 Anthropic 发现后，相关访问权限遭到切断， 涉及数百名参与数据标注和模型训练的员工 。 Anthropic 发现后向 SpaceX 管理层提出交涉，SpaceX 随后关闭相关员工的模型访问权限， 并叫停利用 Anthropic 模型训练 Grok 的项目 。十余名 SpaceX 现任、前员工受访时称，一…",
         "badge": "IT之家"
       },
       {
-        "id": "github-advisory-ghsa-7v6x-962f-pq9p",
+        "id": "github-advisory-ghsa-rx28-c24h-x234",
         "category": "security",
-        "title": "Forge: TLS certificate verification bypass when replies are processed synchronously",
-        "url": "https://github.com/advisories/GHSA-7v6x-962f-pq9p",
+        "title": "ws: Memory exhaustion DoS via retained backing buffers",
+        "url": "https://github.com/advisories/GHSA-rx28-c24h-x234",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-30T00:45:55.000Z",
-        "summary": "### Summary When a `forge.tls` connection refused the certificate of its peer, it sent the fatal alert before it was marked as failed. If the application passes the peer's reply to `process()` before its `tlsDataReady` handler returns, a s…",
-        "badge": "CVE-2026-161286",
-        "signal": "HIGH · CVSS 7.4"
+        "publishedAt": "2026-12-30T21:10:48.000Z",
+        "summary": "### Impact A peer can send an incomplete message in fragments and force the other peer to retain a larger backing buffer for each fragment, of which only a few bytes count toward `maxPayload`, keeping those buffers alive until the message …",
+        "badge": "CVE-2026-162253",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-google-deepmind-f2fa605e58ec3ccf",
@@ -320,13 +320,13 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1268877",
+        "id": "v2ex-1268885",
         "category": "dev",
-        "title": "要不要将开源协议改成 MIT + No Claude 呢？",
-        "url": "https://www.v2ex.com/t/1268877",
+        "title": "自己做东西去海外搞冷启动，被 X 和 Reddit 的风控折腾麻了",
+        "url": "https://www.v2ex.com/t/1268885",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T13:02:34.000Z",
-        "summary": "其实 MITNC-1.0 和 MITNC-1.1 都不是我想要的，我想要的如下： No license is granted to any entity (or its affiliates) to use, copy, crawl, index, train, fine-tune, or evaluate any commercial AI or machine-learning model using this Work while restricting access…",
+        "publishedAt": "2026-12-30T13:51:46.000Z",
+        "summary": "前阵子弄了个 x 新号，没开蓝 v 发出去浏览量基本个位数。稍微挂个链接，号直接给我封了，申诉到现在一点动静没有。 去 reddit 更难受，先得老老实实回帖攒 karma，写半天英文生怕有广告味，结果稍微提一嘴自己做的东西，秒被 automod 删帖 做海外的第一批真人用户大家都是怎么来的？",
         "badge": "程序员",
         "signal": "7 回复"
       },
@@ -360,14 +360,14 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51077779",
+        "id": "hn-51120843",
         "category": "dev",
-        "title": "A Rare Portrait of the New York Times Newsroom on the Night the Titanic Sank",
-        "url": "https://www.nytimes.com/interactive/2026/12/09/world/titanic-sinking-news-coverage-1912.html",
+        "title": "Shrooms.md – recreational drugs for your agent",
+        "url": "https://github.com/xraymemory/shrooms.md",
         "source": "Hacker News",
-        "publishedAt": "2026-12-27T20:21:44.000Z",
+        "publishedAt": "2026-12-30T16:34:35.000Z",
         "badge": "HN",
-        "signal": "43 分 · 16 评论"
+        "signal": "253 分 · 80 评论"
       },
       {
         "id": "cn-item-867c763a0429c794",
@@ -380,14 +380,14 @@
         "badge": "中新网要闻"
       },
       {
-        "id": "github-advisory-ghsa-54mv-5qqw-jjmg",
+        "id": "github-advisory-ghsa-2xrw-5p2q-h55j",
         "category": "security",
-        "title": "Forge: Denial of service via long host names in X.509 name constraint checks",
-        "url": "https://github.com/advisories/GHSA-54mv-5qqw-jjmg",
+        "title": "js-yaml: Uncontrolled Resource Consumption",
+        "url": "https://github.com/advisories/GHSA-2xrw-5p2q-h55j",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-30T00:45:06.000Z",
-        "summary": "### Summary In node-forge 1.4.5, `pki.verifyCertificateChain()` can block for seconds on a certificate chain with a very long host name, if the chain has a CA certificate with name constraints. The chain doesn't need to be trusted, so an u…",
-        "badge": "CVE-2026-161287",
+        "publishedAt": "2026-12-30T21:02:36.000Z",
+        "summary": "### Summary Unbounded CPU and memory amplification (quadratic in input size, leading to an uncatchable process crash) when loading a YAML document that uses alias fan-out inside complex (sequence) mapping keys. The key-normalization step s…",
+        "badge": "CVE-2026-162278",
         "signal": "HIGH · CVSS 7.5"
       },
       {
@@ -401,24 +401,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1268835",
+        "id": "v2ex-1268879",
         "category": "dev",
-        "title": "我拥有 ChatGPT Pro、Google AI Pro、Cursor Pro，Token 用不完，有点创意和想象力但不多，也没有生产资料，我现在只有迷茫。",
-        "url": "https://www.v2ex.com/t/1268835",
+        "title": "问问有没有人想写游戏引擎和基础 C++库玩",
+        "url": "https://www.v2ex.com/t/1268879",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T09:22:24.000Z",
-        "summary": "如标题所述，最近一直在工作之余尝试用 Ai 做点小东西、自媒体，反复实验了一些东西，一点流量都没有，想赚一点工作之外的收入基本上宣告失败。 这真的是认知有问题吗？有点迷茫了，程序员行业已经这样了，这辈子还能赚到养老钱吗？ 所做的一些尝试 https://me.yayalu.top 目前为止收入不到 200 人民币",
+        "publishedAt": "2026-12-30T13:17:32.000Z",
+        "summary": "我正在开发一个 C++20 构建的 AI 游戏引擎，做游戏引擎这件事，多少有点吃力不讨好。市面上已经有了 Unity、Unreal、Godot，开源的游戏引擎也有一大堆。自己花几年时间写出来的东西，可能还不如人家十年前的版本。 但我一直想要一款适合自己的游戏引擎。 我很喜欢 LÖVE（Love2D）。作为一个程序员，我觉得它的设计非常舒服。打开自己喜欢的代码编辑器，写几行 Lua，加载一张图片，处理一下键盘输入，一个简单的游戏就跑起来了。 游戏怎么组织，用什么架构，怎么管理…",
         "badge": "程序员",
-        "signal": "16 回复"
+        "signal": "9 回复"
       },
       {
-        "id": "cn-it-822486ad1edc0c07",
+        "id": "cn-it-1d9f6d51786c476d",
         "category": "cn",
-        "title": "壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元",
-        "url": "https://www.ithome.com/1/050/049.htm",
+        "title": "索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订",
+        "url": "https://www.ithome.com/1/050/060.htm",
         "source": "IT之家",
-        "publishedAt": "2026-12-30T14:33:15.000Z",
-        "summary": "IT之家 12 月 30 日消息，OneXPlayer 3 EVA 初号机联名限量版已于昨晚上架京东开启预售，仅有 32GB 内存 + 2TB 硬盘版本，定价为 12999 元。 京东 OneXPlayer 3 EVA 初号机联名限量版 8.8 英寸 OLED 原生横屏 win 游戏掌机 三合一笔记本游戏机掌机 OneXPlayer 3 G3e EVA 限量版 32GB+2TB 12999 元 直达链接 该机采用 EVA 初号机经典紫绿橙配色，机身表面印有初号机线稿图案，可…",
+        "publishedAt": "2026-12-30T15:57:59.000Z",
+        "summary": "IT之家 12 月 30 日消息，Wccftech 今日报道，索尼 PlayStation 6（PS6）芯片研发可能已经进入较为成熟的阶段。 AnandTech 论坛用户 SixPie 今日在 AMD 即将推出的 Alpha Trion（RDNA 5）Windows 驱动中，发现了疑似与索尼下一代游戏主机有关的芯片代号，其中 ATLite1 已标记为 B0 修订版本。 驱动中出现的相关条目包括 ATLite1 B0 和 ATLite3。由于 AMD 此前曾使用 Lite 后…",
         "badge": "IT之家"
       },
       {
@@ -442,34 +442,34 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51109767",
+        "id": "hn-51121362",
         "category": "dev",
-        "title": "Ask HN: Best short but information dense books?",
-        "url": "https://news.ycombinator.com/item?id=51109767",
+        "title": "Down the USB-C rabbit hole",
+        "url": "https://chuck.is/usb-c/",
         "source": "Hacker News",
-        "publishedAt": "2026-12-29T20:50:58.000Z",
+        "publishedAt": "2026-12-30T17:21:28.000Z",
         "badge": "HN",
-        "signal": "697 分 · 466 评论"
+        "signal": "225 分 · 125 评论"
       },
       {
-        "id": "cn-toutiao-7725048576061833754",
+        "id": "cn-toutiao-7725020768161038390",
         "category": "cn",
-        "title": "特朗普抱怨自己做什么都得不到认可",
-        "url": "https://www.toutiao.com/trending/7725048576061833754/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725048576061833754%22%2C%22hot_board_impr_id%22%3A%22202612302312190D7D37A3D1EFE4D02B86%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E7%89%B9%E6%9C%97%E6%99%AE%E6%8A%B1%E6%80%A8%E8%87%AA%E5%B7%B1%E5%81%9A%E4%BB%80%E4%B9%88%E9%83%BD%E5%BE%97%E4%B8%8D%E5%88%B0%E8%AE%A4%E5%8F%AF%22%7D&rank=&style_id=40132&topic_id=7725048576061833754",
+        "title": "洪磊任外交部副部长",
+        "url": "https://www.toutiao.com/trending/7725020768161038390/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725020768161038390%22%2C%22hot_board_impr_id%22%3A%2220261231052515F72286F472708082499E%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%B4%AA%E7%A3%8A%E4%BB%BB%E5%A4%96%E4%BA%A4%E9%83%A8%E5%89%AF%E9%83%A8%E9%95%BF%22%7D&rank=&style_id=40132&topic_id=7725020768161038390",
         "source": "今日头条",
         "badge": "热榜",
         "signal": "7,553,498 热度"
       },
       {
-        "id": "github-advisory-ghsa-wjh6-3hx9-jchm",
+        "id": "github-advisory-ghsa-g8jf-9mcc-x4f2",
         "category": "security",
-        "title": "Vite+: Code execution via project registry settings forwarded by npm",
-        "url": "https://github.com/advisories/GHSA-wjh6-3hx9-jchm",
+        "title": "kamal-proxy has no client connection timeouts, allowing denial of service via slow or idle connections",
+        "url": "https://github.com/advisories/GHSA-g8jf-9mcc-x4f2",
         "source": "GitHub Advisory",
-        "publishedAt": "2026-12-30T00:21:53.000Z",
-        "summary": "### Summary When npm launches Vite+ inside a project, it can pass the project's registry settings to Vite+ through environment variables. Vite+ trusted these settings when downloading managed package managers. A malicious repository could …",
-        "badge": "CVE-2026-162118",
-        "signal": "HIGH · CVSS 7.0"
+        "publishedAt": "2026-12-30T20:57:22.000Z",
+        "summary": "### Impact kamal-proxy is the internet-facing edge proxy for Kamal 2 deployments. Through version 0.10.1, its HTTP and HTTPS listeners (and the optional metrics listener) set no timeouts on client connections. An unauthenticated remote cli…",
+        "badge": "CVE-2026-162295",
+        "signal": "HIGH · CVSS 7.5"
       },
       {
         "id": "ai-hugging-face-26040c66e29ca444",
@@ -481,15 +481,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1268826",
+        "id": "v2ex-1268877",
         "category": "dev",
-        "title": "年度总结：不上班的第三年，我的 2026",
-        "url": "https://www.v2ex.com/t/1268826",
+        "title": "要不要将开源协议改成 MIT + No Claude 呢？",
+        "url": "https://www.v2ex.com/t/1268877",
         "source": "V2EX 技术",
-        "publishedAt": "2026-12-30T08:49:16.000Z",
-        "summary": "终于开始写年度总结了，用多了 AI，很难再有耐心和闲心停下来专门写这样一篇无人问津的文章，但为了自己以后想要回顾时能找到一点记录，还是咬咬牙硬着头皮写吧。所以，开始之前，先感谢我的头皮和我的牙，没有它们，我无法完成这篇总结。有写年度总结的想法之时，我第一想法就是不要用 AI 写，全部自己敲出每一个字，绝对不上科技与狠活。 果然还是年轻不懂事，老了不中用，一提笔就如同失忆一般的完全不记得今年都发生了些什么。好在这一年我有完整的一整年的 《自由职业周记》 记录了这一年的日常。我…",
+        "publishedAt": "2026-12-30T13:02:34.000Z",
+        "summary": "其实 MITNC-1.0 和 MITNC-1.1 都不是我想要的，我想要的如下： No license is granted to any entity (or its affiliates) to use, copy, crawl, index, train, fine-tune, or evaluate any commercial AI or machine-learning model using this Work while restricting access…",
         "badge": "程序员",
-        "signal": "1 回复"
+        "signal": "7 回复"
       }
     ]
   },
@@ -506,7 +506,7 @@
         "url": "https://github.com/cursor/plugins",
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
-        "stars": 31964,
+        "stars": 32488,
         "starsToday": 2631
       },
       {
@@ -516,7 +516,7 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars": 14456,
+        "stars": 14679,
         "starsToday": 2252
       },
       {
@@ -526,7 +526,7 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 361934,
+        "stars": 362250,
         "starsToday": 1703
       },
       {
@@ -536,7 +536,7 @@
         "url": "https://github.com/OpenBMB/VoxCPM",
         "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
         "language": "Python",
-        "stars": 46444,
+        "stars": 46618,
         "starsToday": 487
       },
       {
@@ -546,7 +546,7 @@
         "url": "https://github.com/pbakaus/impeccable",
         "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
         "language": "Rust",
-        "stars": 133654,
+        "stars": 133898,
         "starsToday": 1077
       },
       {
@@ -556,7 +556,7 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars": 31507,
+        "stars": 31923,
         "starsToday": 2028
       },
       {
@@ -566,7 +566,7 @@
         "url": "https://github.com/infiniflow/ragflow",
         "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
         "language": "Go",
-        "stars": 97057,
+        "stars": 97159,
         "starsToday": 626
       },
       {
@@ -576,7 +576,7 @@
         "url": "https://github.com/thisnick/agent-wechat",
         "description": "Paused. Updates: thisnick.me/updates",
         "language": "HTML",
-        "stars": 5734,
+        "stars": 5767,
         "starsToday": 978
       },
       {
@@ -586,8 +586,8 @@
         "url": "https://github.com/coreyhaines31/marketingskills",
         "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
         "language": "JavaScript",
-        "stars": 69692,
-        "starsToday": 375
+        "stars": 69854,
+        "starsToday": 409
       },
       {
         "id": "github-dd6212c097f92aa2",
@@ -596,10 +596,10 @@
         "url": "https://github.com/opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars": 89407,
+        "stars": 89607,
         "starsToday": 487
       }
     ],
-    "updatedAt": "2026-12-30T15:12:20.127Z"
+    "updatedAt": "2026-12-30T21:25:15.784Z"
   }
 }
