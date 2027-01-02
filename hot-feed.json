@@ -1,8 +1,8 @@
 {
   "version": 3,
-  "generatedAt": "2027-01-02T06:19:34.371Z",
+  "generatedAt": "2027-01-02T09:07:28.055Z",
   "intelligence": {
-    "updatedAt": "2027-01-02T06:19:34.371Z",
+    "updatedAt": "2027-01-02T09:07:28.055Z",
     "items": [
       {
         "id": "cn-item-c12c2e9c7be82a30",
@@ -43,16 +43,16 @@
         "source": "Hacker News",
         "publishedAt": "2027-01-02T02:42:33.000Z",
         "badge": "HN",
-        "signal": "311 分 · 51 评论"
+        "signal": "477 分 · 81 评论"
       },
       {
-        "id": "cn-it-fc15970954ec1bd3",
+        "id": "cn-it-516863fb0ceaf837",
         "category": "cn",
-        "title": "马斯克、杨立昆罕见达成共识：没有任何 AI 大模型能实时控制机器人",
-        "url": "https://www.ithome.com/1/050/945.htm",
+        "title": "Grok 5 首批 3D 编程盲测成绩力压Opus 5.6、GPT-6.3 登顶：马斯克宣布扩大 10 倍内测规模，Epic CEO 称其比谷歌 Gemini 4 Neon 更可靠",
+        "url": "https://www.ithome.com/1/050/968.htm",
         "source": "IT之家",
-        "publishedAt": "2027-01-02T05:49:30.000Z",
-        "summary": "IT之家 1 月 2 日消息，特斯拉 CEO 埃隆 · 马斯克与图灵奖得主杨立昆，常常会打起“嘴仗”。不过，时间来到北京时间 1 月 2 日，两人在 X 平台讨论人形机器人 Optimus 的技术架构时达成共识： 没有任何 AI 大模型能实时控制机器人 。 马斯克写道：“没有哪个大模型能把运行功耗和延迟压得足够低，低到可以实时控制机器人。”随后，他又介绍了一套与大模型截然不同的技术架构。最终负责将视觉信息转化为机器人动作的，是一个规模“小得惊人”的模型。 马斯克还给出了 O…",
+        "publishedAt": "2027-01-02T08:27:36.000Z",
+        "summary": "IT之家 1 月 2 日消息，马斯克于当地时间 1 月 1 日宣布，Grok 5 Beta 的测试规模正从 1000 人扩大至 1 万人，团队每天都会多次修复 Bug，本周晚些时候还将为大家带来更好的游戏画面和音效。 与此同时，首批开发者及测试用户的体验反馈也陆续出炉。Epic Games 创始人兼 CEO 蒂姆 · 斯威尼（Tim Sweeney）今日在 X 平台上分享了自己的使用感受，马斯克随后转发了这条帖文。 斯威尼表示，Grok 5 比谷歌 Gemini 4 Neo…",
         "badge": "IT之家"
       },
       {
@@ -76,24 +76,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1269402",
+        "id": "v2ex-1269423",
         "category": "dev",
-        "title": "怎么防 AI Agent 越改越烂？拿它把 Mac 客户端压到 14.4M 的实录",
-        "url": "https://www.v2ex.com/t/1269402",
+        "title": "Tibo 还会提前给预测时间，Antigravity 都不给，每次才用一点点就重置了。。。",
+        "url": "https://www.v2ex.com/t/1269423",
         "source": "V2EX 技术",
-        "publishedAt": "2027-01-02T05:53:42.000Z",
-        "summary": "上个月在 V 站发过一篇复盘，聊怎么靠 AI 把我自用的开源 Mac 代理客户端（Pax Connect，GPL-3.0）从 960 MB 压到 230 MB 。 那篇发完后，很多朋友跟我有一样的体感： AI 干前半段活儿特别猛 （到处都是明显冗余，随便指个方向就能砍掉一大截）， 但一进入后半段深水区就容易翻车 ——这时候你自己都不知道还能省哪儿，如果还只跟 Agent 说「帮我再优化一下内存」，它 90% 会开始瞎猜、改一堆无关痛痒的小循环，甚至把原本好好的界面和逻辑改出…",
+        "publishedAt": "2027-01-02T08:15:09.000Z",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "8 回复"
       },
       {
-        "id": "cn-toutiao-7726076976083275306",
+        "id": "cn-toutiao-7726053833286926874",
         "category": "cn",
-        "title": "伊朗称摧毁以色列国防部建筑",
-        "url": "https://www.toutiao.com/trending/7726076976083275306/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227726076976083275306%22%2C%22hot_board_impr_id%22%3A%2220270102141934A36BA1EA55FC4A0D3F4D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E7%A7%B0%E6%91%A7%E6%AF%81%E4%BB%A5%E8%89%B2%E5%88%97%E5%9B%BD%E9%98%B2%E9%83%A8%E5%BB%BA%E7%AD%91%22%7D&rank=&style_id=40132&topic_id=7726076976083275306",
+        "title": "伊朗议长称将对敌人实施毁灭性打击",
+        "url": "https://www.toutiao.com/trending/7726053833286926874/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227726053833286926874%22%2C%22hot_board_impr_id%22%3A%22202701021707275A4EE3C19B58515DE919%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E8%AE%AE%E9%95%BF%E7%A7%B0%E5%B0%86%E5%AF%B9%E6%95%8C%E4%BA%BA%E5%AE%9E%E6%96%BD%E6%AF%81%E7%81%AD%E6%80%A7%E6%89%93%E5%87%BB%22%7D&rank=&style_id=40132&topic_id=7726053833286926874",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "30,226,656 热度"
+        "signal": "41,054,642 热度"
       },
       {
         "id": "cisa-kev-cve-2026-107105",
@@ -123,16 +122,16 @@
         "source": "Hacker News",
         "publishedAt": "2027-01-02T04:13:42.000Z",
         "badge": "HN",
-        "signal": "69 分 · 19 评论"
+        "signal": "152 分 · 48 评论"
       },
       {
-        "id": "cn-item-8ea48df77d72b21d",
+        "id": "cn-item-1ff37dacaf1004bf",
         "category": "cn",
-        "title": "（经济观察）福建古雷加快建设世界一流石化基地",
-        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
+        "title": "吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
+        "url": "https://www.chinanews.com.cn/sh/2027/01-02/10758913.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2027-01-02T05:33:23.000Z",
-        "summary": "中新社福建漳州1月2日电 (记者 张金川)作为中国七大石化基地之一的福建漳州古雷开发区，正锚定建设世界一流高端智慧绿色石化基地的目标推进。古雷开发区相关负责人近日接受中新社记者采访时表示，当前，古雷围绕精细化工开展链式招商，不断延伸“油头化尾”链条，实现产业“聚变”。",
+        "publishedAt": "2027-01-02T05:39:15.000Z",
+        "summary": "中新网吉林梅河口1月2日电 题：吉林梅河口灾后重建见闻：新居暖意浓 踏实迎新年",
         "badge": "中新网要闻"
       },
       {
@@ -157,24 +156,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1269387",
+        "id": "v2ex-1269422",
         "category": "dev",
-        "title": "ADE 是不是走偏了？跑 agent 还是终端最舒服，写了个 Kiteline",
-        "url": "https://www.v2ex.com/t/1269387",
+        "title": "不工作以后太无聊了怎么办",
+        "url": "https://www.v2ex.com/t/1269422",
         "source": "V2EX 技术",
-        "publishedAt": "2027-01-02T04:16:04.000Z",
-        "summary": "现在跑 agent 往往有两类极端。一类是 ADE，功能很全，但通常比较重，很多会自己包一层对话界面，CLI 上了新特性，还要等它适配。还有的会往 agent 里装一堆 hook、skill 和 MCP，影响效果不说，装多了会互相打架，甚至卸载都卸不干净。有些还会绕开 CLI 直接调用订阅账号，误判风控的事情时有发生。 另一类则是只用终端，虽然干净，但 agent 开多了，看状态要一个一个盯着，多设备切换/用手机操作也不方便。 于是自己写了一个，还是以终端为主，只是搬到了浏…",
+        "publishedAt": "2027-01-02T07:59:46.000Z",
+        "summary": "做了个人需求的几个小项目后也没有动力继续往下做了，因为要带娃所以空闲时间基本和上班族是错开的，导致也没办法和朋友们一起玩耍。平时送完娃就开始刷抖音、看 B 站。然后接娃带娃日复一日。",
         "badge": "程序员",
-        "signal": "3 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-it-dc05e9a981f1515b",
+        "id": "cn-it-6b38f75bae0ef239",
         "category": "cn",
-        "title": "小米 2027 年 1 月超级服务周开启，104 款手机可 8 折换电池",
-        "url": "https://www.ithome.com/1/050/944.htm",
+        "title": "中国广电“新视界”流媒体电视开播：京冀江浙沪等九省试点，24 路频道免费看",
+        "url": "https://www.ithome.com/1/050/967.htm",
         "source": "IT之家",
-        "publishedAt": "2027-01-02T05:40:41.000Z",
-        "summary": "IT之家 1 月 2 日消息，小米现已开启 2027 年 1 月超级服务周活动，活动时间即日起至 1 月 7 日 24:00 结束，104 款手机电池可享换新优惠，IT之家整理机型信息如下： 小米 / Xiaomi 系列 Xiaomi 9：活动价 79.2 元 Xiaomi 9 透明版：活动价 79.2 元 Xiaomi 10：活动价 127.2 元 Xiaomi 10S：活动价 127.2 元 Xiaomi 10 Pro：活动价 159.2 元 Xiaomi 10 至尊纪…",
+        "publishedAt": "2027-01-02T08:22:53.000Z",
+        "summary": "IT之家 1 月 2 日消息，1 月 1 日 7 时 35 分，由国家广播电视总局指导，中国广电牵头建设运营的中国流媒体电视平台暨产品“新视界”，在 北京、上海、江苏、浙江、广东、重庆、四川、新疆、河北 9 个省（自治区、直辖市）的有线电视网络正式上线。 试点地区有线电视智能双向终端用户通过机顶盒首页“新视界”入口即可收看， 无需额外付费 。 观看体验方面，“新视界”延续了传统电视开机即看、轻松换台的收视习惯，同时融入流媒体灵活自主的观看方式。部分频道支持看全集功能，观众可…",
         "badge": "IT之家"
       },
       {
@@ -199,23 +198,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51147014",
+        "id": "hn-51156787",
         "category": "dev",
-        "title": "Ask HN: What tools are you using to avoid AI lock in?",
-        "url": "https://news.ycombinator.com/item?id=51147014",
+        "title": "Blood language: More sweat and tears than proper benchmarking",
+        "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
         "source": "Hacker News",
-        "publishedAt": "2027-01-01T14:12:19.000Z",
+        "publishedAt": "2027-01-02T05:49:21.000Z",
         "badge": "HN",
-        "signal": "444 分 · 407 评论"
+        "signal": "119 分 · 46 评论"
       },
       {
-        "id": "cn-toutiao-7724663208174321702",
+        "id": "cn-toutiao-7725447531467407411",
         "category": "cn",
-        "title": "129万抗癌针纳入医保后降价超100万",
-        "url": "https://www.toutiao.com/trending/7724663208174321702/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227724663208174321702%22%2C%22hot_board_impr_id%22%3A%2220270102141934A36BA1EA55FC4A0D3F4D%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22129%E4%B8%87%E6%8A%97%E7%99%8C%E9%92%88%E7%BA%B3%E5%85%A5%E5%8C%BB%E4%BF%9D%E5%90%8E%E9%99%8D%E4%BB%B7%E8%B6%85100%E4%B8%87%22%7D&rank=&style_id=40132&topic_id=7724663208174321702",
+        "title": "伊朗第一副总统发表声明",
+        "url": "https://www.toutiao.com/trending/7725447531467407411/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%228%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227725447531467407411%22%2C%22hot_board_impr_id%22%3A%22202701021707275A4EE3C19B58515DE919%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E4%BC%8A%E6%9C%97%E7%AC%AC%E4%B8%80%E5%89%AF%E6%80%BB%E7%BB%9F%E5%8F%91%E8%A1%A8%E5%A3%B0%E6%98%8E%22%7D&rank=&style_id=40132&topic_id=7725447531467407411",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "27,350,210 热度"
+        "signal": "37,147,776 热度"
       },
       {
         "id": "github-advisory-ghsa-86xc-wrr9-xmmq",
@@ -238,24 +237,24 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1269382",
+        "id": "v2ex-1269417",
         "category": "dev",
-        "title": "gmail 验证发出的手机短信验证码， iPhone 收不到，以前是可以收到的",
-        "url": "https://www.v2ex.com/t/1269382",
+        "title": "codex 额度消耗那么快吗",
+        "url": "https://www.v2ex.com/t/1269417",
         "source": "V2EX 技术",
-        "publishedAt": "2027-01-02T03:58:21.000Z",
-        "summary": "不知道是跟升级系统有关系（ https://www.v2ex.com/t/1269201?p=1#reply18 ） +86 的 电信和移动都收不到。还是说最近风控严了？",
+        "publishedAt": "2027-01-02T07:22:39.000Z",
+        "summary": "200 刀的 Pro 俩小时就用了 15%，我记得以前没那么不耐用啊。",
         "badge": "程序员",
-        "signal": "10 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-item-453ed13c39859f41",
+        "id": "cn-item-8ea48df77d72b21d",
         "category": "cn",
-        "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
+        "title": "（经济观察）福建古雷加快建设世界一流石化基地",
+        "url": "https://www.chinanews.com.cn/cj/2027/01-02/10758926.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2027-01-02T03:49:28.000Z",
-        "summary": "中新网巴黎1月2日电 法国北部瓦兹省在跨年夜举行的一场篝火活动发生爆炸，目前造成30余人受伤，其中6人伤势严重。",
+        "publishedAt": "2027-01-02T05:33:23.000Z",
+        "summary": "中新社福建漳州1月2日电 (记者 张金川)作为中国七大石化基地之一的福建漳州古雷开发区，正锚定建设世界一流高端智慧绿色石化基地的目标推进。古雷开发区相关负责人近日接受中新社记者采访时表示，当前，古雷围绕精细化工开展链式招商，不断延伸“油头化尾”链条，实现产业“聚变”。",
         "badge": "中新网要闻"
       },
       {
@@ -280,23 +279,23 @@
         "badge": "OpenAI"
       },
       {
-        "id": "hn-51154827",
+        "id": "hn-51147014",
         "category": "dev",
-        "title": "2026 in LLMs: The year of tools in a loop",
-        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+        "title": "Ask HN: What tools are you using to avoid AI lock in?",
+        "url": "https://news.ycombinator.com/item?id=51147014",
         "source": "Hacker News",
-        "publishedAt": "2027-01-02T01:14:47.000Z",
+        "publishedAt": "2027-01-01T14:12:19.000Z",
         "badge": "HN",
-        "signal": "154 分 · 75 评论"
+        "signal": "523 分 · 462 评论"
       },
       {
-        "id": "cn-it-03acbfd24e0ea736",
+        "id": "cn-it-819262519e9e0ae0",
         "category": "cn",
-        "title": "一键生成专属歌单：代码显示苹果正计划为 iOS 平台 Apple Music 引入 AI 荐歌功能",
-        "url": "https://www.ithome.com/1/050/943.htm",
+        "title": "vivo Y700 Pro 轻享版上架预约：天玑 7400 满血版，1 月 5 日发布",
+        "url": "https://www.ithome.com/1/050/965.htm",
         "source": "IT之家",
-        "publishedAt": "2027-01-02T05:23:02.000Z",
-        "summary": "IT之家 1 月 2 日消息，消息源 @itspdfu 在挖掘苹果 iOS 27 固件时，发现苹果正在为 Apple Music 应用引入 AI 功能，希望借助人工智能力量帮助用户推荐歌曲。 据 itspdfu 透露，苹果计划对「新发现」页面进行改版，将其重新命名为「Actually New」（真正的新内容），并引入 AI 功能，可根据用户的音乐偏好自动生成专辑歌单。 具体来看，当用户点击界面按钮时，系统便会启动一个包含约 50 首歌曲的个性化播放列表。值得注意的是，该测试…",
+        "publishedAt": "2027-01-02T08:04:53.000Z",
+        "summary": "IT之家 1 月 2 日消息，vivo Y700 Pro 轻享版今日在京东等平台开启预约，将于 1 月 5 日 19:00 发布，新机提供丝绒黑、飞羽金两款配色以及 8GB+256GB 一个存储版本。 商品页面暂未公布新机的规格信息，不过官网宣传页透露了部分信息。vivo Y700 Pro 轻享版后置双 5000 万像素镜头， 搭载天玑 7400 满血版处理器 ，机身正面配备 1.5K 悦目护眼屏，支持 IP68+IP69 防水。 1 月 5 日与这款新机一同发布的，还有 …",
         "badge": "IT之家"
       },
       {
@@ -320,24 +319,24 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "v2ex-1269369",
+        "id": "v2ex-1269402",
         "category": "dev",
-        "title": "用软路由和 iPhone 全家桶的记得关热点",
-        "url": "https://www.v2ex.com/t/1269369",
+        "title": "怎么防 AI Agent 越改越烂？拿它把 Mac 客户端压到 14.4M 的实录",
+        "url": "https://www.v2ex.com/t/1269402",
         "source": "V2EX 技术",
-        "publishedAt": "2027-01-02T02:23:55.000Z",
-        "summary": "刚才工作呢，屋里 wifi 突然断了，结果 mac 自动启动了 iPhone 的热点，差点送头。",
+        "publishedAt": "2027-01-02T05:53:42.000Z",
+        "summary": "上个月在 V 站发过一篇复盘，聊怎么靠 AI 把我自用的开源 Mac 代理客户端（Pax Connect，GPL-3.0）从 960 MB 压到 230 MB 。 那篇发完后，很多朋友跟我有一样的体感： AI 干前半段活儿特别猛 （到处都是明显冗余，随便指个方向就能砍掉一大截）， 但一进入后半段深水区就容易翻车 ——这时候你自己都不知道还能省哪儿，如果还只跟 Agent 说「帮我再优化一下内存」，它 90% 会开始瞎猜、改一堆无关痛痒的小循环，甚至把原本好好的界面和逻辑改出…",
         "badge": "程序员",
-        "signal": "8 回复"
+        "signal": "2 回复"
       },
       {
-        "id": "cn-toutiao-7725125842862833674",
+        "id": "cn-toutiao-7725877889962672179",
         "category": "cn",
-        "title": "迎新文旅热力全开",
-        "url": "https://www.toutiao.com/article/7725921538825896458",
+        "title": "各地新年仪式感“溢出屏幕”",
+        "url": "https://www.toutiao.com/article/7725878010875888179",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "24,747,493 热度"
+        "signal": "33,612,698 热度"
       },
       {
         "id": "cisa-kev-cve-2026-107101",
@@ -360,23 +359,23 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "hn-51148915",
+        "id": "hn-51122560",
         "category": "dev",
-        "title": "TRELLIS.3",
-        "url": "https://microsoft.github.io/TRELLIS.3/",
+        "title": "3D printing: How we print our own server parts",
+        "url": "https://www.hetzner.com/blog/3-d-printing-how-we-print-our-own-server-parts/",
         "source": "Hacker News",
-        "publishedAt": "2027-01-01T17:06:58.000Z",
+        "publishedAt": "2026-12-30T18:55:50.000Z",
         "badge": "HN",
-        "signal": "759 分 · 243 评论"
+        "signal": "96 分 · 38 评论"
       },
       {
-        "id": "cn-item-68ad016148c2006e",
+        "id": "cn-item-453ed13c39859f41",
         "category": "cn",
-        "title": "尼泊尔国有乳业公司涉腐案50人被起诉",
-        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758866.shtml",
+        "title": "法国北部跨年夜篝火活动发生爆炸致30余人受伤",
+        "url": "https://www.chinanews.com.cn/gj/2027/01-02/10758868.shtml",
         "source": "中新网要闻",
-        "publishedAt": "2027-01-02T03:48:52.000Z",
-        "summary": "中新网加德满都1月2日电 (记者 崔楠)尼泊尔《加德满都邮报》1月1日报道称，尼泊尔国有乳业发展公司前总经理桑吉夫·贾等50人近日被提起公诉。检方指控，涉案人员涉嫌通过虚报牛奶收购数量、篡改牛奶质量检测数据等手段，造成该公司约2.46亿尼泊尔卢比(约合165万美元)的经济损失。",
+        "publishedAt": "2027-01-02T03:49:28.000Z",
+        "summary": "中新网巴黎1月2日电 法国北部瓦兹省在跨年夜举行的一场篝火活动发生爆炸，目前造成30余人受伤，其中6人伤势严重。",
         "badge": "中新网要闻"
       },
       {
@@ -401,24 +400,24 @@
         "badge": "OpenAI"
       },
       {
-        "id": "v2ex-1269360",
+        "id": "v2ex-1269387",
         "category": "dev",
-        "title": "开源项目：写本地多 AI Agent 编排的桌面应用时，顺手造了个轮子解决缓存查询",
-        "url": "https://www.v2ex.com/t/1269360",
+        "title": "ADE 是不是走偏了？跑 agent 还是终端最舒服，写了个 Kiteline",
+        "url": "https://www.v2ex.com/t/1269387",
         "source": "V2EX 技术",
-        "publishedAt": "2027-01-02T00:26:25.000Z",
-        "summary": "最近在用 Go 写一个 AI Agent 桌面应用，期间也看了不少 Orca、Paseo、T3 Code 的源码。 Paseo 用了 TanStack Query 获取 Provider 信息、Git 分支列表，Orca 的移动端也用了 TanStack Query 管理 Git 工作区状态，T3 Code 之前也用过，后来换成了 Effect Atom。 在 Orca 里面还翻到一段 获取模型列表的代码 ，跟我遇到的问题一样，获取 Codex 的模型列表需要启动一个 ap…",
+        "publishedAt": "2027-01-02T04:16:04.000Z",
+        "summary": "现在跑 agent 往往有两类极端。一类是 ADE，功能很全，但通常比较重，很多会自己包一层对话界面，CLI 上了新特性，还要等它适配。还有的会往 agent 里装一堆 hook、skill 和 MCP，影响效果不说，装多了会互相打架，甚至卸载都卸不干净。有些还会绕开 CLI 直接调用订阅账号，误判风控的事情时有发生。 另一类则是只用终端，虽然干净，但 agent 开多了，看状态要一个一个盯着，多设备切换/用手机操作也不方便。 于是自己写了一个，还是以终端为主，只是搬到了浏…",
         "badge": "程序员",
-        "signal": "0 回复"
+        "signal": "3 回复"
       },
       {
-        "id": "cn-it-a59719fd70218d96",
+        "id": "cn-it-fe2d6bec57ef5aa0",
         "category": "cn",
-        "title": "达摩鲨推出旗舰超大手鼠标 M9 PRO：升级 PAW3955 传感器，459 元",
-        "url": "https://www.ithome.com/1/050/942.htm",
+        "title": "通用汽车新专利主打“我的方向盘我做主”：可更换模块让油门、刹车都能用手控制",
+        "url": "https://www.ithome.com/1/050/964.htm",
         "source": "IT之家",
-        "publishedAt": "2027-01-02T05:16:35.000Z",
-        "summary": "IT之家 1 月 2 日消息，Darmoshark（达摩鲨）近期推出了 M9 PRO 鼠标。这一型号延续了此前 M9 的面向手长＞21cm 玩家的 超大手微收腰掌心饱满模具 ，光学传感器升级至旗舰款原相 PAW3955，售价 459 元。 M9 PRO 三维 136.5 × 68.1 × 43.5 (mm)，起始质量 59g， 针对趴握与抓握姿势优化 。其外部覆盖亲肤涂层、内部采用龙骨支撑架构，基于 Nordic nRF54L15 主控，配套主键 FE 光学微动、滚轮 F-…",
+        "publishedAt": "2027-01-02T08:04:08.000Z",
+        "summary": "IT之家 1 月 2 日消息，当地时间 1 月 1 日，据外媒 motor1 报道，通用汽车新近公布的一项专利申请显示，方向盘上的控制模块可以像积木一样拆装。这项专利名为《具有可互换功能的车辆方向盘》，为方向盘设计了多个接口，可供用户装入可拆卸的模块外壳、按键、操纵杆、旋钮甚至小型触摸屏。各个模块之间可以自由替换，能控制的也远不止车机。 该专利申请于去年 12 月 24 日公布，现已通过审查，尚待正式授权。根据专利文件，除了调节音量、开关座椅加热外，方向盘上的模块能实现何种…",
         "badge": "IT之家"
       },
       {
@@ -442,23 +441,23 @@
         "badge": "Google DeepMind"
       },
       {
-        "id": "hn-51156396",
+        "id": "hn-51154827",
         "category": "dev",
-        "title": "Fatal Runaway Reaction and Explosion at Givaudan Sense Colour [pdf]",
-        "url": "https://www.csb.gov/assets/1/20/givaudan_investigation_report_publication.pdf",
+        "title": "2026 in LLMs: The year of tools in a loop",
+        "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
         "source": "Hacker News",
-        "publishedAt": "2027-01-02T04:43:15.000Z",
+        "publishedAt": "2027-01-02T01:14:47.000Z",
         "badge": "HN",
-        "signal": "19 分 · 4 评论"
+        "signal": "234 分 · 111 评论"
       },
       {
-        "id": "cn-toutiao-7725029975225204745",
+        "id": "cn-toutiao-7726093630506602025",
         "category": "cn",
-        "title": "直击美以重启伊朗战争最新进展",
-        "url": "https://webcast-open.douyin.com/open/media_live/344107438187",
+        "title": "曝特朗普新年前夜已决定袭击伊朗",
+        "url": "https://www.toutiao.com/trending/7726093630506602025/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227726093630506602025%22%2C%22hot_board_impr_id%22%3A%22202701021707275A4EE3C19B58515DE919%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22news_hot_card%22%2C%22page_location%22%3A%22hot_board_page%22%2C%22source%22%3A%22trending_tab%22%2C%22style_id%22%3A%2240132%22%2C%22title%22%3A%22%E6%9B%9D%E7%89%B9%E6%9C%97%E6%99%AE%E6%96%B0%E5%B9%B4%E5%89%8D%E5%A4%9C%E5%B7%B2%E5%86%B3%E5%AE%9A%E8%A2%AD%E5%87%BB%E4%BC%8A%E6%9C%97%22%7D&rank=&style_id=40132&topic_id=7726093630506602025",
         "source": "今日头条",
         "badge": "热榜",
-        "signal": "22,392,458 热度"
+        "signal": "30,414,027 热度"
       },
       {
         "id": "github-advisory-ghsa-7r39-x8rp-x2hf",
@@ -481,15 +480,15 @@
         "badge": "Hugging Face"
       },
       {
-        "id": "v2ex-1269359",
+        "id": "v2ex-1269382",
         "category": "dev",
-        "title": "agy 又重置了，时间紧任务重",
-        "url": "https://www.v2ex.com/t/1269359",
+        "title": "gmail 验证发出的手机短信验证码， iPhone 收不到，以前是可以收到的",
+        "url": "https://www.v2ex.com/t/1269382",
         "source": "V2EX 技术",
-        "publishedAt": "2027-01-01T23:30:42.000Z",
-        "summary": "agy 重置并不会影响自然重置的时间，因此大部分人应该在明天就会自然重置，所以只有一天的时间来蹬了😂 时间紧任务重 追踪最新的 agy 和 Gemini 动态: https://agytracker.com",
+        "publishedAt": "2027-01-02T03:58:21.000Z",
+        "summary": "不知道是跟升级系统有关系（ https://www.v2ex.com/t/1269201?p=1#reply18 ） +86 的 电信和移动都收不到。还是说最近风控严了？",
         "badge": "程序员",
-        "signal": "17 回复"
+        "signal": "11 回复"
       }
     ]
   },
@@ -506,7 +505,7 @@
         "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
         "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
         "language": "Rust",
-        "stars": 9980,
+        "stars": 10155,
         "starsToday": 1564
       },
       {
@@ -516,7 +515,7 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars": 365166,
+        "stars": 365351,
         "starsToday": 1051
       },
       {
@@ -526,7 +525,7 @@
         "url": "https://github.com/firecrawl/firecrawl",
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
-        "stars": 228592,
+        "stars": 228710,
         "starsToday": 909
       },
       {
@@ -536,7 +535,7 @@
         "url": "https://github.com/t8y2/motty",
         "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
         "language": "Go",
-        "stars": 7073,
+        "stars": 7151,
         "starsToday": 124
       },
       {
@@ -546,7 +545,7 @@
         "url": "https://github.com/AlexsJones/llmfit",
         "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
         "language": "Rust",
-        "stars": 42564,
+        "stars": 42607,
         "starsToday": 45
       },
       {
@@ -556,7 +555,7 @@
         "url": "https://github.com/OpenBMB/MiniCPM-o",
         "description": "See, listen, and speak while thinking and acting.",
         "language": "Python",
-        "stars": 28439,
+        "stars": 28460,
         "starsToday": 362
       },
       {
@@ -566,7 +565,7 @@
         "url": "https://github.com/KeygraphHQ/shannon",
         "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
         "language": "TypeScript",
-        "stars": 56560,
+        "stars": 56599,
         "starsToday": 444
       },
       {
@@ -576,7 +575,7 @@
         "url": "https://github.com/soxoj/maigret",
         "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
         "language": "Python",
-        "stars": 43934,
+        "stars": 44001,
         "starsToday": 684
       },
       {
@@ -586,7 +585,7 @@
         "url": "https://github.com/google/osv-scanner",
         "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
         "language": "Go",
-        "stars": 12726,
+        "stars": 12766,
         "starsToday": 144
       },
       {
@@ -596,10 +595,10 @@
         "url": "https://github.com/LadybirdBrowser/ladybird",
         "description": "Truly independent web browser",
         "language": "Rust",
-        "stars": 73700,
+        "stars": 73739,
         "starsToday": 161
       }
     ],
-    "updatedAt": "2027-01-02T06:19:34.371Z"
+    "updatedAt": "2027-01-02T09:07:28.055Z"
   }
 }
